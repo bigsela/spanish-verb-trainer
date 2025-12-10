@@ -1,0 +1,25 @@
+# BMM Workflow Status
+# Tracks progress through BMM methodology phases
+
+generated: "2025-12-10"
+project: "spanish-verb-trainer"
+project_type: "web-app"
+selected_track: "bmad-method"
+field_type: "brownfield"
+
+# Workflow completion status
+workflow_status:
+  # Analysis Phase
+  product-brief: "docs/analysis/product-brief-spanish-verb-trainer-2025-12-10.md"
+  research: optional
+
+  # Planning Phase
+  prd: "docs/prd-spanish-verb-trainer.md"
+  ux-design: optional
+
+  # Solutioning Phase
+  architecture: "docs/architecture.md"
+  epics-and-stories: "docs/stories/"
+
+  # Implementation Phase
+  sprint-planning: required
