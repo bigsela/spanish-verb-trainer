@@ -16,7 +16,12 @@ export function defaultState() {
 
 const isObject = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
 
-const sameType = (a, b) => (Array.isArray(a) ? Array.isArray(b) : typeof a === typeof b && (a === null) === (b === null));
+// Does saved value b fit default a? null is fine for simple values, never for objects or lists.
+function sameType(a, b) {
+  if (Array.isArray(a)) return Array.isArray(b);
+  if (isObject(a)) return isObject(b);
+  return a === null || b === null || typeof a === typeof b;
+}
 
 // Fill keys missing from older or partial saves, one level deep; values of the wrong type fall back to defaults.
 function withDefaults(saved) {
@@ -56,13 +61,29 @@ function parseSave(json) {
   }
 }
 
-export function loadState(storage = localStorage) {
-  const saved = parseSave(storage.getItem(STORAGE_KEY));
-  return saved ? withDefaults(saved) : defaultState();
+// Storage can be blocked (privacy modes) or full: the app keeps working in memory.
+export function loadState(storage = globalThis.localStorage) {
+  try {
+    const saved = parseSave(storage.getItem(STORAGE_KEY));
+    return saved ? withDefaults(saved) : defaultState();
+  } catch {
+    return defaultState();
+  }
 }
 
-export function saveState(state, storage = localStorage) {
-  storage.setItem(STORAGE_KEY, JSON.stringify(state));
+// Returns false if the browser refused to save.
+export function saveState(state, storage = globalThis.localStorage) {
+  try {
+    storage.setItem(STORAGE_KEY, JSON.stringify(state));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function backupFilename(date = new Date()) {
+  const pad = (n) => String(n).padStart(2, '0');
+  return `spanish-verbs-backup-${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}.json`;
 }
 
 // Flag or unflag a verb/tense as hard; returns whether it is now flagged.

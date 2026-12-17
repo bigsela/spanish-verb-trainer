@@ -47,6 +47,19 @@ export function buildHoy(data, state, today) {
   return { cards, dueCount: due.length, reviewCount: reviews.length, newCount: newIds.length, unit, round };
 }
 
+const BONUS_SIZE = 10;
+
+// "Keep going" after Hoy: due cards, then the weakest seen cards, then new ones to fill up.
+export function buildBonus(data, state, today, size = BONUS_SIZE) {
+  const { cards: hoy } = buildHoy(data, state, today);
+  const due = hoy.filter((c) => c.mode === 'review' && isDue(state.cards[c.id], today));
+  const taken = new Set(due.map((c) => c.id));
+  const seen = weakestFirst(state, Object.keys(state.cards).filter((id) => !taken.has(id)))
+    .map((id) => ({ id, mode: 'practice' }));
+  const fresh = hoy.filter((c) => c.mode === 'learn');
+  return [...due, ...seen, ...fresh].slice(0, size);
+}
+
 // Seen cards weakest first (lowest box, then earliest due), then unseen in order.
 function weakestFirst(state, ids) {
   const seen = ids.filter((id) => state.cards[id])
@@ -91,6 +104,7 @@ export function submit(session, data, state, input, today, now) {
   state.cards[item.id] = applyAnswer(state.cards[item.id], correct, today, now, item.mode);
 
   let points = 0;
+  let requeued = false;
   if (correct) {
     points = 10 + 5 * Math.min(session.streak, 5);
     session.streak += 1;
@@ -101,10 +115,11 @@ export function submit(session, data, state, input, today, now) {
     if (n < MAX_REQUEUES) {
       session.requeues[item.id] = n + 1;
       session.items.splice(session.pos + 1 + REQUEUE_GAP, 0, item);
+      requeued = true;
     }
   }
   session.results.push({ item, correct, input, expected });
-  return { correct, expected, item, points };
+  return { correct, expected, item, points, requeued };
 }
 
 export function advance(session) {

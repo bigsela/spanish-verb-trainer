@@ -9,7 +9,8 @@ export function recordDay(streak, today) {
   if (streak.lastDay === today) return streak;
   const missed = missedDays(streak, today);
   const alive = missed <= streak.freezes;
-  let freezes = alive ? streak.freezes - Math.max(missed, 0) : streak.freezes;
+  // Freezes are spent on missed days; a gap longer than the freezes uses them all up.
+  let freezes = alive ? streak.freezes - Math.max(missed, 0) : 0;
   const count = alive ? streak.count + 1 : 1;
   if (count % FREEZE_EVERY === 0) freezes = Math.min(MAX_FREEZES, freezes + 1);
   return { count, lastDay: today, freezes };

@@ -37,7 +37,7 @@ export function hoyScreen(app) {
       h('button', { class: doneToday ? 'btn gold' : 'btn', onclick: start, disabled: !cards.length, autofocus: true },
         doneToday ? 'Practice more' : 'Empezar ▸')),
 
-    h('section', { class: 'card', onclick: () => app.go('camino'), style: 'cursor:pointer' },
+    h('button', { class: 'card card-link', onclick: () => app.go('camino'), 'aria-label': 'Open Camino' },
       h('div', { class: 'row' },
         h('h3', {}, `Unit ${UNITS.indexOf(unit) + 1} · ${unit.title}`),
         h('span', { class: 'small' }, pct(progress))),

@@ -73,7 +73,7 @@ export function sessionScreen(app, { items, kind, back = 'hoy' }) {
             h('div', {}, 'You wrote ', h('s', {}, input.value.trim()), ' · Answer: ', h('b', {}, r.expected)),
             verb.notes?.[tense] ? h('div', { class: 'note' }, `💡 ${verb.notes[tense]}`) : null,
             formsTable(verb, tense, i),
-            h('div', { class: 'small', style: 'margin-top:6px' }, 'This one comes back in a few cards.')));
+            r.requeued ? h('div', { class: 'small', style: 'margin-top:6px' }, 'This one comes back in a few cards.') : null));
         if (!r.correct) card.classList.add('shake');
         action.focus();
       },
@@ -82,13 +82,20 @@ export function sessionScreen(app, { items, kind, back = 'hoy' }) {
     const total = session.items.length;
     root.replaceChildren(
       h('div', { class: 'session-top' },
-        h('button', { class: 'icon-btn', 'aria-label': 'Stop', onclick: () => app.go(back) }, '✕'),
+        h('button', { class: 'icon-btn', 'aria-label': 'Stop', onclick: stop }, '✕'),
         bar(session.pos / total),
         h('span', { class: 'small' }, `${session.pos + 1} / ${total}`),
         h('span', { class: 'pill' }, `🔥 ${session.streak}`)),
       form,
       h('p', { class: 'small center', style: 'margin-top:12px' }, 'Enter to check · accents optional'));
     input.focus();
+  }
+
+  // Leaving early keeps the points earned so far (answers are already saved).
+  function stop() {
+    state.totals.points += session.points;
+    app.save();
+    app.go(back);
   }
 
   render();

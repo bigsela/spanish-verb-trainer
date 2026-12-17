@@ -1,5 +1,5 @@
 import { loadState, saveState, pruneCards } from './core/store.js';
-import { h } from './ui/dom.js';
+import { h, toast } from './ui/dom.js';
 import { welcomeScreen } from './ui/screens/welcome.js';
 import { hoyScreen } from './ui/screens/hoy.js';
 import { sessionScreen } from './ui/screens/session.js';
@@ -34,7 +34,12 @@ async function start() {
     data,
     state: pruneCards(loadState(), data),
     tab: 'hoy',
-    save() { saveState(app.state); },
+    save() {
+      if (!saveState(app.state) && !app.warnedSave) {
+        app.warnedSave = true;
+        toast('This browser is not saving progress (storage blocked or full).');
+      }
+    },
     go(name, params = {}) {
       const showTabs = TABS.some(([id]) => id === name);
       if (showTabs) app.tab = name;

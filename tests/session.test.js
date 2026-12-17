@@ -190,3 +190,21 @@ test('fix: light days fill the session with new cards (up to 15)', () => {
   assert.equal(buildHoy(data, { ...defaultState(), cards: due(12) }, today).newCount, 13);
   assert.equal(buildHoy(data, { ...defaultState(), cards: due(15) }, today).newCount, 10);
 });
+
+test('submit reports whether a missed card was requeued', () => {
+  const items = Array.from({ length: 3 }, (_, k) => ({ id: `${data.verbs[k].infinitive}|presente|0`, mode: 'learn' }));
+  const s = createSession(items, 'hoy', today);
+  const state = defaultState();
+  assert.equal(submit(s, data, state, 'zzz', today, now).requeued, true);
+  assert.equal(submit(s, data, state, answerFor(current(s)), today, now).requeued, false);
+});
+
+test('buildBonus prefers cards already seen (due, then weakest) and gives exactly 10', async () => {
+  const { buildBonus } = await import('../js/core/session.js');
+  const cards = { ...due(3), 'tener|futuro|0': { box: 4, due: today + 10, history: [[now - 5000, 1]] }, 'hacer|futuro|0': { box: 1, due: today + 1, history: [[now - 9000, 0]] } };
+  const items = buildBonus(data, { ...defaultState(), cards }, today);
+  assert.equal(items.length, 10);
+  assert.deepEqual(items.slice(0, 3).map((i) => i.mode), ['review', 'review', 'review']);
+  assert.deepEqual(items.slice(3, 5).map((i) => [i.id, i.mode]), [['hacer|futuro|0', 'practice'], ['tener|futuro|0', 'practice']]);
+  assert.ok(items.slice(5).every((i) => i.mode === 'learn'));
+});

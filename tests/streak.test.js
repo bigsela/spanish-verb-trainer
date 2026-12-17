@@ -10,9 +10,9 @@ test('consecutive day adds one', () => assert.deepEqual(recordDay(s(3, 100), 101
 test('a missed day uses a freeze', () => assert.deepEqual(recordDay(s(3, 100, 1), 102), s(4, 102, 0)));
 test('two missed days need two freezes', () => {
   assert.deepEqual(recordDay(s(3, 100, 2), 103), s(4, 103, 0));
-  assert.deepEqual(recordDay(s(3, 100, 1), 103), s(1, 103, 1));
+  assert.deepEqual(recordDay(s(3, 100, 1), 103), s(1, 103, 0)); // freezes are spent on the missed days
 });
-test('gap too big resets to 1 and keeps freezes', () => assert.deepEqual(recordDay(s(9, 100, 0), 105), s(1, 105, 0)));
+test('gap too big resets to 1 and uses up the freezes', () => assert.deepEqual(recordDay(s(9, 100, 2), 110), s(1, 110, 0)));
 test('a freeze is earned at 7 and capped at 2', () => {
   assert.deepEqual(recordDay(s(6, 100, 0), 101), s(7, 101, 1));
   assert.deepEqual(recordDay(s(13, 100, 1), 101), s(14, 101, 2));

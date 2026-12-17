@@ -73,3 +73,23 @@ test('fix: pruneCards drops cards whose verb or tense no longer exists', async (
   assert.deepEqual(Object.keys(s.cards), ['ser|presente|0']);
   assert.deepEqual(s.flags, { verbs: ['ser'], tenses: ['futuro'] });
 });
+
+test('loadState survives storage that throws (blocked storage)', () => {
+  const storage = { getItem: () => { throw new Error('SecurityError'); }, setItem: () => { throw new Error('QuotaExceeded'); } };
+  assert.deepEqual(loadState(storage), defaultState());
+  assert.equal(saveState(defaultState(), storage), false);
+  assert.equal(saveState(defaultState(), fakeStorage()), true);
+});
+
+test('backupFilename uses the local date', async () => {
+  const { backupFilename } = await import('../js/core/store.js');
+  assert.equal(backupFilename(new Date(2026, 11, 17, 23, 59)), 'spanish-verbs-backup-2026-12-17.json');
+});
+
+test('fix: a saved streak survives reload (null defaults accept real values)', () => {
+  const storage = fakeStorage();
+  const s = { ...defaultState(), streak: { count: 4, lastDay: 20804, freezes: 1 }, mezcla: { tenses: ['futuro'], pool: null, length: 10 } };
+  saveState(s, storage);
+  assert.deepEqual(loadState(storage).streak, { count: 4, lastDay: 20804, freezes: 1 });
+  assert.equal(loadState(storage).mezcla.pool, null);
+});
