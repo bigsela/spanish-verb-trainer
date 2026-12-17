@@ -8,79 +8,49 @@ Spanish Verb Trainer is a client-side single-page application for practicing Spa
 
 ## Technology Stack
 
-- **HTML5** with embedded CSS and JavaScript (single-file architecture)
-- **Tailwind CSS** via CDN for styling
-- **Vanilla JavaScript (ES6+)** - no frameworks
-- **localStorage** for persistence (player data, scores, stats)
-- **JSON file** for verb conjugation data
+- Static site, no build step: `index.html` + `css/styles.css` + vanilla ES modules in `js/`
+- `localStorage` (single key `svt_v2`) for all progress; export/import backup in Settings
+- `data/verbs.json`: generated verb data (74 verbs, 9 tenses), see `tools/build_verbs.py`
+- Tests: Node 20 built-in runner (`npm test`), no dependencies
 
 ## Running the Application
 
 ```bash
-# Start local server (macOS)
-python3 -m http.server 8000
-# Then open http://localhost:8000/index.html
-
-# Or use the run script (Linux - uses xdg-open)
-./run.sh
+./run.sh                      # serves on :8000 and opens the browser (macOS or Linux)
+python3 -m http.server 8000   # then open http://localhost:8000/index.html
+npm test
 ```
 
 ## Project Structure
 
 ```
-spanish-verb-trainer/
-├── index.html          # Main application (all HTML/CSS/JS)
-├── questions.json      # Verb conjugation database
-├── run.sh              # Dev server launcher
-├── _bmad/              # BMad Method module (planning framework)
-└── docs/               # Project documentation
-    ├── archive/        # Previous PRD and architecture docs
-    └── sprint-artifacts/
+index.html            shell: #app + tab bar, loads js/main.js
+css/styles.css        "Mercado" design tokens and components
+data/verbs.json       generated: { persons, tenses, verbs[] }
+tools/build_verbs.py  generator (verbecc); VERBS list, OVERRIDES, NO_PROGRESSIVE
+js/core/              pure logic, unit-tested
+  answer.js           accent/case-insensitive answer check
+  days.js             local day numbers
+  srs.js              card ids "verb|tense|i", Leitner boxes [0,1,3,7,14,30,60]
+  units.js            10 units, rounds (15/40/all verbs), completion at 80% box>=3
+  session.js          builders for Hoy / drills / Mezcla + session runner + summary
+  hard.js             "hard" detection (30 days, <70%, not 3-right-in-a-row) + practice
+  streak.js           daily streak with freezes (1 per 7 days, max 2)
+  store.js            state shape, load/save, export/import
+  data.js             verbOf, formIds, shuffle
+js/ui/dom.js          h() DOM builder (text only, never innerHTML)
+js/ui/screens/        welcome, hoy, session, summary, camino, mezcla, dificiles, settings
+tests/                node --test suites for js/core and the data
+docs/superpowers/     design spec and implementation plan
 ```
 
 ## Architecture
 
-The app uses a screen-based navigation pattern with three screens:
-- **Start Screen**: Player name input, difficulty selection (Easy/Medium/Hard/Expert)
-- **Game Screen**: 10 questions per session with verb/tense/pronoun combinations
-- **Results Screen**: Final score with streak and accuracy stats
-
-Key architectural patterns:
-- State managed in a single JavaScript object
-- DOM elements cached at initialization
-- Screen switching via CSS class toggling (`hidden` class)
-- Answer normalization strips diacritical marks for comparison
-
-## Data Files
-
-**questions.json** contains:
-- `pronouns`: 5 Spanish pronouns (yo, tú, él/ella/usted, etc.)
-- `tenses`: 6 tenses (presente, preterito, imperfecto, futuro, condicional, perfecto)
-- `tenseExplanations`: English descriptions of each tense
-- `tensesExamples`: Example sentences per tense
-- `verbs`: Array of 25 verbs with conjugation tables
-
-**localStorage keys** (prefix `spanishVerbTrainer_` or `svt_`):
-- `player`: name, last difficulty
-- `scores`: top 10 leaderboard entries
-- `stats`: lifetime statistics
-
-## Difficulty Levels
-
-| Level | Tenses Included | Score Multiplier |
-|-------|-----------------|------------------|
-| Easy | presente | 1x |
-| Medium | presente, preterito, imperfecto | 1.5x |
-| Hard | + futuro, condicional | 2x |
-| Expert | all 6 tenses | 3x |
-
-## Scoring System
-
-```
-points = (10 × difficulty_multiplier) + (streak × 5)
-```
-
-Max possible score: 525 points (Expert difficulty, perfect 10-streak throughout)
+- `main.js` loads the data and state, then `app.go(screen, params)` renders one screen into `#app`.
+  Screens are functions `(app, params) => HTMLElement`; they mutate `app.state` and call `app.save()`.
+- Tabs: Hoy (daily), Camino (units), Mezcla (mixed quiz), Difíciles (hard items). Settings via ⚙️ on Hoy.
+- A card is one verb × tense × form index. Every answer in any mode updates the card's box and 30-day history.
+- Never render user text with innerHTML; use `h()`.
 
 ## BMad Method Integration
 
