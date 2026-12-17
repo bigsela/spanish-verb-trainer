@@ -131,9 +131,12 @@ p { margin: 0; }
 .shake { animation: shake .3s ease; }
 @keyframes shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
 
-table.forms { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 15px; }
+.phrase { margin-top: 10px; padding: 8px 12px; border-radius: 10px; background: rgba(255, 255, 255, .7); font-weight: 400; color: var(--ink); }
+.phrase .es { font-size: 18px; font-weight: 900; }
+.phrase .en { font-size: 14px; color: var(--muted); }
+table.forms { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 15px; table-layout: fixed; }
 table.forms td { padding: 7px 6px; border-bottom: 1px solid var(--soft); }
-table.forms td:first-child { color: var(--muted); width: 45%; }
+table.forms td:first-child { color: var(--muted); width: 42%; }
 table.forms tr.hl td { background: #FFF1C9; font-weight: 800; color: var(--ink); }
 
 /* ---- summary ---- */

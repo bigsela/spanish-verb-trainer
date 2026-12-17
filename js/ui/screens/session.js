@@ -78,10 +78,15 @@ export function sessionScreen(app, { items, kind, back = 'hoy' }) {
         input.readOnly = true;
         action.textContent = 'Seguir ▸';
         action.className = r.correct ? 'btn green' : 'btn';
+        // The whole phrase, Spanish first: "yo quedo" / "I stay".
+        const phrase = h('div', { class: 'phrase' },
+          h('div', { class: 'es' }, `${personLabel(data, tense, i)} ${r.expected}`),
+          h('div', { class: 'en' }, verb.meanings[tense][i]));
         result.replaceChildren(r.correct
-          ? h('div', { class: 'feedback ok pop' }, `✓ ¡Correcto! ${r.expected}`, h('span', { style: 'float:right' }, `+${r.points}`))
+          ? h('div', { class: 'feedback ok pop' }, `✓ ¡Correcto! ${r.expected}`, h('span', { style: 'float:right' }, `+${r.points}`), phrase)
           : h('div', { class: 'feedback bad pop' },
             h('div', {}, 'You wrote ', h('s', {}, input.value.trim()), ' · Answer: ', h('b', {}, r.expected)),
+            phrase,
             verb.notes?.[tense] ? h('div', { class: 'note' }, `💡 ${verb.notes[tense]}`) : null,
             formsTable(verb, tense, i),
             r.requeued ? h('div', { class: 'small', style: 'margin-top:6px' }, 'This one comes back in a few cards.') : null));
