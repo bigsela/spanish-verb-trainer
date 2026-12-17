@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { data } from './helpers.js';
-import { UNITS, TIERS, unitVerbs, unitCards, unitProgress, isUnitComplete, currentRound, recommendedUnit } from '../js/core/units.js';
+import { UNITS, TIERS, unitVerbs, unitCards, unitProgress, isUnitComplete, recommendedUnit } from '../js/core/units.js';
 import { defaultState } from '../js/core/store.js';
 
 const unit = (id) => UNITS.find((u) => u.id === id);
@@ -58,10 +58,10 @@ test('recommendedUnit skips complete units', () => {
   );
 });
 
-test('currentRound advances when every round-1 unit is complete', () => {
-  assert.equal(currentRound(data, defaultState()), 1);
+test('the round advances when every round-1 unit is complete', () => {
+  assert.equal(recommendedUnit(data, defaultState()).round, 1);
   const ids = UNITS.flatMap((u) => unitCards(data, u, 1));
   const state = withBoxes(ids, 3);
-  assert.equal(currentRound(data, state), 2);
+  assert.equal(recommendedUnit(data, state).round, 2);
   assert.deepEqual([recommendedUnit(data, state).unit.id, recommendedUnit(data, state).round], ['u1', 2]);
 });

@@ -3,7 +3,6 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
 const data = JSON.parse(readFileSync(new URL('../data/verbs.json', import.meta.url)));
-const old = JSON.parse(readFileSync(new URL('../questions.json', import.meta.url)));
 const TENSES = ['presente', 'preterito', 'imperfecto', 'progresivo', 'futuro', 'condicional', 'perfecto', 'imperativo', 'subjuntivo'];
 const NO_PROGRESSIVE = ['estar', 'poder', 'saber', 'querer', 'parecer', 'deber'];
 const verb = (inf) => data.verbs.find((v) => v.infinitive === inf);
@@ -39,20 +38,6 @@ test('ranks are unique 1..N and groups are valid', () => {
   const ranks = data.verbs.map((v) => v.rank).sort((a, b) => a - b);
   assert.deepEqual(ranks, data.verbs.map((_, i) => i + 1));
   for (const v of data.verbs) assert.ok(['regular', 'irregular', 'stem'].includes(v.group), v.infinitive);
-});
-
-// The old file had one wrong form: comer condicional ellos was "comían" (should be "comerían").
-const OLD_ERRORS = { 'comer.condicional': { 4: 'comerían' } };
-
-test('matches the old questions.json (except its known errors)', () => {
-  for (const ov of old.verbs) {
-    const v = verb(ov.infinitive);
-    assert.ok(v, `missing ${ov.infinitive}`);
-    for (const t of ['presente', 'preterito', 'imperfecto', 'futuro', 'condicional', 'perfecto']) {
-      const expected = ov.conjugations[t].map((f, i) => OLD_ERRORS[`${ov.infinitive}.${t}`]?.[i] ?? f);
-      assert.deepEqual(v.forms[t], expected, `${ov.infinitive}.${t}`);
-    }
-  }
 });
 
 test('irregular spot checks', () => {

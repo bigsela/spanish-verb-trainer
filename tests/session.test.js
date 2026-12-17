@@ -134,3 +134,36 @@ test('summarize byTense and missedVerbs', () => {
   assert.deepEqual(sum.byTense.futuro, { correct: 1, total: 1, missedVerbs: [] });
   assert.deepEqual(sum.needsWork, ['ser · Pretérito']);
 });
+
+test('finishSession: hoy updates streak, practice days, points and records once per day', async () => {
+  const { finishSession } = await import('../js/core/session.js');
+  const state = defaultState();
+  const items = Array.from({ length: 5 }, (_, k) => ({ id: `${data.verbs[k].infinitive}|presente|0`, mode: 'learn' }));
+  const s = createSession(items, 'hoy');
+  while (current(s)) { submit(s, data, state, answerFor(current(s)), today, now); advance(s); }
+  const sum = finishSession(state, data, s, today);
+  assert.equal(sum.accuracy, 1);
+  assert.deepEqual(state.streak, { count: 1, lastDay: today, freezes: 0 });
+  assert.deepEqual(state.practiceDays, [today]);
+  assert.equal(state.totals.points, sum.points);
+  assert.equal(state.records.longestStreak, 1);
+  assert.equal(state.records.bestAccuracy, 1);
+});
+
+test('finishSession: other kinds add points but leave the streak alone', async () => {
+  const { finishSession } = await import('../js/core/session.js');
+  const state = defaultState();
+  const s = createSession([{ id: 'ser|presente|0', mode: 'practice' }], 'mezcla');
+  submit(s, data, state, 'soy', today, now); advance(s);
+  finishSession(state, data, s, today);
+  assert.equal(state.streak.count, 0);
+  assert.deepEqual(state.practiceDays, []);
+  assert.equal(state.totals.points, 10);
+});
+
+test('buildHoy also reports the unit, round and review count it used', () => {
+  const r = buildHoy(data, { ...defaultState(), cards: due(20) }, today);
+  assert.equal(r.unit.id, 'u1');
+  assert.equal(r.round, 1);
+  assert.equal(r.reviewCount, 18);
+});

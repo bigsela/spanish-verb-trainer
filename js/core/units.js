@@ -16,7 +16,7 @@ export const UNITS = [
 
 // Round r covers the top TIERS[r-1] verbs of each unit.
 export const TIERS = [15, 40, Infinity];
-const COMPLETE_AT = 0.8;
+export const COMPLETE_AT = 0.8;
 
 export function unitVerbs(data, unit, round) {
   return data.verbs
@@ -46,5 +46,3 @@ export function recommendedUnit(data, state) {
   }
   return { unit: UNITS[UNITS.length - 1], round: TIERS.length };
 }
-
-export const currentRound = (data, state) => recommendedUnit(data, state).round;

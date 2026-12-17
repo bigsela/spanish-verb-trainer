@@ -1,0 +1,57 @@
+import { loadState, saveState } from './core/store.js';
+import { h } from './ui/dom.js';
+import { welcomeScreen } from './ui/screens/welcome.js';
+import { hoyScreen } from './ui/screens/hoy.js';
+import { sessionScreen } from './ui/screens/session.js';
+import { summaryScreen } from './ui/screens/summary.js';
+import { caminoScreen } from './ui/screens/camino.js';
+import { mezclaScreen } from './ui/screens/mezcla.js';
+import { dificilesScreen } from './ui/screens/dificiles.js';
+import { settingsScreen } from './ui/screens/settings.js';
+
+const SCREENS = {
+  welcome: welcomeScreen, hoy: hoyScreen, session: sessionScreen, summary: summaryScreen,
+  camino: caminoScreen, mezcla: mezclaScreen, dificiles: dificilesScreen, settings: settingsScreen,
+};
+const TABS = [['hoy', '🏠', 'Hoy'], ['camino', '🧭', 'Camino'], ['mezcla', '🔀', 'Mezcla'], ['dificiles', '🎯', 'Difíciles']];
+
+const root = document.getElementById('app');
+const tabbar = document.getElementById('tabbar');
+
+async function start() {
+  let data;
+  try {
+    const res = await fetch('data/verbs.json');
+    if (!res.ok) throw new Error(res.statusText);
+    data = await res.json();
+  } catch (e) {
+    root.replaceChildren(h('p', { class: 'empty' }, 'Could not load the verbs. If you opened the file directly, run it from a local server (see README).'));
+    console.error(e);
+    return;
+  }
+
+  const app = {
+    data,
+    state: loadState(),
+    tab: 'hoy',
+    save() { saveState(app.state); },
+    go(name, params = {}) {
+      const showTabs = TABS.some(([id]) => id === name);
+      if (showTabs) app.tab = name;
+      tabbar.hidden = !showTabs;
+      root.classList.toggle('no-tabs', !showTabs);
+      tabbar.replaceChildren(...TABS.map(([id, icon, label]) =>
+        h('button', { 'aria-current': id === name ? 'page' : null, onclick: () => app.go(id) }, h('span', {}, icon), label)));
+      root.replaceChildren(SCREENS[name](app, params));
+      window.scrollTo(0, 0);
+      root.querySelector('[autofocus]')?.focus();
+    },
+    // kind: 'hoy'|'bonus'|'mezcla'|'drill'|'hard'; back: the tab to return to.
+    startSession(items, kind, back = app.tab) {
+      if (items.length) app.go('session', { items, kind, back });
+    },
+  };
+  app.go(app.state.profile.welcomed ? 'hoy' : 'welcome');
+}
+
+start();

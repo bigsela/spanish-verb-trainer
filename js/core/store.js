@@ -3,7 +3,7 @@ export const STORAGE_KEY = 'svt_v2';
 export function defaultState() {
   return {
     version: 2,
-    profile: { name: '' },
+    profile: { name: '', welcomed: false },
     cards: {},
     flags: { verbs: [], tenses: [] },
     streak: { count: 0, lastDay: null, freezes: 0 },
@@ -42,6 +42,14 @@ export function loadState(storage = localStorage) {
 
 export function saveState(state, storage = localStorage) {
   storage.setItem(STORAGE_KEY, JSON.stringify(state));
+}
+
+// Flag or unflag a verb/tense as hard; returns whether it is now flagged.
+export function toggleFlag(state, kind, key) {
+  const list = state.flags[kind];
+  const on = !list.includes(key);
+  state.flags[kind] = on ? [...list, key] : list.filter((k) => k !== key);
+  return on;
 }
 
 export const exportState = (state) => JSON.stringify(state, null, 1);

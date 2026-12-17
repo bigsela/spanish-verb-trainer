@@ -2,6 +2,7 @@ import { applyAnswer, isDue, parseCardId } from './srs.js';
 import { isCorrect } from './answer.js';
 import { UNITS, unitCards, recommendedUnit } from './units.js';
 import { formIds, shuffle, verbOf } from './data.js';
+import { recordDay } from './streak.js';
 
 const MAX_REVIEWS = 18;
 const HOY_SIZE = 25;
@@ -31,8 +32,9 @@ export function buildHoy(data, state, today) {
     }
   }
 
+  const reviews = due.slice(0, MAX_REVIEWS);
   let cards = [
-    ...due.slice(0, MAX_REVIEWS).map((id) => ({ id, mode: 'review' })),
+    ...reviews.map((id) => ({ id, mode: 'review' })),
     ...newIds.map((id) => ({ id, mode: 'learn' })),
   ];
   if (!cards.length) {
@@ -41,7 +43,7 @@ export function buildHoy(data, state, today) {
       .slice(0, HOY_SIZE)
       .map(([id]) => ({ id, mode: 'review' }));
   }
-  return { cards, dueCount: due.length, newCount: newIds.length };
+  return { cards, dueCount: due.length, reviewCount: reviews.length, newCount: newIds.length, unit, round };
 }
 
 // Seen cards weakest first (lowest box, then earliest due), then unseen in order.
@@ -134,4 +136,20 @@ export function summarize(session, data) {
     stronger: labels((p) => p.allOk && p.reviewed),
     needsWork: labels((p) => !p.allOk),
   };
+}
+
+const KEEP_DAYS = 14;
+const MIN_FOR_RECORD = 5;
+
+// Book-keeping when a session ends: points, records, and (for Hoy) the daily streak.
+export function finishSession(state, data, session, today) {
+  const sum = summarize(session, data);
+  state.totals.points += sum.points;
+  if (sum.total >= MIN_FOR_RECORD) state.records.bestAccuracy = Math.max(state.records.bestAccuracy, sum.accuracy);
+  if (session.kind === 'hoy') {
+    state.streak = recordDay(state.streak, today);
+    state.practiceDays = [...new Set([...state.practiceDays, today])].slice(-KEEP_DAYS);
+    state.records.longestStreak = Math.max(state.records.longestStreak, state.streak.count);
+  }
+  return sum;
 }

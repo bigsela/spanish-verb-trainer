@@ -39,7 +39,7 @@ test('save then load round-trips', () => {
 });
 
 test('round-trip export/import', () => {
-  const s = { ...defaultState(), profile: { name: 'Ana' } };
+  const s = { ...defaultState(), profile: { name: 'Ana', welcomed: true } };
   assert.deepEqual(importState(exportState(s)), s);
 });
 
@@ -47,4 +47,13 @@ test('importState rejects foreign json', () => {
   for (const bad of ['{"hello":1}', '[1,2]', 'nope', '{"version":2,"cards":[]}']) {
     assert.throws(() => importState(bad), /Not a Spanish Verb Trainer backup/, bad);
   }
+});
+
+test('toggleFlag adds and removes', async () => {
+  const { toggleFlag } = await import('../js/core/store.js');
+  const s = defaultState();
+  assert.equal(toggleFlag(s, 'verbs', 'ir'), true);
+  assert.deepEqual(s.flags.verbs, ['ir']);
+  assert.equal(toggleFlag(s, 'verbs', 'ir'), false);
+  assert.deepEqual(s.flags.verbs, []);
 });
