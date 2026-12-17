@@ -6,10 +6,10 @@
     <title>Spanish Verb Conjugation Game</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #1a202c; /* Dark background */
+            background-color: #1a202c;
         }
         .game-container {
             border: 2px solid #4a5568;
@@ -19,83 +19,348 @@
         .btn {
             transition: all 0.3s ease;
         }
-        .btn:hover {
+        .btn:hover:not(:disabled) {
             transform: translateY(-2px);
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
         }
-        #result-message {
-            transition: color 0.5s ease;
+        .btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        .screen {
+            display: none;
+        }
+        .screen.active {
+            display: block;
+        }
+        .difficulty-btn {
+            transition: all 0.2s ease;
+        }
+        .difficulty-btn.selected {
+            ring: 2px;
+            transform: scale(1.05);
+        }
+        .streak-fire {
+            animation: pulse 0.5s ease-in-out;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+        .high-score-alert {
+            animation: glow 1s ease-in-out infinite alternate;
+        }
+        @keyframes glow {
+            from { box-shadow: 0 0 5px #fbbf24, 0 0 10px #fbbf24; }
+            to { box-shadow: 0 0 10px #fbbf24, 0 0 20px #fbbf24; }
         }
     </style>
 </head>
 <body class="flex items-center justify-center min-h-screen p-4">
 
-    <div class="game-container w-full max-w-lg p-8 mx-auto rounded-xl text-white text-center">
-        <h1 class="text-3xl sm:text-4xl font-bold mb-6 text-gray-100">Spanish Verb Trainer</h1>
+    <div class="game-container w-full max-w-lg p-8 mx-auto rounded-xl text-white">
 
-        <div class="mb-8">
-            <p class="text-xl sm:text-2xl font-semibold mb-2" id="verb-infinitive">Loading...</p>
-            <p class="text-lg sm:text-xl text-gray-300 mb-2">
-                Tense: <span class="font-bold text-yellow-300" id="verb-tense"></span>
-            </p>
-            <p class="text-sm text-gray-400 mb-2 italic" id="tense-explanation"></p>
-            <p class="text-lg sm:text-xl text-gray-300">
-                Pronoun: <span class="font-bold text-green-300" id="verb-pronoun"></span>
-            </p>
+        <!-- ═══════════════════════════════════════════════════════════════ -->
+        <!-- START SCREEN -->
+        <!-- ═══════════════════════════════════════════════════════════════ -->
+        <div id="screen-start" class="screen active">
+            <h1 class="text-3xl sm:text-4xl font-bold mb-6 text-gray-100 text-center">Spanish Verb Trainer</h1>
+
+            <!-- Player Name Input -->
+            <div class="mb-6">
+                <label for="player-name" class="block text-sm font-medium text-gray-300 mb-2">Your Name</label>
+                <input type="text" id="player-name" maxlength="20"
+                    class="w-full p-3 text-gray-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    placeholder="Enter your name">
+            </div>
+
+            <!-- Difficulty Selection -->
+            <div class="mb-6">
+                <label class="block text-sm font-medium text-gray-300 mb-2">Select Difficulty</label>
+                <div class="grid grid-cols-2 gap-3">
+                    <button data-difficulty="easy" class="difficulty-btn btn px-4 py-3 bg-green-600 text-white font-bold rounded-lg hover:bg-green-700 selected ring-2 ring-white">
+                        Easy
+                        <span class="block text-xs font-normal opacity-75">presente</span>
+                    </button>
+                    <button data-difficulty="medium" class="difficulty-btn btn px-4 py-3 bg-yellow-600 text-white font-bold rounded-lg hover:bg-yellow-700">
+                        Medium
+                        <span class="block text-xs font-normal opacity-75">+2 tenses</span>
+                    </button>
+                    <button data-difficulty="hard" class="difficulty-btn btn px-4 py-3 bg-orange-600 text-white font-bold rounded-lg hover:bg-orange-700">
+                        Hard
+                        <span class="block text-xs font-normal opacity-75">+2 more</span>
+                    </button>
+                    <button data-difficulty="expert" class="difficulty-btn btn px-4 py-3 bg-red-600 text-white font-bold rounded-lg hover:bg-red-700">
+                        Expert
+                        <span class="block text-xs font-normal opacity-75">all 6 tenses</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Start Game Button -->
+            <button id="btn-start-game" class="btn w-full px-6 py-4 bg-blue-600 text-white font-bold rounded-lg hover:bg-blue-700 text-lg mb-4">
+                Start Game
+            </button>
+
+            <!-- Leaderboard Button -->
+            <button id="btn-show-leaderboard" class="btn w-full px-6 py-3 bg-gray-600 text-white font-bold rounded-lg hover:bg-gray-700">
+                🏆 Leaderboard
+            </button>
         </div>
 
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">
-            <input type="text" id="answer-input" class="flex-1 w-full sm:w-auto p-3 text-gray-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Your answer">
-            <button id="submit-btn" class="btn w-full sm:w-auto px-6 py-3 bg-blue-600 text-white font-bold rounded-lg hover:bg-blue-700">Submit</button>
+        <!-- ═══════════════════════════════════════════════════════════════ -->
+        <!-- GAME SCREEN -->
+        <!-- ═══════════════════════════════════════════════════════════════ -->
+        <div id="screen-game" class="screen">
+            <!-- Game Header -->
+            <div class="flex justify-between items-center mb-4 pb-3 border-b border-gray-600">
+                <div class="text-left">
+                    <span id="display-player-name" class="text-gray-300 text-sm">Player</span>
+                    <span id="display-difficulty-badge" class="ml-2 px-2 py-1 text-xs rounded bg-green-600">Easy</span>
+                </div>
+                <div class="text-right flex items-center gap-4">
+                    <span class="text-gray-300">Score: <span id="display-score" class="font-bold text-white">0</span></span>
+                    <span id="display-streak" class="text-yellow-400 font-bold"></span>
+                </div>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="mb-4">
+                <div class="flex justify-between text-sm text-gray-400 mb-1">
+                    <span>Question <span id="display-question-num">1</span>/10</span>
+                </div>
+                <div class="w-full bg-gray-700 rounded-full h-2">
+                    <div id="progress-bar" class="bg-blue-500 h-2 rounded-full transition-all duration-300" style="width: 10%"></div>
+                </div>
+            </div>
+
+            <!-- Question Card -->
+            <div class="mb-6 text-center">
+                <p class="text-2xl sm:text-3xl font-bold mb-2" id="verb-infinitive">Loading...</p>
+                <p class="text-lg text-gray-300 mb-1">
+                    Tense: <span class="font-bold text-yellow-300" id="verb-tense"></span>
+                </p>
+                <p class="text-sm text-gray-400 mb-2 italic" id="tense-explanation"></p>
+                <p class="text-lg text-gray-300">
+                    Pronoun: <span class="font-bold text-green-300" id="verb-pronoun"></span>
+                </p>
+            </div>
+
+            <!-- Answer Input -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mb-4">
+                <input type="text" id="answer-input"
+                    class="flex-1 w-full sm:w-auto p-3 text-gray-900 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    placeholder="Type conjugation...">
+                <button id="btn-check" class="btn w-full sm:w-auto px-6 py-3 bg-blue-600 text-white font-bold rounded-lg hover:bg-blue-700">
+                    Check
+                </button>
+            </div>
+
+            <!-- Example Button -->
+            <div class="flex flex-col items-center gap-2 mb-4">
+                <button id="btn-example" class="btn px-4 py-2 bg-purple-600 text-white font-bold rounded-lg hover:bg-purple-700 text-sm">
+                    Show Example
+                </button>
+                <div id="example-container" class="mt-2 text-left p-3 rounded-lg bg-gray-700 hidden w-full">
+                    <p id="example-spanish" class="text-base text-gray-100 italic"></p>
+                    <p id="example-english" class="text-sm text-gray-400"></p>
+                </div>
+            </div>
+
+            <!-- Feedback Area -->
+            <div class="mb-4 min-h-[3em] text-center">
+                <p id="feedback-message" class="text-lg font-bold"></p>
+                <p id="feedback-points" class="text-sm text-gray-400"></p>
+            </div>
+
+            <!-- Next Button -->
+            <button id="btn-next" class="btn w-full px-6 py-3 bg-gray-500 text-white font-bold rounded-lg hover:bg-gray-600 hidden">
+                Next Question
+            </button>
         </div>
 
-        <div class="flex flex-col items-center gap-2 mb-4">
-            <button id="example-btn" class="btn px-4 py-2 bg-purple-600 text-white font-bold rounded-lg hover:bg-purple-700 text-sm">Show Example</button>
-            <div id="example-container" class="mt-2 text-left p-3 rounded-lg bg-gray-700 hidden">
-                <p id="example-spanish" class="text-base text-gray-100 italic"></p>
-                <p id="example-english" class="text-sm text-gray-400"></p>
+        <!-- ═══════════════════════════════════════════════════════════════ -->
+        <!-- RESULTS SCREEN -->
+        <!-- ═══════════════════════════════════════════════════════════════ -->
+        <div id="screen-results" class="screen">
+            <h2 class="text-3xl font-bold mb-2 text-center">🎉 Game Over!</h2>
+
+            <!-- High Score Alert (hidden by default) -->
+            <div id="high-score-alert" class="high-score-alert hidden bg-yellow-500 text-yellow-900 font-bold text-center py-2 px-4 rounded-lg mb-4">
+                ⭐ NEW HIGH SCORE! ⭐
+            </div>
+
+            <!-- Final Score -->
+            <div class="text-center mb-6">
+                <p class="text-6xl font-bold text-white mb-2" id="final-score">0</p>
+                <p class="text-gray-400">points</p>
+            </div>
+
+            <!-- Stats -->
+            <div class="grid grid-cols-2 gap-4 mb-6">
+                <div class="bg-gray-700 rounded-lg p-4 text-center">
+                    <p class="text-2xl font-bold text-green-400" id="final-correct">0</p>
+                    <p class="text-sm text-gray-400">Correct</p>
+                </div>
+                <div class="bg-gray-700 rounded-lg p-4 text-center">
+                    <p class="text-2xl font-bold text-yellow-400" id="final-streak">0</p>
+                    <p class="text-sm text-gray-400">Best Streak</p>
+                </div>
+            </div>
+
+            <div class="bg-gray-700 rounded-lg p-4 text-center mb-6">
+                <p class="text-sm text-gray-400">Difficulty</p>
+                <p class="text-lg font-bold" id="final-difficulty">Easy</p>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col gap-3">
+                <button id="btn-play-again" class="btn w-full px-6 py-4 bg-blue-600 text-white font-bold rounded-lg hover:bg-blue-700 text-lg">
+                    Play Again
+                </button>
+                <button id="btn-main-menu" class="btn w-full px-6 py-3 bg-gray-600 text-white font-bold rounded-lg hover:bg-gray-700">
+                    Main Menu
+                </button>
             </div>
         </div>
 
-        <div class="mb-6">
-            <p id="result-message" class="text-lg font-bold min-h-[1.5em]"></p>
-        </div>
+        <!-- ═══════════════════════════════════════════════════════════════ -->
+        <!-- LEADERBOARD MODAL -->
+        <!-- ═══════════════════════════════════════════════════════════════ -->
+        <div id="modal-leaderboard" class="screen">
+            <div class="flex justify-between items-center mb-4">
+                <h2 class="text-2xl font-bold">🏆 Leaderboard</h2>
+                <button id="btn-close-leaderboard" class="text-gray-400 hover:text-white text-2xl">&times;</button>
+            </div>
 
-        <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p class="text-lg font-semibold text-gray-200">
-                Score: <span id="score">0</span> / <span id="total-questions">0</span>
-            </p>
-            <button id="next-btn" class="btn px-6 py-3 bg-gray-500 text-white font-bold rounded-lg hover:bg-gray-600 hidden">Next</button>
-            <button id="start-btn" class="btn px-6 py-3 bg-purple-600 text-white font-bold rounded-lg hover:bg-purple-700 hidden">Start New Game</button>
+            <div id="leaderboard-content" class="mb-4">
+                <!-- Populated by JS -->
+            </div>
+
+            <button id="btn-back-from-leaderboard" class="btn w-full px-6 py-3 bg-gray-600 text-white font-bold rounded-lg hover:bg-gray-700">
+                Back
+            </button>
         </div>
 
     </div>
 
     <script defer>
     document.addEventListener('DOMContentLoaded', async () => {
-        // Helper function to remove diacritical marks and all whitespace from a string
-        function normalizeString(str) {
-            if (!str) return '';
-            return str.normalize("NFD").replace(/[\u0300-\u036f\s]/g, "").toLowerCase();
-        }
+        // ═══════════════════════════════════════════════════════════════
+        // CONFIGURATION
+        // ═══════════════════════════════════════════════════════════════
+        const DIFFICULTY = {
+            easy:   { tenses: ['presente'], multiplier: 1, label: 'Easy', color: 'bg-green-600' },
+            medium: { tenses: ['presente', 'preterito', 'imperfecto'], multiplier: 1.5, label: 'Medium', color: 'bg-yellow-600' },
+            hard:   { tenses: ['presente', 'preterito', 'imperfecto', 'futuro', 'condicional'], multiplier: 2, label: 'Hard', color: 'bg-orange-600' },
+            expert: { tenses: ['presente', 'preterito', 'imperfecto', 'futuro', 'condicional', 'perfecto'], multiplier: 3, label: 'Expert', color: 'bg-red-600' }
+        };
 
-        // DOM elements
+        const MAX_QUESTIONS = 10;
+        const BASE_POINTS = 10;
+        const STREAK_BONUS = 5;
+
+        // ═══════════════════════════════════════════════════════════════
+        // STORAGE
+        // ═══════════════════════════════════════════════════════════════
+        const Storage = {
+            getPlayer: () => {
+                try {
+                    return JSON.parse(localStorage.getItem('svt_player')) || { name: '', lastDifficulty: 'easy' };
+                } catch { return { name: '', lastDifficulty: 'easy' }; }
+            },
+            setPlayer: (player) => {
+                localStorage.setItem('svt_player', JSON.stringify(player));
+            },
+            getScores: () => {
+                try {
+                    return JSON.parse(localStorage.getItem('svt_scores')) || [];
+                } catch { return []; }
+            },
+            addScore: (entry) => {
+                const scores = Storage.getScores();
+                scores.push(entry);
+                scores.sort((a, b) => b.score - a.score);
+                localStorage.setItem('svt_scores', JSON.stringify(scores.slice(0, 10)));
+            },
+            getHighScore: () => {
+                const scores = Storage.getScores();
+                return scores.length > 0 ? scores[0].score : 0;
+            }
+        };
+
+        // ═══════════════════════════════════════════════════════════════
+        // STATE
+        // ═══════════════════════════════════════════════════════════════
+        const state = {
+            player: Storage.getPlayer(),
+            difficulty: 'easy',
+            questionNumber: 0,
+            score: 0,
+            streak: 0,
+            maxStreak: 0,
+            correctAnswers: 0,
+            currentVerb: null,
+            currentTense: '',
+            currentPronoun: '',
+            currentPronounIndex: 0,
+            currentAnswer: '',
+            isAnswered: false
+        };
+
+        // ═══════════════════════════════════════════════════════════════
+        // DOM ELEMENTS
+        // ═══════════════════════════════════════════════════════════════
+        // Screens
+        const screenStart = document.getElementById('screen-start');
+        const screenGame = document.getElementById('screen-game');
+        const screenResults = document.getElementById('screen-results');
+        const modalLeaderboard = document.getElementById('modal-leaderboard');
+
+        // Start Screen
+        const playerNameInput = document.getElementById('player-name');
+        const difficultyBtns = document.querySelectorAll('.difficulty-btn');
+        const btnStartGame = document.getElementById('btn-start-game');
+        const btnShowLeaderboard = document.getElementById('btn-show-leaderboard');
+
+        // Game Screen
+        const displayPlayerName = document.getElementById('display-player-name');
+        const displayDifficultyBadge = document.getElementById('display-difficulty-badge');
+        const displayScore = document.getElementById('display-score');
+        const displayStreak = document.getElementById('display-streak');
+        const displayQuestionNum = document.getElementById('display-question-num');
+        const progressBar = document.getElementById('progress-bar');
         const verbInfinitiveEl = document.getElementById('verb-infinitive');
         const verbTenseEl = document.getElementById('verb-tense');
         const verbPronounEl = document.getElementById('verb-pronoun');
         const tenseExplanationEl = document.getElementById('tense-explanation');
         const answerInput = document.getElementById('answer-input');
-        const submitBtn = document.getElementById('submit-btn');
-        const nextBtn = document.getElementById('next-btn');
-        const startBtn = document.getElementById('start-btn');
-        const resultMessageEl = document.getElementById('result-message');
-        const scoreEl = document.getElementById('score');
-        const totalQuestionsEl = document.getElementById('total-questions');
-        const exampleBtn = document.getElementById('example-btn');
+        const btnCheck = document.getElementById('btn-check');
+        const btnExample = document.getElementById('btn-example');
         const exampleContainer = document.getElementById('example-container');
         const exampleSpanishEl = document.getElementById('example-spanish');
         const exampleEnglishEl = document.getElementById('example-english');
+        const feedbackMessage = document.getElementById('feedback-message');
+        const feedbackPoints = document.getElementById('feedback-points');
+        const btnNext = document.getElementById('btn-next');
 
+        // Results Screen
+        const highScoreAlert = document.getElementById('high-score-alert');
+        const finalScore = document.getElementById('final-score');
+        const finalCorrect = document.getElementById('final-correct');
+        const finalStreak = document.getElementById('final-streak');
+        const finalDifficulty = document.getElementById('final-difficulty');
+        const btnPlayAgain = document.getElementById('btn-play-again');
+        const btnMainMenu = document.getElementById('btn-main-menu');
+
+        // Leaderboard
+        const leaderboardContent = document.getElementById('leaderboard-content');
+        const btnCloseLeaderboard = document.getElementById('btn-close-leaderboard');
+        const btnBackFromLeaderboard = document.getElementById('btn-back-from-leaderboard');
+
+        // ═══════════════════════════════════════════════════════════════
+        // LOAD DATA
+        // ═══════════════════════════════════════════════════════════════
         let data;
         try {
             const res = await fetch('questions.json', { cache: 'no-store' });
@@ -109,138 +374,314 @@
 
         const verbs = data.verbs;
         const pronouns = data.pronouns;
-        const tenses = data.tenses;
         const tenseExplanations = data.tenseExplanations;
         const tensesExamples = data.tensesExamples;
-        const maxQuestions = data.maxQuestions ?? 10;
 
-        // --- Game State ---
-        let score = 0;
-        let currentQuestion = 0;
-        let currentAnswer = "";
-        let timerId = null;
+        // ═══════════════════════════════════════════════════════════════
+        // UTILS
+        // ═══════════════════════════════════════════════════════════════
+        function normalizeString(str) {
+            if (!str) return '';
+            return str.normalize("NFD").replace(/[\u0300-\u036f\s]/g, "").toLowerCase();
+        }
 
-        // --- Game Functions ---
+        function generateUUID() {
+            return crypto.randomUUID ? crypto.randomUUID() :
+                'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {
+                    const r = Math.random() * 16 | 0;
+                    return (c === 'x' ? r : (r & 0x3 | 0x8)).toString(16);
+                });
+        }
+
+        // ═══════════════════════════════════════════════════════════════
+        // SCREEN MANAGEMENT
+        // ═══════════════════════════════════════════════════════════════
+        function showScreen(screenName) {
+            [screenStart, screenGame, screenResults, modalLeaderboard].forEach(s => s.classList.remove('active'));
+            switch(screenName) {
+                case 'start': screenStart.classList.add('active'); break;
+                case 'game': screenGame.classList.add('active'); break;
+                case 'results': screenResults.classList.add('active'); break;
+                case 'leaderboard': modalLeaderboard.classList.add('active'); break;
+            }
+        }
+
+        // ═══════════════════════════════════════════════════════════════
+        // GAME LOGIC
+        // ═══════════════════════════════════════════════════════════════
         function startGame() {
-            score = 0;
-            currentQuestion = 0;
-            scoreEl.textContent = score;
-            totalQuestionsEl.textContent = currentQuestion; // Sets the total questions to 0
-            startBtn.classList.add('hidden');
-            submitBtn.classList.remove('hidden');
-            nextBtn.classList.add('hidden');
-            resultMessageEl.textContent = '';
+            // Save player data
+            state.player.name = playerNameInput.value.trim() || 'Player';
+            state.player.lastDifficulty = state.difficulty;
+            Storage.setPlayer(state.player);
+
+            // Reset game state
+            state.questionNumber = 0;
+            state.score = 0;
+            state.streak = 0;
+            state.maxStreak = 0;
+            state.correctAnswers = 0;
+
+            // Update UI
+            displayPlayerName.textContent = state.player.name;
+            const diffConfig = DIFFICULTY[state.difficulty];
+            displayDifficultyBadge.textContent = diffConfig.label;
+            displayDifficultyBadge.className = `ml-2 px-2 py-1 text-xs rounded ${diffConfig.color}`;
+            displayScore.textContent = '0';
+            updateStreakDisplay();
+
+            showScreen('game');
             generateQuestion();
         }
 
         function generateQuestion() {
-            // Clear previous state and UI
-            clearTimeout(timerId);
-            answerInput.value = '';
-            answerInput.disabled = false;
-            submitBtn.disabled = false;
-            nextBtn.classList.add('hidden');
-            resultMessageEl.textContent = '';
-            exampleBtn.classList.remove('hidden'); // Show the example button
-            exampleBtn.disabled = false;
-            exampleContainer.classList.add('hidden');
-
-            // Before generating a new question, check if the game is over
-            if (currentQuestion >= maxQuestions) {
-                showFinalResults();
+            if (state.questionNumber >= MAX_QUESTIONS) {
+                endGame();
                 return;
             }
 
-            currentQuestion++; // Increment the question number at the beginning of each question
+            state.questionNumber++;
+            state.isAnswered = false;
 
-            // Update the score display with the current question number
-            scoreEl.textContent = score;
-            totalQuestionsEl.textContent = currentQuestion;
+            // Update progress
+            displayQuestionNum.textContent = state.questionNumber;
+            progressBar.style.width = `${(state.questionNumber / MAX_QUESTIONS) * 100}%`;
 
-            // Randomly select verb, tense, and pronoun
+            // Get available tenses for difficulty
+            const availableTenses = DIFFICULTY[state.difficulty].tenses;
+
+            // Random selection
             const randomVerb = verbs[Math.floor(Math.random() * verbs.length)];
-            const randomTense = tenses[Math.floor(Math.random() * tenses.length)];
+            const randomTense = availableTenses[Math.floor(Math.random() * availableTenses.length)];
             const randomPronounIndex = Math.floor(Math.random() * pronouns.length);
-            const randomPronoun = pronouns[randomPronounIndex];
 
-            // Set the current correct answer
-            currentAnswer = randomVerb.conjugations[randomTense][randomPronounIndex];
+            state.currentVerb = randomVerb;
+            state.currentTense = randomTense;
+            state.currentPronounIndex = randomPronounIndex;
+            state.currentPronoun = pronouns[randomPronounIndex];
+            state.currentAnswer = randomVerb.conjugations[randomTense][randomPronounIndex];
 
-            // Update the UI
+            // Update UI
             verbInfinitiveEl.textContent = randomVerb.infinitive;
             verbTenseEl.textContent = randomTense;
             tenseExplanationEl.textContent = tenseExplanations[randomTense];
-            verbPronounEl.textContent = randomPronoun;
+            verbPronounEl.textContent = state.currentPronoun;
+
+            // Reset input
+            answerInput.value = '';
+            answerInput.disabled = false;
+            answerInput.focus();
+            btnCheck.disabled = false;
+            btnNext.classList.add('hidden');
+            btnExample.classList.remove('hidden');
+            btnExample.disabled = false;
+            exampleContainer.classList.add('hidden');
+            feedbackMessage.textContent = '';
+            feedbackPoints.textContent = '';
         }
 
         function checkAnswer() {
-            // Normalize both the user's input and the correct answer
-            const userAnswerNormalized = normalizeString(answerInput.value);
-            const correctAnswerNormalized = normalizeString(currentAnswer);
+            if (state.isAnswered) return;
+            state.isAnswered = true;
+
+            const userAnswer = normalizeString(answerInput.value);
+            const correctAnswer = normalizeString(state.currentAnswer);
+            const isCorrect = userAnswer === correctAnswer;
 
             answerInput.disabled = true;
-            submitBtn.disabled = true;
-            exampleBtn.disabled = true; // Disable example button after submitting
+            btnCheck.disabled = true;
+            btnExample.disabled = true;
 
-            if (userAnswerNormalized === correctAnswerNormalized) {
-                resultMessageEl.textContent = "Correct!";
-                resultMessageEl.style.color = '#34d399'; // Green
-                score++;
-                scoreEl.textContent = score;
+            if (isCorrect) {
+                // Calculate points
+                const multiplier = DIFFICULTY[state.difficulty].multiplier;
+                const streakBonus = state.streak * STREAK_BONUS;
+                const points = Math.floor(BASE_POINTS * multiplier) + streakBonus;
+
+                state.score += points;
+                state.streak++;
+                state.maxStreak = Math.max(state.maxStreak, state.streak);
+                state.correctAnswers++;
+
+                // Update UI
+                feedbackMessage.textContent = '✓ Correct!';
+                feedbackMessage.style.color = '#34d399';
+                feedbackPoints.textContent = `+${points} points${streakBonus > 0 ? ` (includes ${streakBonus} streak bonus!)` : ''}`;
+                displayScore.textContent = state.score;
             } else {
-                resultMessageEl.textContent = `Incorrect. The correct answer is: ${currentAnswer}`;
-                resultMessageEl.style.color = '#f87171'; // Red
+                state.streak = 0;
+
+                feedbackMessage.textContent = `✗ Incorrect. Answer: ${state.currentAnswer}`;
+                feedbackMessage.style.color = '#f87171';
+                feedbackPoints.textContent = '';
             }
 
-            // Show the next button
-            nextBtn.classList.remove('hidden');
+            updateStreakDisplay();
+            btnNext.classList.remove('hidden');
         }
 
-        function showFinalResults() {
-            verbInfinitiveEl.textContent = `Game Over!`;
-            verbTenseEl.textContent = '';
-            verbPronounEl.textContent = '';
-            tenseExplanationEl.textContent = '';
-            answerInput.value = '';
-            answerInput.disabled = true;
-            submitBtn.classList.add('hidden');
-            nextBtn.classList.add('hidden');
-            exampleBtn.classList.add('hidden');
-            exampleContainer.classList.add('hidden');
-            resultMessageEl.textContent = `You scored ${score} out of ${maxQuestions}!`;
-            resultMessageEl.style.color = '#fff';
-            startBtn.classList.remove('hidden');
-            totalQuestionsEl.textContent = maxQuestions; // Ensure the total is 10 at the end
+        function updateStreakDisplay() {
+            if (state.streak > 0) {
+                displayStreak.textContent = `🔥${state.streak}`;
+                displayStreak.classList.add('streak-fire');
+                setTimeout(() => displayStreak.classList.remove('streak-fire'), 500);
+            } else {
+                displayStreak.textContent = '';
+            }
         }
 
-        // --- Event Listeners ---
-        submitBtn.addEventListener('click', checkAnswer);
+        function endGame() {
+            // Check for high score
+            const previousHighScore = Storage.getHighScore();
+            const isNewHighScore = state.score > previousHighScore;
+
+            // Save score
+            const scoreEntry = {
+                id: generateUUID(),
+                playerName: state.player.name,
+                score: state.score,
+                difficulty: state.difficulty,
+                correctAnswers: state.correctAnswers,
+                maxStreak: state.maxStreak,
+                date: new Date().toISOString()
+            };
+            Storage.addScore(scoreEntry);
+
+            // Update results screen
+            finalScore.textContent = state.score;
+            finalCorrect.textContent = `${state.correctAnswers}/10`;
+            finalStreak.textContent = state.maxStreak;
+            finalDifficulty.textContent = DIFFICULTY[state.difficulty].label;
+
+            if (isNewHighScore && state.score > 0) {
+                highScoreAlert.classList.remove('hidden');
+            } else {
+                highScoreAlert.classList.add('hidden');
+            }
+
+            showScreen('results');
+        }
+
+        // ═══════════════════════════════════════════════════════════════
+        // LEADERBOARD
+        // ═══════════════════════════════════════════════════════════════
+        function renderLeaderboard() {
+            const scores = Storage.getScores();
+
+            if (scores.length === 0) {
+                leaderboardContent.innerHTML = `
+                    <div class="text-center text-gray-400 py-8">
+                        <p>No scores yet.</p>
+                        <p class="text-sm">Play a game to get on the board!</p>
+                    </div>
+                `;
+                return;
+            }
+
+            let html = `
+                <table class="w-full text-sm">
+                    <thead>
+                        <tr class="text-gray-400 border-b border-gray-600">
+                            <th class="py-2 text-left">#</th>
+                            <th class="py-2 text-left">Name</th>
+                            <th class="py-2 text-right">Score</th>
+                            <th class="py-2 text-right">Diff</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+            `;
+
+            scores.forEach((score, index) => {
+                const medal = index === 0 ? '🥇' : index === 1 ? '🥈' : index === 2 ? '🥉' : `${index + 1}`;
+                html += `
+                    <tr class="border-b border-gray-700">
+                        <td class="py-2">${medal}</td>
+                        <td class="py-2">${score.playerName}</td>
+                        <td class="py-2 text-right font-bold">${score.score}</td>
+                        <td class="py-2 text-right text-xs text-gray-400">${DIFFICULTY[score.difficulty]?.label || score.difficulty}</td>
+                    </tr>
+                `;
+            });
+
+            html += '</tbody></table>';
+            leaderboardContent.innerHTML = html;
+        }
+
+        // ═══════════════════════════════════════════════════════════════
+        // EVENT LISTENERS
+        // ═══════════════════════════════════════════════════════════════
+
+        // Difficulty Selection
+        difficultyBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                difficultyBtns.forEach(b => b.classList.remove('selected', 'ring-2', 'ring-white'));
+                btn.classList.add('selected', 'ring-2', 'ring-white');
+                state.difficulty = btn.dataset.difficulty;
+            });
+        });
+
+        // Start Game
+        btnStartGame.addEventListener('click', startGame);
+
+        // Check Answer
+        btnCheck.addEventListener('click', checkAnswer);
         answerInput.addEventListener('keypress', (e) => {
-            if (e.key === 'Enter' && !submitBtn.disabled) {
+            if (e.key === 'Enter' && !btnCheck.disabled) {
                 checkAnswer();
             }
         });
-        nextBtn.addEventListener('click', generateQuestion);
-        startBtn.addEventListener('click', startGame);
 
-        // New event listener for the example button
-        exampleBtn.addEventListener('click', () => {
-            const currentTense = verbTenseEl.textContent;
+        // Next Question
+        btnNext.addEventListener('click', generateQuestion);
 
-            // Check if there is an example for the current tense
-            if (tensesExamples && tensesExamples[currentTense]) {
-                const example = tensesExamples[currentTense];
+        // Example Button
+        btnExample.addEventListener('click', () => {
+            if (tensesExamples && tensesExamples[state.currentTense]) {
+                const example = tensesExamples[state.currentTense];
                 exampleSpanishEl.textContent = example.spanish;
                 exampleEnglishEl.textContent = example.english;
-
-                // Show the container and hide the button
                 exampleContainer.classList.remove('hidden');
-                exampleBtn.classList.add('hidden');
+                btnExample.classList.add('hidden');
             }
         });
 
-        // Initial call to start the game
-        startGame();
+        // Play Again
+        btnPlayAgain.addEventListener('click', startGame);
+
+        // Main Menu
+        btnMainMenu.addEventListener('click', () => showScreen('start'));
+
+        // Leaderboard
+        btnShowLeaderboard.addEventListener('click', () => {
+            renderLeaderboard();
+            showScreen('leaderboard');
+        });
+        btnCloseLeaderboard.addEventListener('click', () => showScreen('start'));
+        btnBackFromLeaderboard.addEventListener('click', () => showScreen('start'));
+
+        // ═══════════════════════════════════════════════════════════════
+        // INITIALIZATION
+        // ═══════════════════════════════════════════════════════════════
+        function init() {
+            // Load saved player data
+            const savedPlayer = Storage.getPlayer();
+            if (savedPlayer.name) {
+                playerNameInput.value = savedPlayer.name;
+            }
+            if (savedPlayer.lastDifficulty && DIFFICULTY[savedPlayer.lastDifficulty]) {
+                state.difficulty = savedPlayer.lastDifficulty;
+                difficultyBtns.forEach(btn => {
+                    btn.classList.remove('selected', 'ring-2', 'ring-white');
+                    if (btn.dataset.difficulty === savedPlayer.lastDifficulty) {
+                        btn.classList.add('selected', 'ring-2', 'ring-white');
+                    }
+                });
+            }
+
+            showScreen('start');
+        }
+
+        init();
     });
     </script>
 </body>
