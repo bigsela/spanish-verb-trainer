@@ -51,7 +51,7 @@ export function sessionScreen(app, { items, kind, back = 'hoy' }) {
       h('span', { class: 'chip tense' }, meta.name),
       chipText ? h('span', { class: `chip ${chipClass}` }, chipText) : null,
       h('div', { class: 'verb' }, inf),
-      h('div', { class: 'gloss' }, verb.english),
+      h('div', { class: 'gloss' }, `${verb.english} (${inf})`),
       h('div', { class: 'prompt' }, `${personLabel(data, tense, i)} `, h('span', { class: 'blank' }, '________')),
       h('div', { class: 'when' }, meta.when, ' · ', h('i', {}, meta.signals.join(', '))));
 
