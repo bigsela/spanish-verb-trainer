@@ -1,0 +1,5247 @@
+{
+ "persons": [
+  "yo",
+  "tú",
+  "él/ella/usted",
+  "nosotros",
+  "ellos/ellas/ustedes"
+ ],
+ "tenses": {
+  "presente": {
+   "name": "Presente",
+   "english": "Present",
+   "persons": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "when": "Now, habits and general truths.",
+   "signals": [
+    "hoy",
+    "siempre",
+    "todos los días"
+   ]
+  },
+  "preterito": {
+   "name": "Pretérito",
+   "english": "Simple past",
+   "persons": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "when": "Completed actions at a specific moment in the past.",
+   "signals": [
+    "ayer",
+    "la semana pasada",
+    "en 2020"
+   ]
+  },
+  "imperfecto": {
+   "name": "Imperfecto",
+   "english": "Imperfect (used to / was -ing)",
+   "persons": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "when": "Past habits, descriptions and background.",
+   "signals": [
+    "antes",
+    "siempre",
+    "cuando era niño"
+   ]
+  },
+  "progresivo": {
+   "name": "Progresivo",
+   "english": "Present progressive (estar + -ndo)",
+   "persons": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "when": "Happening right now.",
+   "signals": [
+    "ahora",
+    "en este momento"
+   ]
+  },
+  "futuro": {
+   "name": "Futuro",
+   "english": "Future",
+   "persons": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "when": "What will happen; also guesses about now.",
+   "signals": [
+    "mañana",
+    "el próximo año"
+   ]
+  },
+  "condicional": {
+   "name": "Condicional",
+   "english": "Conditional (would)",
+   "persons": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "when": "Would: polite requests and hypotheticals.",
+   "signals": [
+    "si pudiera…",
+    "me gustaría"
+   ]
+  },
+  "perfecto": {
+   "name": "Pretérito perfecto",
+   "english": "Present perfect (have done)",
+   "persons": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "when": "Past actions connected to the present.",
+   "signals": [
+    "ya",
+    "todavía no",
+    "alguna vez"
+   ]
+  },
+  "imperativo": {
+   "name": "Imperativo",
+   "english": "Commands",
+   "persons": [
+    1,
+    2,
+    4
+   ],
+   "when": "Telling someone to do something.",
+   "signals": [
+    "¡…!",
+    "por favor"
+   ]
+  },
+  "subjuntivo": {
+   "name": "Subjuntivo",
+   "english": "Present subjunctive",
+   "persons": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "when": "Wishes, doubts, emotions: quiero que…, ojalá…",
+   "signals": [
+    "que",
+    "ojalá",
+    "es importante que"
+   ]
+  }
+ },
+ "verbs": [
+  {
+   "infinitive": "ser",
+   "english": "to be (identity, traits)",
+   "rank": 1,
+   "group": "irregular",
+   "forms": {
+    "presente": [
+     "soy",
+     "eres",
+     "es",
+     "somos",
+     "son"
+    ],
+    "preterito": [
+     "fui",
+     "fuiste",
+     "fue",
+     "fuimos",
+     "fueron"
+    ],
+    "imperfecto": [
+     "era",
+     "eras",
+     "era",
+     "éramos",
+     "eran"
+    ],
+    "progresivo": [
+     "estoy siendo",
+     "estás siendo",
+     "está siendo",
+     "estamos siendo",
+     "están siendo"
+    ],
+    "futuro": [
+     "seré",
+     "serás",
+     "será",
+     "seremos",
+     "serán"
+    ],
+    "condicional": [
+     "sería",
+     "serías",
+     "sería",
+     "seríamos",
+     "serían"
+    ],
+    "perfecto": [
+     "he sido",
+     "has sido",
+     "ha sido",
+     "hemos sido",
+     "han sido"
+    ],
+    "imperativo": [
+     "sé",
+     "sea",
+     "sean"
+    ],
+    "subjuntivo": [
+     "sea",
+     "seas",
+     "sea",
+     "seamos",
+     "sean"
+    ]
+   },
+   "notes": {
+    "preterito": "ser and ir share the same pretérito: fui, fuiste, fue…",
+    "imperfecto": "Only 3 verbs are irregular in the imperfecto: ir (iba), ser (era), ver (veía)."
+   }
+  },
+  {
+   "infinitive": "estar",
+   "english": "to be (state, location)",
+   "rank": 2,
+   "group": "irregular",
+   "forms": {
+    "presente": [
+     "estoy",
+     "estás",
+     "está",
+     "estamos",
+     "están"
+    ],
+    "preterito": [
+     "estuve",
+     "estuviste",
+     "estuvo",
+     "estuvimos",
+     "estuvieron"
+    ],
+    "imperfecto": [
+     "estaba",
+     "estabas",
+     "estaba",
+     "estábamos",
+     "estaban"
+    ],
+    "futuro": [
+     "estaré",
+     "estarás",
+     "estará",
+     "estaremos",
+     "estarán"
+    ],
+    "condicional": [
+     "estaría",
+     "estarías",
+     "estaría",
+     "estaríamos",
+     "estarían"
+    ],
+    "perfecto": [
+     "he estado",
+     "has estado",
+     "ha estado",
+     "hemos estado",
+     "han estado"
+    ],
+    "imperativo": [
+     "está",
+     "esté",
+     "estén"
+    ],
+    "subjuntivo": [
+     "esté",
+     "estés",
+     "esté",
+     "estemos",
+     "estén"
+    ]
+   }
+  },
+  {
+   "infinitive": "tener",
+   "english": "to have",
+   "rank": 3,
+   "group": "irregular",
+   "forms": {
+    "presente": [
+     "tengo",
+     "tienes",
+     "tiene",
+     "tenemos",
+     "tienen"
+    ],
+    "preterito": [
+     "tuve",
+     "tuviste",
+     "tuvo",
+     "tuvimos",
+     "tuvieron"
+    ],
+    "imperfecto": [
+     "tenía",
+     "tenías",
+     "tenía",
+     "teníamos",
+     "tenían"
+    ],
+    "progresivo": [
+     "estoy teniendo",
+     "estás teniendo",
+     "está teniendo",
+     "estamos teniendo",
+     "están teniendo"
+    ],
+    "futuro": [
+     "tendré",
+     "tendrás",
+     "tendrá",
+     "tendremos",
+     "tendrán"
+    ],
+    "condicional": [
+     "tendría",
+     "tendrías",
+     "tendría",
+     "tendríamos",
+     "tendrían"
+    ],
+    "perfecto": [
+     "he tenido",
+     "has tenido",
+     "ha tenido",
+     "hemos tenido",
+     "han tenido"
+    ],
+    "imperativo": [
+     "ten",
+     "tenga",
+     "tengan"
+    ],
+    "subjuntivo": [
+     "tenga",
+     "tengas",
+     "tenga",
+     "tengamos",
+     "tengan"
+    ]
+   }
+  },
+  {
+   "infinitive": "hacer",
+   "english": "to do, to make",
+   "rank": 4,
+   "group": "irregular",
+   "forms": {
+    "presente": [
+     "hago",
+     "haces",
+     "hace",
+     "hacemos",
+     "hacen"
+    ],
+    "preterito": [
+     "hice",
+     "hiciste",
+     "hizo",
+     "hicimos",
+     "hicieron"
+    ],
+    "imperfecto": [
+     "hacía",
+     "hacías",
+     "hacía",
+     "hacíamos",
+     "hacían"
+    ],
+    "progresivo": [
+     "estoy haciendo",
+     "estás haciendo",
+     "está haciendo",
+     "estamos haciendo",
+     "están haciendo"
+    ],
+    "futuro": [
+     "haré",
+     "harás",
+     "hará",
+     "haremos",
+     "harán"
+    ],
+    "condicional": [
+     "haría",
+     "harías",
+     "haría",
+     "haríamos",
+     "harían"
+    ],
+    "perfecto": [
+     "he hecho",
+     "has hecho",
+     "ha hecho",
+     "hemos hecho",
+     "han hecho"
+    ],
+    "imperativo": [
+     "haz",
+     "haga",
+     "hagan"
+    ],
+    "subjuntivo": [
+     "haga",
+     "hagas",
+     "haga",
+     "hagamos",
+     "hagan"
+    ]
+   }
+  },
+  {
+   "infinitive": "poder",
+   "english": "to be able to, can",
+   "rank": 5,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "puedo",
+     "puedes",
+     "puede",
+     "podemos",
+     "pueden"
+    ],
+    "preterito": [
+     "pude",
+     "pudiste",
+     "pudo",
+     "pudimos",
+     "pudieron"
+    ],
+    "imperfecto": [
+     "podía",
+     "podías",
+     "podía",
+     "podíamos",
+     "podían"
+    ],
+    "futuro": [
+     "podré",
+     "podrás",
+     "podrá",
+     "podremos",
+     "podrán"
+    ],
+    "condicional": [
+     "podría",
+     "podrías",
+     "podría",
+     "podríamos",
+     "podrían"
+    ],
+    "perfecto": [
+     "he podido",
+     "has podido",
+     "ha podido",
+     "hemos podido",
+     "han podido"
+    ],
+    "imperativo": [
+     "puede",
+     "pueda",
+     "puedan"
+    ],
+    "subjuntivo": [
+     "pueda",
+     "puedas",
+     "pueda",
+     "podamos",
+     "puedan"
+    ]
+   }
+  },
+  {
+   "infinitive": "decir",
+   "english": "to say, to tell",
+   "rank": 6,
+   "group": "irregular",
+   "forms": {
+    "presente": [
+     "digo",
+     "dices",
+     "dice",
+     "decimos",
+     "dicen"
+    ],
+    "preterito": [
+     "dije",
+     "dijiste",
+     "dijo",
+     "dijimos",
+     "dijeron"
+    ],
+    "imperfecto": [
+     "decía",
+     "decías",
+     "decía",
+     "decíamos",
+     "decían"
+    ],
+    "progresivo": [
+     "estoy diciendo",
+     "estás diciendo",
+     "está diciendo",
+     "estamos diciendo",
+     "están diciendo"
+    ],
+    "futuro": [
+     "diré",
+     "dirás",
+     "dirá",
+     "diremos",
+     "dirán"
+    ],
+    "condicional": [
+     "diría",
+     "dirías",
+     "diría",
+     "diríamos",
+     "dirían"
+    ],
+    "perfecto": [
+     "he dicho",
+     "has dicho",
+     "ha dicho",
+     "hemos dicho",
+     "han dicho"
+    ],
+    "imperativo": [
+     "di",
+     "diga",
+     "digan"
+    ],
+    "subjuntivo": [
+     "diga",
+     "digas",
+     "diga",
+     "digamos",
+     "digan"
+    ]
+   }
+  },
+  {
+   "infinitive": "ir",
+   "english": "to go",
+   "rank": 7,
+   "group": "irregular",
+   "forms": {
+    "presente": [
+     "voy",
+     "vas",
+     "va",
+     "vamos",
+     "van"
+    ],
+    "preterito": [
+     "fui",
+     "fuiste",
+     "fue",
+     "fuimos",
+     "fueron"
+    ],
+    "imperfecto": [
+     "iba",
+     "ibas",
+     "iba",
+     "íbamos",
+     "iban"
+    ],
+    "progresivo": [
+     "estoy yendo",
+     "estás yendo",
+     "está yendo",
+     "estamos yendo",
+     "están yendo"
+    ],
+    "futuro": [
+     "iré",
+     "irás",
+     "irá",
+     "iremos",
+     "irán"
+    ],
+    "condicional": [
+     "iría",
+     "irías",
+     "iría",
+     "iríamos",
+     "irían"
+    ],
+    "perfecto": [
+     "he ido",
+     "has ido",
+     "ha ido",
+     "hemos ido",
+     "han ido"
+    ],
+    "imperativo": [
+     "ve",
+     "vaya",
+     "vayan"
+    ],
+    "subjuntivo": [
+     "vaya",
+     "vayas",
+     "vaya",
+     "vayamos",
+     "vayan"
+    ]
+   },
+   "notes": {
+    "preterito": "ir and ser share the same pretérito: fui, fuiste, fue…",
+    "imperfecto": "Only 3 verbs are irregular in the imperfecto: ir (iba), ser (era), ver (veía)."
+   }
+  },
+  {
+   "infinitive": "ver",
+   "english": "to see",
+   "rank": 8,
+   "group": "irregular",
+   "forms": {
+    "presente": [
+     "veo",
+     "ves",
+     "ve",
+     "vemos",
+     "ven"
+    ],
+    "preterito": [
+     "vi",
+     "viste",
+     "vio",
+     "vimos",
+     "vieron"
+    ],
+    "imperfecto": [
+     "veía",
+     "veías",
+     "veía",
+     "veíamos",
+     "veían"
+    ],
+    "progresivo": [
+     "estoy viendo",
+     "estás viendo",
+     "está viendo",
+     "estamos viendo",
+     "están viendo"
+    ],
+    "futuro": [
+     "veré",
+     "verás",
+     "verá",
+     "veremos",
+     "verán"
+    ],
+    "condicional": [
+     "vería",
+     "verías",
+     "vería",
+     "veríamos",
+     "verían"
+    ],
+    "perfecto": [
+     "he visto",
+     "has visto",
+     "ha visto",
+     "hemos visto",
+     "han visto"
+    ],
+    "imperativo": [
+     "ve",
+     "vea",
+     "vean"
+    ],
+    "subjuntivo": [
+     "vea",
+     "veas",
+     "vea",
+     "veamos",
+     "vean"
+    ]
+   },
+   "notes": {
+    "imperfecto": "Only 3 verbs are irregular in the imperfecto: ir (iba), ser (era), ver (veía)."
+   }
+  },
+  {
+   "infinitive": "dar",
+   "english": "to give",
+   "rank": 9,
+   "group": "irregular",
+   "forms": {
+    "presente": [
+     "doy",
+     "das",
+     "da",
+     "damos",
+     "dan"
+    ],
+    "preterito": [
+     "di",
+     "diste",
+     "dio",
+     "dimos",
+     "dieron"
+    ],
+    "imperfecto": [
+     "daba",
+     "dabas",
+     "daba",
+     "dábamos",
+     "daban"
+    ],
+    "progresivo": [
+     "estoy dando",
+     "estás dando",
+     "está dando",
+     "estamos dando",
+     "están dando"
+    ],
+    "futuro": [
+     "daré",
+     "darás",
+     "dará",
+     "daremos",
+     "darán"
+    ],
+    "condicional": [
+     "daría",
+     "darías",
+     "daría",
+     "daríamos",
+     "darían"
+    ],
+    "perfecto": [
+     "he dado",
+     "has dado",
+     "ha dado",
+     "hemos dado",
+     "han dado"
+    ],
+    "imperativo": [
+     "da",
+     "dé",
+     "den"
+    ],
+    "subjuntivo": [
+     "dé",
+     "des",
+     "dé",
+     "demos",
+     "den"
+    ]
+   },
+   "notes": {
+    "preterito": "dar uses -er/-ir endings in the pretérito: di, diste, dio."
+   }
+  },
+  {
+   "infinitive": "saber",
+   "english": "to know (facts)",
+   "rank": 10,
+   "group": "irregular",
+   "forms": {
+    "presente": [
+     "sé",
+     "sabes",
+     "sabe",
+     "sabemos",
+     "saben"
+    ],
+    "preterito": [
+     "supe",
+     "supiste",
+     "supo",
+     "supimos",
+     "supieron"
+    ],
+    "imperfecto": [
+     "sabía",
+     "sabías",
+     "sabía",
+     "sabíamos",
+     "sabían"
+    ],
+    "futuro": [
+     "sabré",
+     "sabrás",
+     "sabrá",
+     "sabremos",
+     "sabrán"
+    ],
+    "condicional": [
+     "sabría",
+     "sabrías",
+     "sabría",
+     "sabríamos",
+     "sabrían"
+    ],
+    "perfecto": [
+     "he sabido",
+     "has sabido",
+     "ha sabido",
+     "hemos sabido",
+     "han sabido"
+    ],
+    "imperativo": [
+     "sabe",
+     "sepa",
+     "sepan"
+    ],
+    "subjuntivo": [
+     "sepa",
+     "sepas",
+     "sepa",
+     "sepamos",
+     "sepan"
+    ]
+   }
+  },
+  {
+   "infinitive": "querer",
+   "english": "to want, to love",
+   "rank": 11,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "quiero",
+     "quieres",
+     "quiere",
+     "queremos",
+     "quieren"
+    ],
+    "preterito": [
+     "quise",
+     "quisiste",
+     "quiso",
+     "quisimos",
+     "quisieron"
+    ],
+    "imperfecto": [
+     "quería",
+     "querías",
+     "quería",
+     "queríamos",
+     "querían"
+    ],
+    "futuro": [
+     "querré",
+     "querrás",
+     "querrá",
+     "querremos",
+     "querrán"
+    ],
+    "condicional": [
+     "querría",
+     "querrías",
+     "querría",
+     "querríamos",
+     "querrían"
+    ],
+    "perfecto": [
+     "he querido",
+     "has querido",
+     "ha querido",
+     "hemos querido",
+     "han querido"
+    ],
+    "imperativo": [
+     "quiere",
+     "quiera",
+     "quieran"
+    ],
+    "subjuntivo": [
+     "quiera",
+     "quieras",
+     "quiera",
+     "queramos",
+     "quieran"
+    ]
+   }
+  },
+  {
+   "infinitive": "llegar",
+   "english": "to arrive",
+   "rank": 12,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "llego",
+     "llegas",
+     "llega",
+     "llegamos",
+     "llegan"
+    ],
+    "preterito": [
+     "llegué",
+     "llegaste",
+     "llegó",
+     "llegamos",
+     "llegaron"
+    ],
+    "imperfecto": [
+     "llegaba",
+     "llegabas",
+     "llegaba",
+     "llegábamos",
+     "llegaban"
+    ],
+    "progresivo": [
+     "estoy llegando",
+     "estás llegando",
+     "está llegando",
+     "estamos llegando",
+     "están llegando"
+    ],
+    "futuro": [
+     "llegaré",
+     "llegarás",
+     "llegará",
+     "llegaremos",
+     "llegarán"
+    ],
+    "condicional": [
+     "llegaría",
+     "llegarías",
+     "llegaría",
+     "llegaríamos",
+     "llegarían"
+    ],
+    "perfecto": [
+     "he llegado",
+     "has llegado",
+     "ha llegado",
+     "hemos llegado",
+     "han llegado"
+    ],
+    "imperativo": [
+     "llega",
+     "llegue",
+     "lleguen"
+    ],
+    "subjuntivo": [
+     "llegue",
+     "llegues",
+     "llegue",
+     "lleguemos",
+     "lleguen"
+    ]
+   }
+  },
+  {
+   "infinitive": "pasar",
+   "english": "to pass, to happen, to spend",
+   "rank": 13,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "paso",
+     "pasas",
+     "pasa",
+     "pasamos",
+     "pasan"
+    ],
+    "preterito": [
+     "pasé",
+     "pasaste",
+     "pasó",
+     "pasamos",
+     "pasaron"
+    ],
+    "imperfecto": [
+     "pasaba",
+     "pasabas",
+     "pasaba",
+     "pasábamos",
+     "pasaban"
+    ],
+    "progresivo": [
+     "estoy pasando",
+     "estás pasando",
+     "está pasando",
+     "estamos pasando",
+     "están pasando"
+    ],
+    "futuro": [
+     "pasaré",
+     "pasarás",
+     "pasará",
+     "pasaremos",
+     "pasarán"
+    ],
+    "condicional": [
+     "pasaría",
+     "pasarías",
+     "pasaría",
+     "pasaríamos",
+     "pasarían"
+    ],
+    "perfecto": [
+     "he pasado",
+     "has pasado",
+     "ha pasado",
+     "hemos pasado",
+     "han pasado"
+    ],
+    "imperativo": [
+     "pasa",
+     "pase",
+     "pasen"
+    ],
+    "subjuntivo": [
+     "pase",
+     "pases",
+     "pase",
+     "pasemos",
+     "pasen"
+    ]
+   }
+  },
+  {
+   "infinitive": "deber",
+   "english": "to owe, must",
+   "rank": 14,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "debo",
+     "debes",
+     "debe",
+     "debemos",
+     "deben"
+    ],
+    "preterito": [
+     "debí",
+     "debiste",
+     "debió",
+     "debimos",
+     "debieron"
+    ],
+    "imperfecto": [
+     "debía",
+     "debías",
+     "debía",
+     "debíamos",
+     "debían"
+    ],
+    "futuro": [
+     "deberé",
+     "deberás",
+     "deberá",
+     "deberemos",
+     "deberán"
+    ],
+    "condicional": [
+     "debería",
+     "deberías",
+     "debería",
+     "deberíamos",
+     "deberían"
+    ],
+    "perfecto": [
+     "he debido",
+     "has debido",
+     "ha debido",
+     "hemos debido",
+     "han debido"
+    ],
+    "imperativo": [
+     "debe",
+     "deba",
+     "deban"
+    ],
+    "subjuntivo": [
+     "deba",
+     "debas",
+     "deba",
+     "debamos",
+     "deban"
+    ]
+   }
+  },
+  {
+   "infinitive": "poner",
+   "english": "to put",
+   "rank": 15,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "pongo",
+     "pones",
+     "pone",
+     "ponemos",
+     "ponen"
+    ],
+    "preterito": [
+     "puse",
+     "pusiste",
+     "puso",
+     "pusimos",
+     "pusieron"
+    ],
+    "imperfecto": [
+     "ponía",
+     "ponías",
+     "ponía",
+     "poníamos",
+     "ponían"
+    ],
+    "progresivo": [
+     "estoy poniendo",
+     "estás poniendo",
+     "está poniendo",
+     "estamos poniendo",
+     "están poniendo"
+    ],
+    "futuro": [
+     "pondré",
+     "pondrás",
+     "pondrá",
+     "pondremos",
+     "pondrán"
+    ],
+    "condicional": [
+     "pondría",
+     "pondrías",
+     "pondría",
+     "pondríamos",
+     "pondrían"
+    ],
+    "perfecto": [
+     "he puesto",
+     "has puesto",
+     "ha puesto",
+     "hemos puesto",
+     "han puesto"
+    ],
+    "imperativo": [
+     "pon",
+     "ponga",
+     "pongan"
+    ],
+    "subjuntivo": [
+     "ponga",
+     "pongas",
+     "ponga",
+     "pongamos",
+     "pongan"
+    ]
+   }
+  },
+  {
+   "infinitive": "parecer",
+   "english": "to seem",
+   "rank": 16,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "parezco",
+     "pareces",
+     "parece",
+     "parecemos",
+     "parecen"
+    ],
+    "preterito": [
+     "parecí",
+     "pareciste",
+     "pareció",
+     "parecimos",
+     "parecieron"
+    ],
+    "imperfecto": [
+     "parecía",
+     "parecías",
+     "parecía",
+     "parecíamos",
+     "parecían"
+    ],
+    "futuro": [
+     "pareceré",
+     "parecerás",
+     "parecerá",
+     "pareceremos",
+     "parecerán"
+    ],
+    "condicional": [
+     "parecería",
+     "parecerías",
+     "parecería",
+     "pareceríamos",
+     "parecerían"
+    ],
+    "perfecto": [
+     "he parecido",
+     "has parecido",
+     "ha parecido",
+     "hemos parecido",
+     "han parecido"
+    ],
+    "imperativo": [
+     "parece",
+     "parezca",
+     "parezcan"
+    ],
+    "subjuntivo": [
+     "parezca",
+     "parezcas",
+     "parezca",
+     "parezcamos",
+     "parezcan"
+    ]
+   }
+  },
+  {
+   "infinitive": "quedar",
+   "english": "to stay, to remain",
+   "rank": 17,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "quedo",
+     "quedas",
+     "queda",
+     "quedamos",
+     "quedan"
+    ],
+    "preterito": [
+     "quedé",
+     "quedaste",
+     "quedó",
+     "quedamos",
+     "quedaron"
+    ],
+    "imperfecto": [
+     "quedaba",
+     "quedabas",
+     "quedaba",
+     "quedábamos",
+     "quedaban"
+    ],
+    "progresivo": [
+     "estoy quedando",
+     "estás quedando",
+     "está quedando",
+     "estamos quedando",
+     "están quedando"
+    ],
+    "futuro": [
+     "quedaré",
+     "quedarás",
+     "quedará",
+     "quedaremos",
+     "quedarán"
+    ],
+    "condicional": [
+     "quedaría",
+     "quedarías",
+     "quedaría",
+     "quedaríamos",
+     "quedarían"
+    ],
+    "perfecto": [
+     "he quedado",
+     "has quedado",
+     "ha quedado",
+     "hemos quedado",
+     "han quedado"
+    ],
+    "imperativo": [
+     "queda",
+     "quede",
+     "queden"
+    ],
+    "subjuntivo": [
+     "quede",
+     "quedes",
+     "quede",
+     "quedemos",
+     "queden"
+    ]
+   }
+  },
+  {
+   "infinitive": "creer",
+   "english": "to believe",
+   "rank": 18,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "creo",
+     "crees",
+     "cree",
+     "creemos",
+     "creen"
+    ],
+    "preterito": [
+     "creí",
+     "creíste",
+     "creyó",
+     "creímos",
+     "creyeron"
+    ],
+    "imperfecto": [
+     "creía",
+     "creías",
+     "creía",
+     "creíamos",
+     "creían"
+    ],
+    "progresivo": [
+     "estoy creyendo",
+     "estás creyendo",
+     "está creyendo",
+     "estamos creyendo",
+     "están creyendo"
+    ],
+    "futuro": [
+     "creeré",
+     "creerás",
+     "creerá",
+     "creeremos",
+     "creerán"
+    ],
+    "condicional": [
+     "creería",
+     "creerías",
+     "creería",
+     "creeríamos",
+     "creerían"
+    ],
+    "perfecto": [
+     "he creído",
+     "has creído",
+     "ha creído",
+     "hemos creído",
+     "han creído"
+    ],
+    "imperativo": [
+     "cree",
+     "crea",
+     "crean"
+    ],
+    "subjuntivo": [
+     "crea",
+     "creas",
+     "crea",
+     "creamos",
+     "crean"
+    ]
+   }
+  },
+  {
+   "infinitive": "hablar",
+   "english": "to speak",
+   "rank": 19,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "hablo",
+     "hablas",
+     "habla",
+     "hablamos",
+     "hablan"
+    ],
+    "preterito": [
+     "hablé",
+     "hablaste",
+     "habló",
+     "hablamos",
+     "hablaron"
+    ],
+    "imperfecto": [
+     "hablaba",
+     "hablabas",
+     "hablaba",
+     "hablábamos",
+     "hablaban"
+    ],
+    "progresivo": [
+     "estoy hablando",
+     "estás hablando",
+     "está hablando",
+     "estamos hablando",
+     "están hablando"
+    ],
+    "futuro": [
+     "hablaré",
+     "hablarás",
+     "hablará",
+     "hablaremos",
+     "hablarán"
+    ],
+    "condicional": [
+     "hablaría",
+     "hablarías",
+     "hablaría",
+     "hablaríamos",
+     "hablarían"
+    ],
+    "perfecto": [
+     "he hablado",
+     "has hablado",
+     "ha hablado",
+     "hemos hablado",
+     "han hablado"
+    ],
+    "imperativo": [
+     "habla",
+     "hable",
+     "hablen"
+    ],
+    "subjuntivo": [
+     "hable",
+     "hables",
+     "hable",
+     "hablemos",
+     "hablen"
+    ]
+   }
+  },
+  {
+   "infinitive": "llevar",
+   "english": "to carry, to take, to wear",
+   "rank": 20,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "llevo",
+     "llevas",
+     "lleva",
+     "llevamos",
+     "llevan"
+    ],
+    "preterito": [
+     "llevé",
+     "llevaste",
+     "llevó",
+     "llevamos",
+     "llevaron"
+    ],
+    "imperfecto": [
+     "llevaba",
+     "llevabas",
+     "llevaba",
+     "llevábamos",
+     "llevaban"
+    ],
+    "progresivo": [
+     "estoy llevando",
+     "estás llevando",
+     "está llevando",
+     "estamos llevando",
+     "están llevando"
+    ],
+    "futuro": [
+     "llevaré",
+     "llevarás",
+     "llevará",
+     "llevaremos",
+     "llevarán"
+    ],
+    "condicional": [
+     "llevaría",
+     "llevarías",
+     "llevaría",
+     "llevaríamos",
+     "llevarían"
+    ],
+    "perfecto": [
+     "he llevado",
+     "has llevado",
+     "ha llevado",
+     "hemos llevado",
+     "han llevado"
+    ],
+    "imperativo": [
+     "lleva",
+     "lleve",
+     "lleven"
+    ],
+    "subjuntivo": [
+     "lleve",
+     "lleves",
+     "lleve",
+     "llevemos",
+     "lleven"
+    ]
+   }
+  },
+  {
+   "infinitive": "dejar",
+   "english": "to leave, to let",
+   "rank": 21,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "dejo",
+     "dejas",
+     "deja",
+     "dejamos",
+     "dejan"
+    ],
+    "preterito": [
+     "dejé",
+     "dejaste",
+     "dejó",
+     "dejamos",
+     "dejaron"
+    ],
+    "imperfecto": [
+     "dejaba",
+     "dejabas",
+     "dejaba",
+     "dejábamos",
+     "dejaban"
+    ],
+    "progresivo": [
+     "estoy dejando",
+     "estás dejando",
+     "está dejando",
+     "estamos dejando",
+     "están dejando"
+    ],
+    "futuro": [
+     "dejaré",
+     "dejarás",
+     "dejará",
+     "dejaremos",
+     "dejarán"
+    ],
+    "condicional": [
+     "dejaría",
+     "dejarías",
+     "dejaría",
+     "dejaríamos",
+     "dejarían"
+    ],
+    "perfecto": [
+     "he dejado",
+     "has dejado",
+     "ha dejado",
+     "hemos dejado",
+     "han dejado"
+    ],
+    "imperativo": [
+     "deja",
+     "deje",
+     "dejen"
+    ],
+    "subjuntivo": [
+     "deje",
+     "dejes",
+     "deje",
+     "dejemos",
+     "dejen"
+    ]
+   }
+  },
+  {
+   "infinitive": "seguir",
+   "english": "to follow, to continue",
+   "rank": 22,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "sigo",
+     "sigues",
+     "sigue",
+     "seguimos",
+     "siguen"
+    ],
+    "preterito": [
+     "seguí",
+     "seguiste",
+     "siguió",
+     "seguimos",
+     "siguieron"
+    ],
+    "imperfecto": [
+     "seguía",
+     "seguías",
+     "seguía",
+     "seguíamos",
+     "seguían"
+    ],
+    "progresivo": [
+     "estoy siguiendo",
+     "estás siguiendo",
+     "está siguiendo",
+     "estamos siguiendo",
+     "están siguiendo"
+    ],
+    "futuro": [
+     "seguiré",
+     "seguirás",
+     "seguirá",
+     "seguiremos",
+     "seguirán"
+    ],
+    "condicional": [
+     "seguiría",
+     "seguirías",
+     "seguiría",
+     "seguiríamos",
+     "seguirían"
+    ],
+    "perfecto": [
+     "he seguido",
+     "has seguido",
+     "ha seguido",
+     "hemos seguido",
+     "han seguido"
+    ],
+    "imperativo": [
+     "sigue",
+     "siga",
+     "sigan"
+    ],
+    "subjuntivo": [
+     "siga",
+     "sigas",
+     "siga",
+     "sigamos",
+     "sigan"
+    ]
+   }
+  },
+  {
+   "infinitive": "encontrar",
+   "english": "to find",
+   "rank": 23,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "encuentro",
+     "encuentras",
+     "encuentra",
+     "encontramos",
+     "encuentran"
+    ],
+    "preterito": [
+     "encontré",
+     "encontraste",
+     "encontró",
+     "encontramos",
+     "encontraron"
+    ],
+    "imperfecto": [
+     "encontraba",
+     "encontrabas",
+     "encontraba",
+     "encontrábamos",
+     "encontraban"
+    ],
+    "progresivo": [
+     "estoy encontrando",
+     "estás encontrando",
+     "está encontrando",
+     "estamos encontrando",
+     "están encontrando"
+    ],
+    "futuro": [
+     "encontraré",
+     "encontrarás",
+     "encontrará",
+     "encontraremos",
+     "encontrarán"
+    ],
+    "condicional": [
+     "encontraría",
+     "encontrarías",
+     "encontraría",
+     "encontraríamos",
+     "encontrarían"
+    ],
+    "perfecto": [
+     "he encontrado",
+     "has encontrado",
+     "ha encontrado",
+     "hemos encontrado",
+     "han encontrado"
+    ],
+    "imperativo": [
+     "encuentra",
+     "encuentre",
+     "encuentren"
+    ],
+    "subjuntivo": [
+     "encuentre",
+     "encuentres",
+     "encuentre",
+     "encontremos",
+     "encuentren"
+    ]
+   }
+  },
+  {
+   "infinitive": "llamar",
+   "english": "to call",
+   "rank": 24,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "llamo",
+     "llamas",
+     "llama",
+     "llamamos",
+     "llaman"
+    ],
+    "preterito": [
+     "llamé",
+     "llamaste",
+     "llamó",
+     "llamamos",
+     "llamaron"
+    ],
+    "imperfecto": [
+     "llamaba",
+     "llamabas",
+     "llamaba",
+     "llamábamos",
+     "llamaban"
+    ],
+    "progresivo": [
+     "estoy llamando",
+     "estás llamando",
+     "está llamando",
+     "estamos llamando",
+     "están llamando"
+    ],
+    "futuro": [
+     "llamaré",
+     "llamarás",
+     "llamará",
+     "llamaremos",
+     "llamarán"
+    ],
+    "condicional": [
+     "llamaría",
+     "llamarías",
+     "llamaría",
+     "llamaríamos",
+     "llamarían"
+    ],
+    "perfecto": [
+     "he llamado",
+     "has llamado",
+     "ha llamado",
+     "hemos llamado",
+     "han llamado"
+    ],
+    "imperativo": [
+     "llama",
+     "llame",
+     "llamen"
+    ],
+    "subjuntivo": [
+     "llame",
+     "llames",
+     "llame",
+     "llamemos",
+     "llamen"
+    ]
+   }
+  },
+  {
+   "infinitive": "venir",
+   "english": "to come",
+   "rank": 25,
+   "group": "irregular",
+   "forms": {
+    "presente": [
+     "vengo",
+     "vienes",
+     "viene",
+     "venimos",
+     "vienen"
+    ],
+    "preterito": [
+     "vine",
+     "viniste",
+     "vino",
+     "vinimos",
+     "vinieron"
+    ],
+    "imperfecto": [
+     "venía",
+     "venías",
+     "venía",
+     "veníamos",
+     "venían"
+    ],
+    "progresivo": [
+     "estoy viniendo",
+     "estás viniendo",
+     "está viniendo",
+     "estamos viniendo",
+     "están viniendo"
+    ],
+    "futuro": [
+     "vendré",
+     "vendrás",
+     "vendrá",
+     "vendremos",
+     "vendrán"
+    ],
+    "condicional": [
+     "vendría",
+     "vendrías",
+     "vendría",
+     "vendríamos",
+     "vendrían"
+    ],
+    "perfecto": [
+     "he venido",
+     "has venido",
+     "ha venido",
+     "hemos venido",
+     "han venido"
+    ],
+    "imperativo": [
+     "ven",
+     "venga",
+     "vengan"
+    ],
+    "subjuntivo": [
+     "venga",
+     "vengas",
+     "venga",
+     "vengamos",
+     "vengan"
+    ]
+   }
+  },
+  {
+   "infinitive": "pensar",
+   "english": "to think",
+   "rank": 26,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "pienso",
+     "piensas",
+     "piensa",
+     "pensamos",
+     "piensan"
+    ],
+    "preterito": [
+     "pensé",
+     "pensaste",
+     "pensó",
+     "pensamos",
+     "pensaron"
+    ],
+    "imperfecto": [
+     "pensaba",
+     "pensabas",
+     "pensaba",
+     "pensábamos",
+     "pensaban"
+    ],
+    "progresivo": [
+     "estoy pensando",
+     "estás pensando",
+     "está pensando",
+     "estamos pensando",
+     "están pensando"
+    ],
+    "futuro": [
+     "pensaré",
+     "pensarás",
+     "pensará",
+     "pensaremos",
+     "pensarán"
+    ],
+    "condicional": [
+     "pensaría",
+     "pensarías",
+     "pensaría",
+     "pensaríamos",
+     "pensarían"
+    ],
+    "perfecto": [
+     "he pensado",
+     "has pensado",
+     "ha pensado",
+     "hemos pensado",
+     "han pensado"
+    ],
+    "imperativo": [
+     "piensa",
+     "piense",
+     "piensen"
+    ],
+    "subjuntivo": [
+     "piense",
+     "pienses",
+     "piense",
+     "pensemos",
+     "piensen"
+    ]
+   }
+  },
+  {
+   "infinitive": "salir",
+   "english": "to go out, to leave",
+   "rank": 27,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "salgo",
+     "sales",
+     "sale",
+     "salimos",
+     "salen"
+    ],
+    "preterito": [
+     "salí",
+     "saliste",
+     "salió",
+     "salimos",
+     "salieron"
+    ],
+    "imperfecto": [
+     "salía",
+     "salías",
+     "salía",
+     "salíamos",
+     "salían"
+    ],
+    "progresivo": [
+     "estoy saliendo",
+     "estás saliendo",
+     "está saliendo",
+     "estamos saliendo",
+     "están saliendo"
+    ],
+    "futuro": [
+     "saldré",
+     "saldrás",
+     "saldrá",
+     "saldremos",
+     "saldrán"
+    ],
+    "condicional": [
+     "saldría",
+     "saldrías",
+     "saldría",
+     "saldríamos",
+     "saldrían"
+    ],
+    "perfecto": [
+     "he salido",
+     "has salido",
+     "ha salido",
+     "hemos salido",
+     "han salido"
+    ],
+    "imperativo": [
+     "sal",
+     "salga",
+     "salgan"
+    ],
+    "subjuntivo": [
+     "salga",
+     "salgas",
+     "salga",
+     "salgamos",
+     "salgan"
+    ]
+   }
+  },
+  {
+   "infinitive": "volver",
+   "english": "to return",
+   "rank": 28,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "vuelvo",
+     "vuelves",
+     "vuelve",
+     "volvemos",
+     "vuelven"
+    ],
+    "preterito": [
+     "volví",
+     "volviste",
+     "volvió",
+     "volvimos",
+     "volvieron"
+    ],
+    "imperfecto": [
+     "volvía",
+     "volvías",
+     "volvía",
+     "volvíamos",
+     "volvían"
+    ],
+    "progresivo": [
+     "estoy volviendo",
+     "estás volviendo",
+     "está volviendo",
+     "estamos volviendo",
+     "están volviendo"
+    ],
+    "futuro": [
+     "volveré",
+     "volverás",
+     "volverá",
+     "volveremos",
+     "volverán"
+    ],
+    "condicional": [
+     "volvería",
+     "volverías",
+     "volvería",
+     "volveríamos",
+     "volverían"
+    ],
+    "perfecto": [
+     "he vuelto",
+     "has vuelto",
+     "ha vuelto",
+     "hemos vuelto",
+     "han vuelto"
+    ],
+    "imperativo": [
+     "vuelve",
+     "vuelva",
+     "vuelvan"
+    ],
+    "subjuntivo": [
+     "vuelva",
+     "vuelvas",
+     "vuelva",
+     "volvamos",
+     "vuelvan"
+    ]
+   }
+  },
+  {
+   "infinitive": "tomar",
+   "english": "to take, to drink",
+   "rank": 29,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "tomo",
+     "tomas",
+     "toma",
+     "tomamos",
+     "toman"
+    ],
+    "preterito": [
+     "tomé",
+     "tomaste",
+     "tomó",
+     "tomamos",
+     "tomaron"
+    ],
+    "imperfecto": [
+     "tomaba",
+     "tomabas",
+     "tomaba",
+     "tomábamos",
+     "tomaban"
+    ],
+    "progresivo": [
+     "estoy tomando",
+     "estás tomando",
+     "está tomando",
+     "estamos tomando",
+     "están tomando"
+    ],
+    "futuro": [
+     "tomaré",
+     "tomarás",
+     "tomará",
+     "tomaremos",
+     "tomarán"
+    ],
+    "condicional": [
+     "tomaría",
+     "tomarías",
+     "tomaría",
+     "tomaríamos",
+     "tomarían"
+    ],
+    "perfecto": [
+     "he tomado",
+     "has tomado",
+     "ha tomado",
+     "hemos tomado",
+     "han tomado"
+    ],
+    "imperativo": [
+     "toma",
+     "tome",
+     "tomen"
+    ],
+    "subjuntivo": [
+     "tome",
+     "tomes",
+     "tome",
+     "tomemos",
+     "tomen"
+    ]
+   }
+  },
+  {
+   "infinitive": "conocer",
+   "english": "to know (people, places)",
+   "rank": 30,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "conozco",
+     "conoces",
+     "conoce",
+     "conocemos",
+     "conocen"
+    ],
+    "preterito": [
+     "conocí",
+     "conociste",
+     "conoció",
+     "conocimos",
+     "conocieron"
+    ],
+    "imperfecto": [
+     "conocía",
+     "conocías",
+     "conocía",
+     "conocíamos",
+     "conocían"
+    ],
+    "progresivo": [
+     "estoy conociendo",
+     "estás conociendo",
+     "está conociendo",
+     "estamos conociendo",
+     "están conociendo"
+    ],
+    "futuro": [
+     "conoceré",
+     "conocerás",
+     "conocerá",
+     "conoceremos",
+     "conocerán"
+    ],
+    "condicional": [
+     "conocería",
+     "conocerías",
+     "conocería",
+     "conoceríamos",
+     "conocerían"
+    ],
+    "perfecto": [
+     "he conocido",
+     "has conocido",
+     "ha conocido",
+     "hemos conocido",
+     "han conocido"
+    ],
+    "imperativo": [
+     "conoce",
+     "conozca",
+     "conozcan"
+    ],
+    "subjuntivo": [
+     "conozca",
+     "conozcas",
+     "conozca",
+     "conozcamos",
+     "conozcan"
+    ]
+   }
+  },
+  {
+   "infinitive": "vivir",
+   "english": "to live",
+   "rank": 31,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "vivo",
+     "vives",
+     "vive",
+     "vivimos",
+     "viven"
+    ],
+    "preterito": [
+     "viví",
+     "viviste",
+     "vivió",
+     "vivimos",
+     "vivieron"
+    ],
+    "imperfecto": [
+     "vivía",
+     "vivías",
+     "vivía",
+     "vivíamos",
+     "vivían"
+    ],
+    "progresivo": [
+     "estoy viviendo",
+     "estás viviendo",
+     "está viviendo",
+     "estamos viviendo",
+     "están viviendo"
+    ],
+    "futuro": [
+     "viviré",
+     "vivirás",
+     "vivirá",
+     "viviremos",
+     "vivirán"
+    ],
+    "condicional": [
+     "viviría",
+     "vivirías",
+     "viviría",
+     "viviríamos",
+     "vivirían"
+    ],
+    "perfecto": [
+     "he vivido",
+     "has vivido",
+     "ha vivido",
+     "hemos vivido",
+     "han vivido"
+    ],
+    "imperativo": [
+     "vive",
+     "viva",
+     "vivan"
+    ],
+    "subjuntivo": [
+     "viva",
+     "vivas",
+     "viva",
+     "vivamos",
+     "vivan"
+    ]
+   }
+  },
+  {
+   "infinitive": "sentir",
+   "english": "to feel",
+   "rank": 32,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "siento",
+     "sientes",
+     "siente",
+     "sentimos",
+     "sienten"
+    ],
+    "preterito": [
+     "sentí",
+     "sentiste",
+     "sintió",
+     "sentimos",
+     "sintieron"
+    ],
+    "imperfecto": [
+     "sentía",
+     "sentías",
+     "sentía",
+     "sentíamos",
+     "sentían"
+    ],
+    "progresivo": [
+     "estoy sintiendo",
+     "estás sintiendo",
+     "está sintiendo",
+     "estamos sintiendo",
+     "están sintiendo"
+    ],
+    "futuro": [
+     "sentiré",
+     "sentirás",
+     "sentirá",
+     "sentiremos",
+     "sentirán"
+    ],
+    "condicional": [
+     "sentiría",
+     "sentirías",
+     "sentiría",
+     "sentiríamos",
+     "sentirían"
+    ],
+    "perfecto": [
+     "he sentido",
+     "has sentido",
+     "ha sentido",
+     "hemos sentido",
+     "han sentido"
+    ],
+    "imperativo": [
+     "siente",
+     "sienta",
+     "sientan"
+    ],
+    "subjuntivo": [
+     "sienta",
+     "sientas",
+     "sienta",
+     "sintamos",
+     "sientan"
+    ]
+   }
+  },
+  {
+   "infinitive": "tratar",
+   "english": "to try, to treat",
+   "rank": 33,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "trato",
+     "tratas",
+     "trata",
+     "tratamos",
+     "tratan"
+    ],
+    "preterito": [
+     "traté",
+     "trataste",
+     "trató",
+     "tratamos",
+     "trataron"
+    ],
+    "imperfecto": [
+     "trataba",
+     "tratabas",
+     "trataba",
+     "tratábamos",
+     "trataban"
+    ],
+    "progresivo": [
+     "estoy tratando",
+     "estás tratando",
+     "está tratando",
+     "estamos tratando",
+     "están tratando"
+    ],
+    "futuro": [
+     "trataré",
+     "tratarás",
+     "tratará",
+     "trataremos",
+     "tratarán"
+    ],
+    "condicional": [
+     "trataría",
+     "tratarías",
+     "trataría",
+     "trataríamos",
+     "tratarían"
+    ],
+    "perfecto": [
+     "he tratado",
+     "has tratado",
+     "ha tratado",
+     "hemos tratado",
+     "han tratado"
+    ],
+    "imperativo": [
+     "trata",
+     "trate",
+     "traten"
+    ],
+    "subjuntivo": [
+     "trate",
+     "trates",
+     "trate",
+     "tratemos",
+     "traten"
+    ]
+   }
+  },
+  {
+   "infinitive": "mirar",
+   "english": "to look at, to watch",
+   "rank": 34,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "miro",
+     "miras",
+     "mira",
+     "miramos",
+     "miran"
+    ],
+    "preterito": [
+     "miré",
+     "miraste",
+     "miró",
+     "miramos",
+     "miraron"
+    ],
+    "imperfecto": [
+     "miraba",
+     "mirabas",
+     "miraba",
+     "mirábamos",
+     "miraban"
+    ],
+    "progresivo": [
+     "estoy mirando",
+     "estás mirando",
+     "está mirando",
+     "estamos mirando",
+     "están mirando"
+    ],
+    "futuro": [
+     "miraré",
+     "mirarás",
+     "mirará",
+     "miraremos",
+     "mirarán"
+    ],
+    "condicional": [
+     "miraría",
+     "mirarías",
+     "miraría",
+     "miraríamos",
+     "mirarían"
+    ],
+    "perfecto": [
+     "he mirado",
+     "has mirado",
+     "ha mirado",
+     "hemos mirado",
+     "han mirado"
+    ],
+    "imperativo": [
+     "mira",
+     "mire",
+     "miren"
+    ],
+    "subjuntivo": [
+     "mire",
+     "mires",
+     "mire",
+     "miremos",
+     "miren"
+    ]
+   }
+  },
+  {
+   "infinitive": "contar",
+   "english": "to count, to tell",
+   "rank": 35,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "cuento",
+     "cuentas",
+     "cuenta",
+     "contamos",
+     "cuentan"
+    ],
+    "preterito": [
+     "conté",
+     "contaste",
+     "contó",
+     "contamos",
+     "contaron"
+    ],
+    "imperfecto": [
+     "contaba",
+     "contabas",
+     "contaba",
+     "contábamos",
+     "contaban"
+    ],
+    "progresivo": [
+     "estoy contando",
+     "estás contando",
+     "está contando",
+     "estamos contando",
+     "están contando"
+    ],
+    "futuro": [
+     "contaré",
+     "contarás",
+     "contará",
+     "contaremos",
+     "contarán"
+    ],
+    "condicional": [
+     "contaría",
+     "contarías",
+     "contaría",
+     "contaríamos",
+     "contarían"
+    ],
+    "perfecto": [
+     "he contado",
+     "has contado",
+     "ha contado",
+     "hemos contado",
+     "han contado"
+    ],
+    "imperativo": [
+     "cuenta",
+     "cuente",
+     "cuenten"
+    ],
+    "subjuntivo": [
+     "cuente",
+     "cuentes",
+     "cuente",
+     "contemos",
+     "cuenten"
+    ]
+   }
+  },
+  {
+   "infinitive": "empezar",
+   "english": "to begin",
+   "rank": 36,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "empiezo",
+     "empiezas",
+     "empieza",
+     "empezamos",
+     "empiezan"
+    ],
+    "preterito": [
+     "empecé",
+     "empezaste",
+     "empezó",
+     "empezamos",
+     "empezaron"
+    ],
+    "imperfecto": [
+     "empezaba",
+     "empezabas",
+     "empezaba",
+     "empezábamos",
+     "empezaban"
+    ],
+    "progresivo": [
+     "estoy empezando",
+     "estás empezando",
+     "está empezando",
+     "estamos empezando",
+     "están empezando"
+    ],
+    "futuro": [
+     "empezaré",
+     "empezarás",
+     "empezará",
+     "empezaremos",
+     "empezarán"
+    ],
+    "condicional": [
+     "empezaría",
+     "empezarías",
+     "empezaría",
+     "empezaríamos",
+     "empezarían"
+    ],
+    "perfecto": [
+     "he empezado",
+     "has empezado",
+     "ha empezado",
+     "hemos empezado",
+     "han empezado"
+    ],
+    "imperativo": [
+     "empieza",
+     "empiece",
+     "empiecen"
+    ],
+    "subjuntivo": [
+     "empiece",
+     "empieces",
+     "empiece",
+     "empecemos",
+     "empiecen"
+    ]
+   }
+  },
+  {
+   "infinitive": "esperar",
+   "english": "to wait, to hope",
+   "rank": 37,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "espero",
+     "esperas",
+     "espera",
+     "esperamos",
+     "esperan"
+    ],
+    "preterito": [
+     "esperé",
+     "esperaste",
+     "esperó",
+     "esperamos",
+     "esperaron"
+    ],
+    "imperfecto": [
+     "esperaba",
+     "esperabas",
+     "esperaba",
+     "esperábamos",
+     "esperaban"
+    ],
+    "progresivo": [
+     "estoy esperando",
+     "estás esperando",
+     "está esperando",
+     "estamos esperando",
+     "están esperando"
+    ],
+    "futuro": [
+     "esperaré",
+     "esperarás",
+     "esperará",
+     "esperaremos",
+     "esperarán"
+    ],
+    "condicional": [
+     "esperaría",
+     "esperarías",
+     "esperaría",
+     "esperaríamos",
+     "esperarían"
+    ],
+    "perfecto": [
+     "he esperado",
+     "has esperado",
+     "ha esperado",
+     "hemos esperado",
+     "han esperado"
+    ],
+    "imperativo": [
+     "espera",
+     "espere",
+     "esperen"
+    ],
+    "subjuntivo": [
+     "espere",
+     "esperes",
+     "espere",
+     "esperemos",
+     "esperen"
+    ]
+   }
+  },
+  {
+   "infinitive": "buscar",
+   "english": "to look for",
+   "rank": 38,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "busco",
+     "buscas",
+     "busca",
+     "buscamos",
+     "buscan"
+    ],
+    "preterito": [
+     "busqué",
+     "buscaste",
+     "buscó",
+     "buscamos",
+     "buscaron"
+    ],
+    "imperfecto": [
+     "buscaba",
+     "buscabas",
+     "buscaba",
+     "buscábamos",
+     "buscaban"
+    ],
+    "progresivo": [
+     "estoy buscando",
+     "estás buscando",
+     "está buscando",
+     "estamos buscando",
+     "están buscando"
+    ],
+    "futuro": [
+     "buscaré",
+     "buscarás",
+     "buscará",
+     "buscaremos",
+     "buscarán"
+    ],
+    "condicional": [
+     "buscaría",
+     "buscarías",
+     "buscaría",
+     "buscaríamos",
+     "buscarían"
+    ],
+    "perfecto": [
+     "he buscado",
+     "has buscado",
+     "ha buscado",
+     "hemos buscado",
+     "han buscado"
+    ],
+    "imperativo": [
+     "busca",
+     "busque",
+     "busquen"
+    ],
+    "subjuntivo": [
+     "busque",
+     "busques",
+     "busque",
+     "busquemos",
+     "busquen"
+    ]
+   }
+  },
+  {
+   "infinitive": "entrar",
+   "english": "to enter",
+   "rank": 39,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "entro",
+     "entras",
+     "entra",
+     "entramos",
+     "entran"
+    ],
+    "preterito": [
+     "entré",
+     "entraste",
+     "entró",
+     "entramos",
+     "entraron"
+    ],
+    "imperfecto": [
+     "entraba",
+     "entrabas",
+     "entraba",
+     "entrábamos",
+     "entraban"
+    ],
+    "progresivo": [
+     "estoy entrando",
+     "estás entrando",
+     "está entrando",
+     "estamos entrando",
+     "están entrando"
+    ],
+    "futuro": [
+     "entraré",
+     "entrarás",
+     "entrará",
+     "entraremos",
+     "entrarán"
+    ],
+    "condicional": [
+     "entraría",
+     "entrarías",
+     "entraría",
+     "entraríamos",
+     "entrarían"
+    ],
+    "perfecto": [
+     "he entrado",
+     "has entrado",
+     "ha entrado",
+     "hemos entrado",
+     "han entrado"
+    ],
+    "imperativo": [
+     "entra",
+     "entre",
+     "entren"
+    ],
+    "subjuntivo": [
+     "entre",
+     "entres",
+     "entre",
+     "entremos",
+     "entren"
+    ]
+   }
+  },
+  {
+   "infinitive": "trabajar",
+   "english": "to work",
+   "rank": 40,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "trabajo",
+     "trabajas",
+     "trabaja",
+     "trabajamos",
+     "trabajan"
+    ],
+    "preterito": [
+     "trabajé",
+     "trabajaste",
+     "trabajó",
+     "trabajamos",
+     "trabajaron"
+    ],
+    "imperfecto": [
+     "trabajaba",
+     "trabajabas",
+     "trabajaba",
+     "trabajábamos",
+     "trabajaban"
+    ],
+    "progresivo": [
+     "estoy trabajando",
+     "estás trabajando",
+     "está trabajando",
+     "estamos trabajando",
+     "están trabajando"
+    ],
+    "futuro": [
+     "trabajaré",
+     "trabajarás",
+     "trabajará",
+     "trabajaremos",
+     "trabajarán"
+    ],
+    "condicional": [
+     "trabajaría",
+     "trabajarías",
+     "trabajaría",
+     "trabajaríamos",
+     "trabajarían"
+    ],
+    "perfecto": [
+     "he trabajado",
+     "has trabajado",
+     "ha trabajado",
+     "hemos trabajado",
+     "han trabajado"
+    ],
+    "imperativo": [
+     "trabaja",
+     "trabaje",
+     "trabajen"
+    ],
+    "subjuntivo": [
+     "trabaje",
+     "trabajes",
+     "trabaje",
+     "trabajemos",
+     "trabajen"
+    ]
+   }
+  },
+  {
+   "infinitive": "escribir",
+   "english": "to write",
+   "rank": 41,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "escribo",
+     "escribes",
+     "escribe",
+     "escribimos",
+     "escriben"
+    ],
+    "preterito": [
+     "escribí",
+     "escribiste",
+     "escribió",
+     "escribimos",
+     "escribieron"
+    ],
+    "imperfecto": [
+     "escribía",
+     "escribías",
+     "escribía",
+     "escribíamos",
+     "escribían"
+    ],
+    "progresivo": [
+     "estoy escribiendo",
+     "estás escribiendo",
+     "está escribiendo",
+     "estamos escribiendo",
+     "están escribiendo"
+    ],
+    "futuro": [
+     "escribiré",
+     "escribirás",
+     "escribirá",
+     "escribiremos",
+     "escribirán"
+    ],
+    "condicional": [
+     "escribiría",
+     "escribirías",
+     "escribiría",
+     "escribiríamos",
+     "escribirían"
+    ],
+    "perfecto": [
+     "he escrito",
+     "has escrito",
+     "ha escrito",
+     "hemos escrito",
+     "han escrito"
+    ],
+    "imperativo": [
+     "escribe",
+     "escriba",
+     "escriban"
+    ],
+    "subjuntivo": [
+     "escriba",
+     "escribas",
+     "escriba",
+     "escribamos",
+     "escriban"
+    ]
+   }
+  },
+  {
+   "infinitive": "perder",
+   "english": "to lose",
+   "rank": 42,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "pierdo",
+     "pierdes",
+     "pierde",
+     "perdemos",
+     "pierden"
+    ],
+    "preterito": [
+     "perdí",
+     "perdiste",
+     "perdió",
+     "perdimos",
+     "perdieron"
+    ],
+    "imperfecto": [
+     "perdía",
+     "perdías",
+     "perdía",
+     "perdíamos",
+     "perdían"
+    ],
+    "progresivo": [
+     "estoy perdiendo",
+     "estás perdiendo",
+     "está perdiendo",
+     "estamos perdiendo",
+     "están perdiendo"
+    ],
+    "futuro": [
+     "perderé",
+     "perderás",
+     "perderá",
+     "perderemos",
+     "perderán"
+    ],
+    "condicional": [
+     "perdería",
+     "perderías",
+     "perdería",
+     "perderíamos",
+     "perderían"
+    ],
+    "perfecto": [
+     "he perdido",
+     "has perdido",
+     "ha perdido",
+     "hemos perdido",
+     "han perdido"
+    ],
+    "imperativo": [
+     "pierde",
+     "pierda",
+     "pierdan"
+    ],
+    "subjuntivo": [
+     "pierda",
+     "pierdas",
+     "pierda",
+     "perdamos",
+     "pierdan"
+    ]
+   }
+  },
+  {
+   "infinitive": "entender",
+   "english": "to understand",
+   "rank": 43,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "entiendo",
+     "entiendes",
+     "entiende",
+     "entendemos",
+     "entienden"
+    ],
+    "preterito": [
+     "entendí",
+     "entendiste",
+     "entendió",
+     "entendimos",
+     "entendieron"
+    ],
+    "imperfecto": [
+     "entendía",
+     "entendías",
+     "entendía",
+     "entendíamos",
+     "entendían"
+    ],
+    "progresivo": [
+     "estoy entendiendo",
+     "estás entendiendo",
+     "está entendiendo",
+     "estamos entendiendo",
+     "están entendiendo"
+    ],
+    "futuro": [
+     "entenderé",
+     "entenderás",
+     "entenderá",
+     "entenderemos",
+     "entenderán"
+    ],
+    "condicional": [
+     "entendería",
+     "entenderías",
+     "entendería",
+     "entenderíamos",
+     "entenderían"
+    ],
+    "perfecto": [
+     "he entendido",
+     "has entendido",
+     "ha entendido",
+     "hemos entendido",
+     "han entendido"
+    ],
+    "imperativo": [
+     "entiende",
+     "entienda",
+     "entiendan"
+    ],
+    "subjuntivo": [
+     "entienda",
+     "entiendas",
+     "entienda",
+     "entendamos",
+     "entiendan"
+    ]
+   }
+  },
+  {
+   "infinitive": "pedir",
+   "english": "to ask for, to order",
+   "rank": 44,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "pido",
+     "pides",
+     "pide",
+     "pedimos",
+     "piden"
+    ],
+    "preterito": [
+     "pedí",
+     "pediste",
+     "pidió",
+     "pedimos",
+     "pidieron"
+    ],
+    "imperfecto": [
+     "pedía",
+     "pedías",
+     "pedía",
+     "pedíamos",
+     "pedían"
+    ],
+    "progresivo": [
+     "estoy pidiendo",
+     "estás pidiendo",
+     "está pidiendo",
+     "estamos pidiendo",
+     "están pidiendo"
+    ],
+    "futuro": [
+     "pediré",
+     "pedirás",
+     "pedirá",
+     "pediremos",
+     "pedirán"
+    ],
+    "condicional": [
+     "pediría",
+     "pedirías",
+     "pediría",
+     "pediríamos",
+     "pedirían"
+    ],
+    "perfecto": [
+     "he pedido",
+     "has pedido",
+     "ha pedido",
+     "hemos pedido",
+     "han pedido"
+    ],
+    "imperativo": [
+     "pide",
+     "pida",
+     "pidan"
+    ],
+    "subjuntivo": [
+     "pida",
+     "pidas",
+     "pida",
+     "pidamos",
+     "pidan"
+    ]
+   },
+   "notes": {
+    "preterito": "-ir stem-changers change e→i only in the 3rd person: pidió, pidieron."
+   }
+  },
+  {
+   "infinitive": "recibir",
+   "english": "to receive",
+   "rank": 45,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "recibo",
+     "recibes",
+     "recibe",
+     "recibimos",
+     "reciben"
+    ],
+    "preterito": [
+     "recibí",
+     "recibiste",
+     "recibió",
+     "recibimos",
+     "recibieron"
+    ],
+    "imperfecto": [
+     "recibía",
+     "recibías",
+     "recibía",
+     "recibíamos",
+     "recibían"
+    ],
+    "progresivo": [
+     "estoy recibiendo",
+     "estás recibiendo",
+     "está recibiendo",
+     "estamos recibiendo",
+     "están recibiendo"
+    ],
+    "futuro": [
+     "recibiré",
+     "recibirás",
+     "recibirá",
+     "recibiremos",
+     "recibirán"
+    ],
+    "condicional": [
+     "recibiría",
+     "recibirías",
+     "recibiría",
+     "recibiríamos",
+     "recibirían"
+    ],
+    "perfecto": [
+     "he recibido",
+     "has recibido",
+     "ha recibido",
+     "hemos recibido",
+     "han recibido"
+    ],
+    "imperativo": [
+     "recibe",
+     "reciba",
+     "reciban"
+    ],
+    "subjuntivo": [
+     "reciba",
+     "recibas",
+     "reciba",
+     "recibamos",
+     "reciban"
+    ]
+   }
+  },
+  {
+   "infinitive": "recordar",
+   "english": "to remember",
+   "rank": 46,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "recuerdo",
+     "recuerdas",
+     "recuerda",
+     "recordamos",
+     "recuerdan"
+    ],
+    "preterito": [
+     "recordé",
+     "recordaste",
+     "recordó",
+     "recordamos",
+     "recordaron"
+    ],
+    "imperfecto": [
+     "recordaba",
+     "recordabas",
+     "recordaba",
+     "recordábamos",
+     "recordaban"
+    ],
+    "progresivo": [
+     "estoy recordando",
+     "estás recordando",
+     "está recordando",
+     "estamos recordando",
+     "están recordando"
+    ],
+    "futuro": [
+     "recordaré",
+     "recordarás",
+     "recordará",
+     "recordaremos",
+     "recordarán"
+    ],
+    "condicional": [
+     "recordaría",
+     "recordarías",
+     "recordaría",
+     "recordaríamos",
+     "recordarían"
+    ],
+    "perfecto": [
+     "he recordado",
+     "has recordado",
+     "ha recordado",
+     "hemos recordado",
+     "han recordado"
+    ],
+    "imperativo": [
+     "recuerda",
+     "recuerde",
+     "recuerden"
+    ],
+    "subjuntivo": [
+     "recuerde",
+     "recuerdes",
+     "recuerde",
+     "recordemos",
+     "recuerden"
+    ]
+   }
+  },
+  {
+   "infinitive": "terminar",
+   "english": "to finish",
+   "rank": 47,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "termino",
+     "terminas",
+     "termina",
+     "terminamos",
+     "terminan"
+    ],
+    "preterito": [
+     "terminé",
+     "terminaste",
+     "terminó",
+     "terminamos",
+     "terminaron"
+    ],
+    "imperfecto": [
+     "terminaba",
+     "terminabas",
+     "terminaba",
+     "terminábamos",
+     "terminaban"
+    ],
+    "progresivo": [
+     "estoy terminando",
+     "estás terminando",
+     "está terminando",
+     "estamos terminando",
+     "están terminando"
+    ],
+    "futuro": [
+     "terminaré",
+     "terminarás",
+     "terminará",
+     "terminaremos",
+     "terminarán"
+    ],
+    "condicional": [
+     "terminaría",
+     "terminarías",
+     "terminaría",
+     "terminaríamos",
+     "terminarían"
+    ],
+    "perfecto": [
+     "he terminado",
+     "has terminado",
+     "ha terminado",
+     "hemos terminado",
+     "han terminado"
+    ],
+    "imperativo": [
+     "termina",
+     "termine",
+     "terminen"
+    ],
+    "subjuntivo": [
+     "termine",
+     "termines",
+     "termine",
+     "terminemos",
+     "terminen"
+    ]
+   }
+  },
+  {
+   "infinitive": "necesitar",
+   "english": "to need",
+   "rank": 48,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "necesito",
+     "necesitas",
+     "necesita",
+     "necesitamos",
+     "necesitan"
+    ],
+    "preterito": [
+     "necesité",
+     "necesitaste",
+     "necesitó",
+     "necesitamos",
+     "necesitaron"
+    ],
+    "imperfecto": [
+     "necesitaba",
+     "necesitabas",
+     "necesitaba",
+     "necesitábamos",
+     "necesitaban"
+    ],
+    "progresivo": [
+     "estoy necesitando",
+     "estás necesitando",
+     "está necesitando",
+     "estamos necesitando",
+     "están necesitando"
+    ],
+    "futuro": [
+     "necesitaré",
+     "necesitarás",
+     "necesitará",
+     "necesitaremos",
+     "necesitarán"
+    ],
+    "condicional": [
+     "necesitaría",
+     "necesitarías",
+     "necesitaría",
+     "necesitaríamos",
+     "necesitarían"
+    ],
+    "perfecto": [
+     "he necesitado",
+     "has necesitado",
+     "ha necesitado",
+     "hemos necesitado",
+     "han necesitado"
+    ],
+    "imperativo": [
+     "necesita",
+     "necesite",
+     "necesiten"
+    ],
+    "subjuntivo": [
+     "necesite",
+     "necesites",
+     "necesite",
+     "necesitemos",
+     "necesiten"
+    ]
+   }
+  },
+  {
+   "infinitive": "conseguir",
+   "english": "to get, to achieve",
+   "rank": 49,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "consigo",
+     "consigues",
+     "consigue",
+     "conseguimos",
+     "consiguen"
+    ],
+    "preterito": [
+     "conseguí",
+     "conseguiste",
+     "consiguió",
+     "conseguimos",
+     "consiguieron"
+    ],
+    "imperfecto": [
+     "conseguía",
+     "conseguías",
+     "conseguía",
+     "conseguíamos",
+     "conseguían"
+    ],
+    "progresivo": [
+     "estoy consiguiendo",
+     "estás consiguiendo",
+     "está consiguiendo",
+     "estamos consiguiendo",
+     "están consiguiendo"
+    ],
+    "futuro": [
+     "conseguiré",
+     "conseguirás",
+     "conseguirá",
+     "conseguiremos",
+     "conseguirán"
+    ],
+    "condicional": [
+     "conseguiría",
+     "conseguirías",
+     "conseguiría",
+     "conseguiríamos",
+     "conseguirían"
+    ],
+    "perfecto": [
+     "he conseguido",
+     "has conseguido",
+     "ha conseguido",
+     "hemos conseguido",
+     "han conseguido"
+    ],
+    "imperativo": [
+     "consigue",
+     "consiga",
+     "consigan"
+    ],
+    "subjuntivo": [
+     "consiga",
+     "consigas",
+     "consiga",
+     "consigamos",
+     "consigan"
+    ]
+   }
+  },
+  {
+   "infinitive": "servir",
+   "english": "to serve",
+   "rank": 50,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "sirvo",
+     "sirves",
+     "sirve",
+     "servimos",
+     "sirven"
+    ],
+    "preterito": [
+     "serví",
+     "serviste",
+     "sirvió",
+     "servimos",
+     "sirvieron"
+    ],
+    "imperfecto": [
+     "servía",
+     "servías",
+     "servía",
+     "servíamos",
+     "servían"
+    ],
+    "progresivo": [
+     "estoy sirviendo",
+     "estás sirviendo",
+     "está sirviendo",
+     "estamos sirviendo",
+     "están sirviendo"
+    ],
+    "futuro": [
+     "serviré",
+     "servirás",
+     "servirá",
+     "serviremos",
+     "servirán"
+    ],
+    "condicional": [
+     "serviría",
+     "servirías",
+     "serviría",
+     "serviríamos",
+     "servirían"
+    ],
+    "perfecto": [
+     "he servido",
+     "has servido",
+     "ha servido",
+     "hemos servido",
+     "han servido"
+    ],
+    "imperativo": [
+     "sirve",
+     "sirva",
+     "sirvan"
+    ],
+    "subjuntivo": [
+     "sirva",
+     "sirvas",
+     "sirva",
+     "sirvamos",
+     "sirvan"
+    ]
+   }
+  },
+  {
+   "infinitive": "sacar",
+   "english": "to take out",
+   "rank": 51,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "saco",
+     "sacas",
+     "saca",
+     "sacamos",
+     "sacan"
+    ],
+    "preterito": [
+     "saqué",
+     "sacaste",
+     "sacó",
+     "sacamos",
+     "sacaron"
+    ],
+    "imperfecto": [
+     "sacaba",
+     "sacabas",
+     "sacaba",
+     "sacábamos",
+     "sacaban"
+    ],
+    "progresivo": [
+     "estoy sacando",
+     "estás sacando",
+     "está sacando",
+     "estamos sacando",
+     "están sacando"
+    ],
+    "futuro": [
+     "sacaré",
+     "sacarás",
+     "sacará",
+     "sacaremos",
+     "sacarán"
+    ],
+    "condicional": [
+     "sacaría",
+     "sacarías",
+     "sacaría",
+     "sacaríamos",
+     "sacarían"
+    ],
+    "perfecto": [
+     "he sacado",
+     "has sacado",
+     "ha sacado",
+     "hemos sacado",
+     "han sacado"
+    ],
+    "imperativo": [
+     "saca",
+     "saque",
+     "saquen"
+    ],
+    "subjuntivo": [
+     "saque",
+     "saques",
+     "saque",
+     "saquemos",
+     "saquen"
+    ]
+   }
+  },
+  {
+   "infinitive": "mantener",
+   "english": "to keep, to maintain",
+   "rank": 52,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "mantengo",
+     "mantienes",
+     "mantiene",
+     "mantenemos",
+     "mantienen"
+    ],
+    "preterito": [
+     "mantuve",
+     "mantuviste",
+     "mantuvo",
+     "mantuvimos",
+     "mantuvieron"
+    ],
+    "imperfecto": [
+     "mantenía",
+     "mantenías",
+     "mantenía",
+     "manteníamos",
+     "mantenían"
+    ],
+    "progresivo": [
+     "estoy manteniendo",
+     "estás manteniendo",
+     "está manteniendo",
+     "estamos manteniendo",
+     "están manteniendo"
+    ],
+    "futuro": [
+     "mantendré",
+     "mantendrás",
+     "mantendrá",
+     "mantendremos",
+     "mantendrán"
+    ],
+    "condicional": [
+     "mantendría",
+     "mantendrías",
+     "mantendría",
+     "mantendríamos",
+     "mantendrían"
+    ],
+    "perfecto": [
+     "he mantenido",
+     "has mantenido",
+     "ha mantenido",
+     "hemos mantenido",
+     "han mantenido"
+    ],
+    "imperativo": [
+     "mantén",
+     "mantenga",
+     "mantengan"
+    ],
+    "subjuntivo": [
+     "mantenga",
+     "mantengas",
+     "mantenga",
+     "mantengamos",
+     "mantengan"
+    ]
+   }
+  },
+  {
+   "infinitive": "leer",
+   "english": "to read",
+   "rank": 53,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "leo",
+     "lees",
+     "lee",
+     "leemos",
+     "leen"
+    ],
+    "preterito": [
+     "leí",
+     "leíste",
+     "leyó",
+     "leímos",
+     "leyeron"
+    ],
+    "imperfecto": [
+     "leía",
+     "leías",
+     "leía",
+     "leíamos",
+     "leían"
+    ],
+    "progresivo": [
+     "estoy leyendo",
+     "estás leyendo",
+     "está leyendo",
+     "estamos leyendo",
+     "están leyendo"
+    ],
+    "futuro": [
+     "leeré",
+     "leerás",
+     "leerá",
+     "leeremos",
+     "leerán"
+    ],
+    "condicional": [
+     "leería",
+     "leerías",
+     "leería",
+     "leeríamos",
+     "leerían"
+    ],
+    "perfecto": [
+     "he leído",
+     "has leído",
+     "ha leído",
+     "hemos leído",
+     "han leído"
+    ],
+    "imperativo": [
+     "lee",
+     "lea",
+     "lean"
+    ],
+    "subjuntivo": [
+     "lea",
+     "leas",
+     "lea",
+     "leamos",
+     "lean"
+    ]
+   }
+  },
+  {
+   "infinitive": "caer",
+   "english": "to fall",
+   "rank": 54,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "caigo",
+     "caes",
+     "cae",
+     "caemos",
+     "caen"
+    ],
+    "preterito": [
+     "caí",
+     "caíste",
+     "cayó",
+     "caímos",
+     "cayeron"
+    ],
+    "imperfecto": [
+     "caía",
+     "caías",
+     "caía",
+     "caíamos",
+     "caían"
+    ],
+    "progresivo": [
+     "estoy cayendo",
+     "estás cayendo",
+     "está cayendo",
+     "estamos cayendo",
+     "están cayendo"
+    ],
+    "futuro": [
+     "caeré",
+     "caerás",
+     "caerá",
+     "caeremos",
+     "caerán"
+    ],
+    "condicional": [
+     "caería",
+     "caerías",
+     "caería",
+     "caeríamos",
+     "caerían"
+    ],
+    "perfecto": [
+     "he caído",
+     "has caído",
+     "ha caído",
+     "hemos caído",
+     "han caído"
+    ],
+    "imperativo": [
+     "cae",
+     "caiga",
+     "caigan"
+    ],
+    "subjuntivo": [
+     "caiga",
+     "caigas",
+     "caiga",
+     "caigamos",
+     "caigan"
+    ]
+   }
+  },
+  {
+   "infinitive": "cambiar",
+   "english": "to change",
+   "rank": 55,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "cambio",
+     "cambias",
+     "cambia",
+     "cambiamos",
+     "cambian"
+    ],
+    "preterito": [
+     "cambié",
+     "cambiaste",
+     "cambió",
+     "cambiamos",
+     "cambiaron"
+    ],
+    "imperfecto": [
+     "cambiaba",
+     "cambiabas",
+     "cambiaba",
+     "cambiábamos",
+     "cambiaban"
+    ],
+    "progresivo": [
+     "estoy cambiando",
+     "estás cambiando",
+     "está cambiando",
+     "estamos cambiando",
+     "están cambiando"
+    ],
+    "futuro": [
+     "cambiaré",
+     "cambiarás",
+     "cambiará",
+     "cambiaremos",
+     "cambiarán"
+    ],
+    "condicional": [
+     "cambiaría",
+     "cambiarías",
+     "cambiaría",
+     "cambiaríamos",
+     "cambiarían"
+    ],
+    "perfecto": [
+     "he cambiado",
+     "has cambiado",
+     "ha cambiado",
+     "hemos cambiado",
+     "han cambiado"
+    ],
+    "imperativo": [
+     "cambia",
+     "cambie",
+     "cambien"
+    ],
+    "subjuntivo": [
+     "cambie",
+     "cambies",
+     "cambie",
+     "cambiemos",
+     "cambien"
+    ]
+   }
+  },
+  {
+   "infinitive": "abrir",
+   "english": "to open",
+   "rank": 56,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "abro",
+     "abres",
+     "abre",
+     "abrimos",
+     "abren"
+    ],
+    "preterito": [
+     "abrí",
+     "abriste",
+     "abrió",
+     "abrimos",
+     "abrieron"
+    ],
+    "imperfecto": [
+     "abría",
+     "abrías",
+     "abría",
+     "abríamos",
+     "abrían"
+    ],
+    "progresivo": [
+     "estoy abriendo",
+     "estás abriendo",
+     "está abriendo",
+     "estamos abriendo",
+     "están abriendo"
+    ],
+    "futuro": [
+     "abriré",
+     "abrirás",
+     "abrirá",
+     "abriremos",
+     "abrirán"
+    ],
+    "condicional": [
+     "abriría",
+     "abrirías",
+     "abriría",
+     "abriríamos",
+     "abrirían"
+    ],
+    "perfecto": [
+     "he abierto",
+     "has abierto",
+     "ha abierto",
+     "hemos abierto",
+     "han abierto"
+    ],
+    "imperativo": [
+     "abre",
+     "abra",
+     "abran"
+    ],
+    "subjuntivo": [
+     "abra",
+     "abras",
+     "abra",
+     "abramos",
+     "abran"
+    ]
+   }
+  },
+  {
+   "infinitive": "oír",
+   "english": "to hear",
+   "rank": 57,
+   "group": "irregular",
+   "forms": {
+    "presente": [
+     "oigo",
+     "oyes",
+     "oye",
+     "oímos",
+     "oyen"
+    ],
+    "preterito": [
+     "oí",
+     "oíste",
+     "oyó",
+     "oímos",
+     "oyeron"
+    ],
+    "imperfecto": [
+     "oía",
+     "oías",
+     "oía",
+     "oíamos",
+     "oían"
+    ],
+    "progresivo": [
+     "estoy oyendo",
+     "estás oyendo",
+     "está oyendo",
+     "estamos oyendo",
+     "están oyendo"
+    ],
+    "futuro": [
+     "oiré",
+     "oirás",
+     "oirá",
+     "oiremos",
+     "oirán"
+    ],
+    "condicional": [
+     "oiría",
+     "oirías",
+     "oiría",
+     "oiríamos",
+     "oirían"
+    ],
+    "perfecto": [
+     "he oído",
+     "has oído",
+     "ha oído",
+     "hemos oído",
+     "han oído"
+    ],
+    "imperativo": [
+     "oye",
+     "oiga",
+     "oigan"
+    ],
+    "subjuntivo": [
+     "oiga",
+     "oigas",
+     "oiga",
+     "oigamos",
+     "oigan"
+    ]
+   }
+  },
+  {
+   "infinitive": "comer",
+   "english": "to eat",
+   "rank": 58,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "como",
+     "comes",
+     "come",
+     "comemos",
+     "comen"
+    ],
+    "preterito": [
+     "comí",
+     "comiste",
+     "comió",
+     "comimos",
+     "comieron"
+    ],
+    "imperfecto": [
+     "comía",
+     "comías",
+     "comía",
+     "comíamos",
+     "comían"
+    ],
+    "progresivo": [
+     "estoy comiendo",
+     "estás comiendo",
+     "está comiendo",
+     "estamos comiendo",
+     "están comiendo"
+    ],
+    "futuro": [
+     "comeré",
+     "comerás",
+     "comerá",
+     "comeremos",
+     "comerán"
+    ],
+    "condicional": [
+     "comería",
+     "comerías",
+     "comería",
+     "comeríamos",
+     "comerían"
+    ],
+    "perfecto": [
+     "he comido",
+     "has comido",
+     "ha comido",
+     "hemos comido",
+     "han comido"
+    ],
+    "imperativo": [
+     "come",
+     "coma",
+     "coman"
+    ],
+    "subjuntivo": [
+     "coma",
+     "comas",
+     "coma",
+     "comamos",
+     "coman"
+    ]
+   }
+  },
+  {
+   "infinitive": "dormir",
+   "english": "to sleep",
+   "rank": 59,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "duermo",
+     "duermes",
+     "duerme",
+     "dormimos",
+     "duermen"
+    ],
+    "preterito": [
+     "dormí",
+     "dormiste",
+     "durmió",
+     "dormimos",
+     "durmieron"
+    ],
+    "imperfecto": [
+     "dormía",
+     "dormías",
+     "dormía",
+     "dormíamos",
+     "dormían"
+    ],
+    "progresivo": [
+     "estoy durmiendo",
+     "estás durmiendo",
+     "está durmiendo",
+     "estamos durmiendo",
+     "están durmiendo"
+    ],
+    "futuro": [
+     "dormiré",
+     "dormirás",
+     "dormirá",
+     "dormiremos",
+     "dormirán"
+    ],
+    "condicional": [
+     "dormiría",
+     "dormirías",
+     "dormiría",
+     "dormiríamos",
+     "dormirían"
+    ],
+    "perfecto": [
+     "he dormido",
+     "has dormido",
+     "ha dormido",
+     "hemos dormido",
+     "han dormido"
+    ],
+    "imperativo": [
+     "duerme",
+     "duerma",
+     "duerman"
+    ],
+    "subjuntivo": [
+     "duerma",
+     "duermas",
+     "duerma",
+     "durmamos",
+     "duerman"
+    ]
+   },
+   "notes": {
+    "preterito": "dormir and morir change o→u in the 3rd person: durmió, durmieron."
+   }
+  },
+  {
+   "infinitive": "jugar",
+   "english": "to play (games, sports)",
+   "rank": 60,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "juego",
+     "juegas",
+     "juega",
+     "jugamos",
+     "juegan"
+    ],
+    "preterito": [
+     "jugué",
+     "jugaste",
+     "jugó",
+     "jugamos",
+     "jugaron"
+    ],
+    "imperfecto": [
+     "jugaba",
+     "jugabas",
+     "jugaba",
+     "jugábamos",
+     "jugaban"
+    ],
+    "progresivo": [
+     "estoy jugando",
+     "estás jugando",
+     "está jugando",
+     "estamos jugando",
+     "están jugando"
+    ],
+    "futuro": [
+     "jugaré",
+     "jugarás",
+     "jugará",
+     "jugaremos",
+     "jugarán"
+    ],
+    "condicional": [
+     "jugaría",
+     "jugarías",
+     "jugaría",
+     "jugaríamos",
+     "jugarían"
+    ],
+    "perfecto": [
+     "he jugado",
+     "has jugado",
+     "ha jugado",
+     "hemos jugado",
+     "han jugado"
+    ],
+    "imperativo": [
+     "juega",
+     "juegue",
+     "jueguen"
+    ],
+    "subjuntivo": [
+     "juegue",
+     "juegues",
+     "juegue",
+     "juguemos",
+     "jueguen"
+    ]
+   }
+  },
+  {
+   "infinitive": "pagar",
+   "english": "to pay",
+   "rank": 61,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "pago",
+     "pagas",
+     "paga",
+     "pagamos",
+     "pagan"
+    ],
+    "preterito": [
+     "pagué",
+     "pagaste",
+     "pagó",
+     "pagamos",
+     "pagaron"
+    ],
+    "imperfecto": [
+     "pagaba",
+     "pagabas",
+     "pagaba",
+     "pagábamos",
+     "pagaban"
+    ],
+    "progresivo": [
+     "estoy pagando",
+     "estás pagando",
+     "está pagando",
+     "estamos pagando",
+     "están pagando"
+    ],
+    "futuro": [
+     "pagaré",
+     "pagarás",
+     "pagará",
+     "pagaremos",
+     "pagarán"
+    ],
+    "condicional": [
+     "pagaría",
+     "pagarías",
+     "pagaría",
+     "pagaríamos",
+     "pagarían"
+    ],
+    "perfecto": [
+     "he pagado",
+     "has pagado",
+     "ha pagado",
+     "hemos pagado",
+     "han pagado"
+    ],
+    "imperativo": [
+     "paga",
+     "pague",
+     "paguen"
+    ],
+    "subjuntivo": [
+     "pague",
+     "pagues",
+     "pague",
+     "paguemos",
+     "paguen"
+    ]
+   }
+  },
+  {
+   "infinitive": "ayudar",
+   "english": "to help",
+   "rank": 62,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "ayudo",
+     "ayudas",
+     "ayuda",
+     "ayudamos",
+     "ayudan"
+    ],
+    "preterito": [
+     "ayudé",
+     "ayudaste",
+     "ayudó",
+     "ayudamos",
+     "ayudaron"
+    ],
+    "imperfecto": [
+     "ayudaba",
+     "ayudabas",
+     "ayudaba",
+     "ayudábamos",
+     "ayudaban"
+    ],
+    "progresivo": [
+     "estoy ayudando",
+     "estás ayudando",
+     "está ayudando",
+     "estamos ayudando",
+     "están ayudando"
+    ],
+    "futuro": [
+     "ayudaré",
+     "ayudarás",
+     "ayudará",
+     "ayudaremos",
+     "ayudarán"
+    ],
+    "condicional": [
+     "ayudaría",
+     "ayudarías",
+     "ayudaría",
+     "ayudaríamos",
+     "ayudarían"
+    ],
+    "perfecto": [
+     "he ayudado",
+     "has ayudado",
+     "ha ayudado",
+     "hemos ayudado",
+     "han ayudado"
+    ],
+    "imperativo": [
+     "ayuda",
+     "ayude",
+     "ayuden"
+    ],
+    "subjuntivo": [
+     "ayude",
+     "ayudes",
+     "ayude",
+     "ayudemos",
+     "ayuden"
+    ]
+   }
+  },
+  {
+   "infinitive": "aprender",
+   "english": "to learn",
+   "rank": 63,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "aprendo",
+     "aprendes",
+     "aprende",
+     "aprendemos",
+     "aprenden"
+    ],
+    "preterito": [
+     "aprendí",
+     "aprendiste",
+     "aprendió",
+     "aprendimos",
+     "aprendieron"
+    ],
+    "imperfecto": [
+     "aprendía",
+     "aprendías",
+     "aprendía",
+     "aprendíamos",
+     "aprendían"
+    ],
+    "progresivo": [
+     "estoy aprendiendo",
+     "estás aprendiendo",
+     "está aprendiendo",
+     "estamos aprendiendo",
+     "están aprendiendo"
+    ],
+    "futuro": [
+     "aprenderé",
+     "aprenderás",
+     "aprenderá",
+     "aprenderemos",
+     "aprenderán"
+    ],
+    "condicional": [
+     "aprendería",
+     "aprenderías",
+     "aprendería",
+     "aprenderíamos",
+     "aprenderían"
+    ],
+    "perfecto": [
+     "he aprendido",
+     "has aprendido",
+     "ha aprendido",
+     "hemos aprendido",
+     "han aprendido"
+    ],
+    "imperativo": [
+     "aprende",
+     "aprenda",
+     "aprendan"
+    ],
+    "subjuntivo": [
+     "aprenda",
+     "aprendas",
+     "aprenda",
+     "aprendamos",
+     "aprendan"
+    ]
+   }
+  },
+  {
+   "infinitive": "traer",
+   "english": "to bring",
+   "rank": 64,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "traigo",
+     "traes",
+     "trae",
+     "traemos",
+     "traen"
+    ],
+    "preterito": [
+     "traje",
+     "trajiste",
+     "trajo",
+     "trajimos",
+     "trajeron"
+    ],
+    "imperfecto": [
+     "traía",
+     "traías",
+     "traía",
+     "traíamos",
+     "traían"
+    ],
+    "progresivo": [
+     "estoy trayendo",
+     "estás trayendo",
+     "está trayendo",
+     "estamos trayendo",
+     "están trayendo"
+    ],
+    "futuro": [
+     "traeré",
+     "traerás",
+     "traerá",
+     "traeremos",
+     "traerán"
+    ],
+    "condicional": [
+     "traería",
+     "traerías",
+     "traería",
+     "traeríamos",
+     "traerían"
+    ],
+    "perfecto": [
+     "he traído",
+     "has traído",
+     "ha traído",
+     "hemos traído",
+     "han traído"
+    ],
+    "imperativo": [
+     "trae",
+     "traiga",
+     "traigan"
+    ],
+    "subjuntivo": [
+     "traiga",
+     "traigas",
+     "traiga",
+     "traigamos",
+     "traigan"
+    ]
+   }
+  },
+  {
+   "infinitive": "comprar",
+   "english": "to buy",
+   "rank": 65,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "compro",
+     "compras",
+     "compra",
+     "compramos",
+     "compran"
+    ],
+    "preterito": [
+     "compré",
+     "compraste",
+     "compró",
+     "compramos",
+     "compraron"
+    ],
+    "imperfecto": [
+     "compraba",
+     "comprabas",
+     "compraba",
+     "comprábamos",
+     "compraban"
+    ],
+    "progresivo": [
+     "estoy comprando",
+     "estás comprando",
+     "está comprando",
+     "estamos comprando",
+     "están comprando"
+    ],
+    "futuro": [
+     "compraré",
+     "comprarás",
+     "comprará",
+     "compraremos",
+     "comprarán"
+    ],
+    "condicional": [
+     "compraría",
+     "comprarías",
+     "compraría",
+     "compraríamos",
+     "comprarían"
+    ],
+    "perfecto": [
+     "he comprado",
+     "has comprado",
+     "ha comprado",
+     "hemos comprado",
+     "han comprado"
+    ],
+    "imperativo": [
+     "compra",
+     "compre",
+     "compren"
+    ],
+    "subjuntivo": [
+     "compre",
+     "compres",
+     "compre",
+     "compremos",
+     "compren"
+    ]
+   }
+  },
+  {
+   "infinitive": "preguntar",
+   "english": "to ask (a question)",
+   "rank": 66,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "pregunto",
+     "preguntas",
+     "pregunta",
+     "preguntamos",
+     "preguntan"
+    ],
+    "preterito": [
+     "pregunté",
+     "preguntaste",
+     "preguntó",
+     "preguntamos",
+     "preguntaron"
+    ],
+    "imperfecto": [
+     "preguntaba",
+     "preguntabas",
+     "preguntaba",
+     "preguntábamos",
+     "preguntaban"
+    ],
+    "progresivo": [
+     "estoy preguntando",
+     "estás preguntando",
+     "está preguntando",
+     "estamos preguntando",
+     "están preguntando"
+    ],
+    "futuro": [
+     "preguntaré",
+     "preguntarás",
+     "preguntará",
+     "preguntaremos",
+     "preguntarán"
+    ],
+    "condicional": [
+     "preguntaría",
+     "preguntarías",
+     "preguntaría",
+     "preguntaríamos",
+     "preguntarían"
+    ],
+    "perfecto": [
+     "he preguntado",
+     "has preguntado",
+     "ha preguntado",
+     "hemos preguntado",
+     "han preguntado"
+    ],
+    "imperativo": [
+     "pregunta",
+     "pregunte",
+     "pregunten"
+    ],
+    "subjuntivo": [
+     "pregunte",
+     "preguntes",
+     "pregunte",
+     "preguntemos",
+     "pregunten"
+    ]
+   }
+  },
+  {
+   "infinitive": "escuchar",
+   "english": "to listen",
+   "rank": 67,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "escucho",
+     "escuchas",
+     "escucha",
+     "escuchamos",
+     "escuchan"
+    ],
+    "preterito": [
+     "escuché",
+     "escuchaste",
+     "escuchó",
+     "escuchamos",
+     "escucharon"
+    ],
+    "imperfecto": [
+     "escuchaba",
+     "escuchabas",
+     "escuchaba",
+     "escuchábamos",
+     "escuchaban"
+    ],
+    "progresivo": [
+     "estoy escuchando",
+     "estás escuchando",
+     "está escuchando",
+     "estamos escuchando",
+     "están escuchando"
+    ],
+    "futuro": [
+     "escucharé",
+     "escucharás",
+     "escuchará",
+     "escucharemos",
+     "escucharán"
+    ],
+    "condicional": [
+     "escucharía",
+     "escucharías",
+     "escucharía",
+     "escucharíamos",
+     "escucharían"
+    ],
+    "perfecto": [
+     "he escuchado",
+     "has escuchado",
+     "ha escuchado",
+     "hemos escuchado",
+     "han escuchado"
+    ],
+    "imperativo": [
+     "escucha",
+     "escuche",
+     "escuchen"
+    ],
+    "subjuntivo": [
+     "escuche",
+     "escuches",
+     "escuche",
+     "escuchemos",
+     "escuchen"
+    ]
+   }
+  },
+  {
+   "infinitive": "usar",
+   "english": "to use",
+   "rank": 68,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "uso",
+     "usas",
+     "usa",
+     "usamos",
+     "usan"
+    ],
+    "preterito": [
+     "usé",
+     "usaste",
+     "usó",
+     "usamos",
+     "usaron"
+    ],
+    "imperfecto": [
+     "usaba",
+     "usabas",
+     "usaba",
+     "usábamos",
+     "usaban"
+    ],
+    "progresivo": [
+     "estoy usando",
+     "estás usando",
+     "está usando",
+     "estamos usando",
+     "están usando"
+    ],
+    "futuro": [
+     "usaré",
+     "usarás",
+     "usará",
+     "usaremos",
+     "usarán"
+    ],
+    "condicional": [
+     "usaría",
+     "usarías",
+     "usaría",
+     "usaríamos",
+     "usarían"
+    ],
+    "perfecto": [
+     "he usado",
+     "has usado",
+     "ha usado",
+     "hemos usado",
+     "han usado"
+    ],
+    "imperativo": [
+     "usa",
+     "use",
+     "usen"
+    ],
+    "subjuntivo": [
+     "use",
+     "uses",
+     "use",
+     "usemos",
+     "usen"
+    ]
+   }
+  },
+  {
+   "infinitive": "estudiar",
+   "english": "to study",
+   "rank": 69,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "estudio",
+     "estudias",
+     "estudia",
+     "estudiamos",
+     "estudian"
+    ],
+    "preterito": [
+     "estudié",
+     "estudiaste",
+     "estudió",
+     "estudiamos",
+     "estudiaron"
+    ],
+    "imperfecto": [
+     "estudiaba",
+     "estudiabas",
+     "estudiaba",
+     "estudiábamos",
+     "estudiaban"
+    ],
+    "progresivo": [
+     "estoy estudiando",
+     "estás estudiando",
+     "está estudiando",
+     "estamos estudiando",
+     "están estudiando"
+    ],
+    "futuro": [
+     "estudiaré",
+     "estudiarás",
+     "estudiará",
+     "estudiaremos",
+     "estudiarán"
+    ],
+    "condicional": [
+     "estudiaría",
+     "estudiarías",
+     "estudiaría",
+     "estudiaríamos",
+     "estudiarían"
+    ],
+    "perfecto": [
+     "he estudiado",
+     "has estudiado",
+     "ha estudiado",
+     "hemos estudiado",
+     "han estudiado"
+    ],
+    "imperativo": [
+     "estudia",
+     "estudie",
+     "estudien"
+    ],
+    "subjuntivo": [
+     "estudie",
+     "estudies",
+     "estudie",
+     "estudiemos",
+     "estudien"
+    ]
+   }
+  },
+  {
+   "infinitive": "viajar",
+   "english": "to travel",
+   "rank": 70,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "viajo",
+     "viajas",
+     "viaja",
+     "viajamos",
+     "viajan"
+    ],
+    "preterito": [
+     "viajé",
+     "viajaste",
+     "viajó",
+     "viajamos",
+     "viajaron"
+    ],
+    "imperfecto": [
+     "viajaba",
+     "viajabas",
+     "viajaba",
+     "viajábamos",
+     "viajaban"
+    ],
+    "progresivo": [
+     "estoy viajando",
+     "estás viajando",
+     "está viajando",
+     "estamos viajando",
+     "están viajando"
+    ],
+    "futuro": [
+     "viajaré",
+     "viajarás",
+     "viajará",
+     "viajaremos",
+     "viajarán"
+    ],
+    "condicional": [
+     "viajaría",
+     "viajarías",
+     "viajaría",
+     "viajaríamos",
+     "viajarían"
+    ],
+    "perfecto": [
+     "he viajado",
+     "has viajado",
+     "ha viajado",
+     "hemos viajado",
+     "han viajado"
+    ],
+    "imperativo": [
+     "viaja",
+     "viaje",
+     "viajen"
+    ],
+    "subjuntivo": [
+     "viaje",
+     "viajes",
+     "viaje",
+     "viajemos",
+     "viajen"
+    ]
+   }
+  },
+  {
+   "infinitive": "morir",
+   "english": "to die",
+   "rank": 71,
+   "group": "stem",
+   "forms": {
+    "presente": [
+     "muero",
+     "mueres",
+     "muere",
+     "morimos",
+     "mueren"
+    ],
+    "preterito": [
+     "morí",
+     "moriste",
+     "murió",
+     "morimos",
+     "murieron"
+    ],
+    "imperfecto": [
+     "moría",
+     "morías",
+     "moría",
+     "moríamos",
+     "morían"
+    ],
+    "progresivo": [
+     "estoy muriendo",
+     "estás muriendo",
+     "está muriendo",
+     "estamos muriendo",
+     "están muriendo"
+    ],
+    "futuro": [
+     "moriré",
+     "morirás",
+     "morirá",
+     "moriremos",
+     "morirán"
+    ],
+    "condicional": [
+     "moriría",
+     "morirías",
+     "moriría",
+     "moriríamos",
+     "morirían"
+    ],
+    "perfecto": [
+     "he muerto",
+     "has muerto",
+     "ha muerto",
+     "hemos muerto",
+     "han muerto"
+    ],
+    "imperativo": [
+     "muere",
+     "muera",
+     "mueran"
+    ],
+    "subjuntivo": [
+     "muera",
+     "mueras",
+     "muera",
+     "muramos",
+     "mueran"
+    ]
+   },
+   "notes": {
+    "preterito": "dormir and morir change o→u in the 3rd person: murió, murieron."
+   }
+  },
+  {
+   "infinitive": "beber",
+   "english": "to drink",
+   "rank": 72,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "bebo",
+     "bebes",
+     "bebe",
+     "bebemos",
+     "beben"
+    ],
+    "preterito": [
+     "bebí",
+     "bebiste",
+     "bebió",
+     "bebimos",
+     "bebieron"
+    ],
+    "imperfecto": [
+     "bebía",
+     "bebías",
+     "bebía",
+     "bebíamos",
+     "bebían"
+    ],
+    "progresivo": [
+     "estoy bebiendo",
+     "estás bebiendo",
+     "está bebiendo",
+     "estamos bebiendo",
+     "están bebiendo"
+    ],
+    "futuro": [
+     "beberé",
+     "beberás",
+     "beberá",
+     "beberemos",
+     "beberán"
+    ],
+    "condicional": [
+     "bebería",
+     "beberías",
+     "bebería",
+     "beberíamos",
+     "beberían"
+    ],
+    "perfecto": [
+     "he bebido",
+     "has bebido",
+     "ha bebido",
+     "hemos bebido",
+     "han bebido"
+    ],
+    "imperativo": [
+     "bebe",
+     "beba",
+     "beban"
+    ],
+    "subjuntivo": [
+     "beba",
+     "bebas",
+     "beba",
+     "bebamos",
+     "beban"
+    ]
+   }
+  },
+  {
+   "infinitive": "manejar",
+   "english": "to drive (LatAm)",
+   "rank": 73,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "manejo",
+     "manejas",
+     "maneja",
+     "manejamos",
+     "manejan"
+    ],
+    "preterito": [
+     "manejé",
+     "manejaste",
+     "manejó",
+     "manejamos",
+     "manejaron"
+    ],
+    "imperfecto": [
+     "manejaba",
+     "manejabas",
+     "manejaba",
+     "manejábamos",
+     "manejaban"
+    ],
+    "progresivo": [
+     "estoy manejando",
+     "estás manejando",
+     "está manejando",
+     "estamos manejando",
+     "están manejando"
+    ],
+    "futuro": [
+     "manejaré",
+     "manejarás",
+     "manejará",
+     "manejaremos",
+     "manejarán"
+    ],
+    "condicional": [
+     "manejaría",
+     "manejarías",
+     "manejaría",
+     "manejaríamos",
+     "manejarían"
+    ],
+    "perfecto": [
+     "he manejado",
+     "has manejado",
+     "ha manejado",
+     "hemos manejado",
+     "han manejado"
+    ],
+    "imperativo": [
+     "maneja",
+     "maneje",
+     "manejen"
+    ],
+    "subjuntivo": [
+     "maneje",
+     "manejes",
+     "maneje",
+     "manejemos",
+     "manejen"
+    ]
+   }
+  },
+  {
+   "infinitive": "cocinar",
+   "english": "to cook",
+   "rank": 74,
+   "group": "regular",
+   "forms": {
+    "presente": [
+     "cocino",
+     "cocinas",
+     "cocina",
+     "cocinamos",
+     "cocinan"
+    ],
+    "preterito": [
+     "cociné",
+     "cocinaste",
+     "cocinó",
+     "cocinamos",
+     "cocinaron"
+    ],
+    "imperfecto": [
+     "cocinaba",
+     "cocinabas",
+     "cocinaba",
+     "cocinábamos",
+     "cocinaban"
+    ],
+    "progresivo": [
+     "estoy cocinando",
+     "estás cocinando",
+     "está cocinando",
+     "estamos cocinando",
+     "están cocinando"
+    ],
+    "futuro": [
+     "cocinaré",
+     "cocinarás",
+     "cocinará",
+     "cocinaremos",
+     "cocinarán"
+    ],
+    "condicional": [
+     "cocinaría",
+     "cocinarías",
+     "cocinaría",
+     "cocinaríamos",
+     "cocinarían"
+    ],
+    "perfecto": [
+     "he cocinado",
+     "has cocinado",
+     "ha cocinado",
+     "hemos cocinado",
+     "han cocinado"
+    ],
+    "imperativo": [
+     "cocina",
+     "cocine",
+     "cocinen"
+    ],
+    "subjuntivo": [
+     "cocine",
+     "cocines",
+     "cocine",
+     "cocinemos",
+     "cocinen"
+    ]
+   }
+  }
+ ]
+}
