@@ -65,3 +65,11 @@ test('verbs practice uses flagged verbs in tenses the user has seen', () => {
   assert.ok(items.length > 0);
   assert.ok(items.every((it) => ['poner|futuro'].includes(it.id.split('|').slice(0, 2).join('|'))));
 });
+
+test('fix: flagged-tense practice is not always the same first verbs', () => {
+  const state = stateWith({}, { verbs: [], tenses: ['subjuntivo'] });
+  let seed = 1;
+  const rng = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const verbs = new Set(buildHardPractice(data, state, 'tenses', now, rng).map((it) => parseCardId(it.id).verb));
+  assert.ok(verbs.size > 6, `only ${[...verbs]}`);
+});

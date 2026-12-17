@@ -1,5 +1,5 @@
 import { h, pct, toast } from '../dom.js';
-import { exportState, importState } from '../../core/store.js';
+import { exportState, importState, pruneCards } from '../../core/store.js';
 import { KNOWN_BOX } from '../../core/srs.js';
 import { dayNumber } from '../../core/days.js';
 
@@ -22,7 +22,7 @@ export function settingsScreen(app) {
     const f = file.files[0];
     if (!f) return;
     try {
-      app.state = importState(await f.text());
+      app.state = pruneCards(importState(await f.text()), app.data);
       app.save();
       toast('Progress restored ✓');
       app.go('hoy');

@@ -68,7 +68,7 @@
     3,
     4
    ],
-   "when": "Happening right now.",
+   "when": "Happening right now. Answer with estar + -ndo: estoy comiendo.",
    "signals": [
     "ahora",
     "en este momento"

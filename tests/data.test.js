@@ -49,3 +49,7 @@ test('irregular spot checks', () => {
   ];
   for (const [inf, t, i, want] of checks) assert.equal(verb(inf).forms[t][i], want, `${inf}.${t}[${i}]`);
 });
+
+test('fix: the progressive hint says to answer with estar', () => {
+  assert.match(data.tenses.progresivo.when, /estar/);
+});

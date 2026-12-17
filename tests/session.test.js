@@ -16,11 +16,10 @@ const due = (n, box = 2) => Object.fromEntries(
   data.verbs.slice(0, n).map((v, k) => [`${v.infinitive}|preterito|0`, { box, due: today - k, history: [] }]));
 const answerFor = (item) => { const { verb, tense, i } = parseCardId(item.id); return data.verbs.find((v) => v.infinitive === verb).forms[tense][i]; };
 
-test('hoy: new user gets 8 new from u1', () => {
+test('hoy: new user gets new cards from u1 only', () => {
   const { cards, dueCount, newCount } = buildHoy(data, defaultState(), today);
   assert.equal(dueCount, 0);
-  assert.equal(newCount, 8);
-  assert.equal(cards.length, 8);
+  assert.equal(cards.length, newCount);
   assert.ok(cards.every((c) => c.mode === 'learn'));
   assert.equal(cards[0].id, 'llegar|presente|0');
 });
@@ -43,7 +42,7 @@ test('hoy takes new cards from the next unit when the recommended one has none l
   const u1 = Object.fromEntries(data.verbs.filter((v) => v.group === 'regular').slice(0, 15)
     .flatMap((v) => v.forms.presente.map((_, i) => [`${v.infinitive}|presente|${i}`, { box: 1, due: today + 1, history: [] }])));
   const { cards } = buildHoy(data, { ...defaultState(), cards: u1 }, today);
-  assert.equal(cards.length, 8);
+  assert.equal(cards.length, 15);
   assert.ok(cards.every((c) => data.verbs.find((v) => v.infinitive === parseCardId(c.id).verb).group === 'irregular'));
 });
 
@@ -166,4 +165,28 @@ test('buildHoy also reports the unit, round and review count it used', () => {
   assert.equal(r.unit.id, 'u1');
   assert.equal(r.round, 1);
   assert.equal(r.reviewCount, 18);
+});
+
+test('fix: a Hoy session that ends after midnight counts for the day it started', async () => {
+  const { finishSession } = await import('../js/core/session.js');
+  const state = { ...defaultState(), streak: { count: 20, lastDay: today - 1, freezes: 0 } };
+  const s = createSession([{ id: 'ser|presente|0', mode: 'learn' }], 'hoy', today);
+  submit(s, data, state, 'soy', today, now); advance(s);
+  finishSession(state, data, s, today + 1);
+  assert.deepEqual(state.streak, { count: 21, lastDay: today, freezes: 1 }); // 21 days also earns a freeze
+});
+
+test('fix: a bonus session on a day without Hoy still counts for the streak', async () => {
+  const { finishSession } = await import('../js/core/session.js');
+  const state = { ...defaultState(), streak: { count: 5, lastDay: today - 1, freezes: 0 } };
+  const s = createSession([{ id: 'ser|presente|0', mode: 'review' }], 'bonus', today);
+  submit(s, data, state, 'soy', today, now); advance(s);
+  finishSession(state, data, s, today);
+  assert.equal(state.streak.count, 6);
+});
+
+test('fix: light days fill the session with new cards (up to 15)', () => {
+  assert.equal(buildHoy(data, defaultState(), today).newCount, 15);
+  assert.equal(buildHoy(data, { ...defaultState(), cards: due(12) }, today).newCount, 13);
+  assert.equal(buildHoy(data, { ...defaultState(), cards: due(15) }, today).newCount, 10);
 });

@@ -16,13 +16,34 @@ export function defaultState() {
 
 const isObject = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
 
-// Fill keys missing from older or partial saves, one level deep.
+const sameType = (a, b) => (Array.isArray(a) ? Array.isArray(b) : typeof a === typeof b && (a === null) === (b === null));
+
+// Fill keys missing from older or partial saves, one level deep; values of the wrong type fall back to defaults.
 function withDefaults(saved) {
   const base = defaultState();
   for (const [k, v] of Object.entries(saved)) {
-    base[k] = isObject(base[k]) && isObject(v) ? { ...base[k], ...v } : v;
+    if (!(k in base)) continue;
+    if (isObject(base[k]) && isObject(v)) {
+      for (const [kk, vv] of Object.entries(v)) {
+        if (!(kk in base[k]) || k === 'cards' || sameType(base[k][kk], vv)) base[k][kk] = vv;
+      }
+    } else if (sameType(base[k], v)) {
+      base[k] = v;
+    }
   }
   return base;
+}
+
+// Drop cards and flags that refer to verbs or forms no longer in the data (e.g. after editing the verb list).
+export function pruneCards(state, data) {
+  const verbs = new Map(data.verbs.map((v) => [v.infinitive, v]));
+  for (const id of Object.keys(state.cards)) {
+    const [verb, tense, i] = id.split('|');
+    if (!verbs.get(verb)?.forms[tense]?.[Number(i)]) delete state.cards[id];
+  }
+  state.flags.verbs = state.flags.verbs.filter((v) => verbs.has(v));
+  state.flags.tenses = state.flags.tenses.filter((t) => t in data.tenses);
+  return state;
 }
 
 // The parsed save if it is in our format, else null.

@@ -57,3 +57,19 @@ test('toggleFlag adds and removes', async () => {
   assert.equal(toggleFlag(s, 'verbs', 'ir'), false);
   assert.deepEqual(s.flags.verbs, []);
 });
+
+test('fix: wrong-typed keys fall back to defaults instead of crashing later', () => {
+  const s = importState('{"version":2,"cards":{},"streak":null,"flags":"x","totals":{"points":"7"}}');
+  assert.deepEqual(s.streak, defaultState().streak);
+  assert.deepEqual(s.flags, defaultState().flags);
+  assert.equal(s.totals.points, 0);
+});
+
+test('fix: pruneCards drops cards whose verb or tense no longer exists', async () => {
+  const { pruneCards } = await import('../js/core/store.js');
+  const { data } = await import('./helpers.js');
+  const s = { ...defaultState(), cards: { 'ser|presente|0': { box: 1, due: 0, history: [] }, 'x|y|0': { box: 1, due: 0, history: [] }, 'estar|progresivo|0': { box: 1, due: 0, history: [] }, 'ser|presente|9': { box: 1, due: 0, history: [] } }, flags: { verbs: ['ser', 'gone'], tenses: ['nope', 'futuro'] } };
+  pruneCards(s, data);
+  assert.deepEqual(Object.keys(s.cards), ['ser|presente|0']);
+  assert.deepEqual(s.flags, { verbs: ['ser'], tenses: ['futuro'] });
+});

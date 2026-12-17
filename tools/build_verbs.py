@@ -103,7 +103,7 @@ TENSES = {
     "imperfecto": dict(name="Imperfecto", english="Imperfect (used to / was -ing)", persons=ALL,
                        when="Past habits, descriptions and background.", signals=["antes", "siempre", "cuando era niño"]),
     "progresivo": dict(name="Progresivo", english="Present progressive (estar + -ndo)", persons=ALL,
-                       when="Happening right now.", signals=["ahora", "en este momento"]),
+                       when="Happening right now. Answer with estar + -ndo: estoy comiendo.", signals=["ahora", "en este momento"]),
     "futuro": dict(name="Futuro", english="Future", persons=ALL,
                    when="What will happen; also guesses about now.", signals=["mañana", "el próximo año"]),
     "condicional": dict(name="Condicional", english="Conditional (would)", persons=ALL,

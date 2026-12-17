@@ -42,11 +42,12 @@ export function hardGroups(data, state, now) {
 
 const wasMissed = (state, id) => state.cards[id]?.history.some(([, ok]) => !ok) ?? false;
 
-function missedFirst(state, ids) {
+// Missed forms first, then the rest in random order so practice varies.
+function missedFirst(state, ids, rng) {
   const missed = [];
   const rest = [];
   for (const id of ids) (wasMissed(state, id) ? missed : rest).push(id);
-  return [...missed, ...rest];
+  return [...missed, ...shuffle(rest, rng)];
 }
 
 // 20 practice items for the Difíciles tab: 'pairs', 'verbs' or 'tenses'.
@@ -59,10 +60,10 @@ export function buildHardPractice(data, state, kind, now, rng = Math.random) {
     const verbs = new Set([...hard.verbs.map((g) => g.key), ...state.flags.verbs]);
     const seen = new Set(Object.keys(state.cards).map((id) => parseCardId(id).tense));
     const tenses = seen.size ? [...seen] : ['presente'];
-    ids = missedFirst(state, [...verbs].flatMap((v) => tenses.flatMap((t) => formIds(verbOf(data, v), t))));
+    ids = missedFirst(state, [...verbs].flatMap((v) => tenses.flatMap((t) => formIds(verbOf(data, v), t))), rng);
   } else {
     const tenses = new Set([...hard.tenses.map((g) => g.key), ...state.flags.tenses]);
-    ids = missedFirst(state, [...tenses].flatMap((t) => data.verbs.flatMap((v) => formIds(v, t))));
+    ids = missedFirst(state, [...tenses].flatMap((t) => data.verbs.flatMap((v) => formIds(v, t))), rng);
   }
   return shuffle(ids.slice(0, PRACTICE_SIZE), rng).map((id) => ({ id, mode: 'practice' }));
 }

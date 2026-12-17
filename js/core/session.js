@@ -10,8 +10,9 @@ const DRILL_SIZE = 20;
 const REQUEUE_GAP = 5;
 const MAX_REQUEUES = 2;
 
-// New cards shrink as reviews pile up, so a session stays ~10 minutes.
-const newAllowance = (dueCount) => (dueCount <= 15 ? 8 : dueCount <= 30 ? 3 : 0);
+// Light days fill the session with new cards (10–15); as reviews pile up new cards shrink, so it stays ~10 minutes.
+const MAX_NEW = 15;
+const newAllowance = (dueCount) => (dueCount <= 15 ? Math.min(MAX_NEW, HOY_SIZE - dueCount) : dueCount <= 30 ? 3 : 0);
 const lastSeen = (card) => card.history.at(-1)?.[0] ?? 0;
 
 export function buildHoy(data, state, today) {
@@ -73,7 +74,8 @@ export function buildTenseDrill(data, state, tense, priorityVerbs) {
 
 // ---- running a session ----
 
-export const createSession = (items, kind) => ({ items: [...items], pos: 0, results: [], streak: 0, points: 0, kind, requeues: {} });
+// startDay: the day the session began, so finishing after midnight still counts for that day.
+export const createSession = (items, kind, startDay) => ({ items: [...items], pos: 0, results: [], streak: 0, points: 0, kind, startDay, requeues: {} });
 
 export const current = (session) => session.items[session.pos] ?? null;
 
@@ -143,12 +145,14 @@ const MIN_FOR_RECORD = 5;
 
 // Book-keeping when a session ends: points, records, and (for Hoy) the daily streak.
 export function finishSession(state, data, session, today) {
+  const day = session.startDay ?? today;
   const sum = summarize(session, data);
   state.totals.points += sum.points;
   if (sum.total >= MIN_FOR_RECORD) state.records.bestAccuracy = Math.max(state.records.bestAccuracy, sum.accuracy);
-  if (session.kind === 'hoy') {
-    state.streak = recordDay(state.streak, today);
-    state.practiceDays = [...new Set([...state.practiceDays, today])].slice(-KEEP_DAYS);
+  // A bonus session counts too if no Hoy was finished that day (e.g. Hoy left open overnight).
+  if (session.kind === 'hoy' || (session.kind === 'bonus' && state.streak.lastDay !== day)) {
+    state.streak = recordDay(state.streak, day);
+    state.practiceDays = [...new Set([...state.practiceDays, day])].slice(-KEEP_DAYS);
     state.records.longestStreak = Math.max(state.records.longestStreak, state.streak.count);
   }
   return sum;

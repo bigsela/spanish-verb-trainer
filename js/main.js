@@ -1,4 +1,4 @@
-import { loadState, saveState } from './core/store.js';
+import { loadState, saveState, pruneCards } from './core/store.js';
 import { h } from './ui/dom.js';
 import { welcomeScreen } from './ui/screens/welcome.js';
 import { hoyScreen } from './ui/screens/hoy.js';
@@ -32,7 +32,7 @@ async function start() {
 
   const app = {
     data,
-    state: loadState(),
+    state: pruneCards(loadState(), data),
     tab: 'hoy',
     save() { saveState(app.state); },
     go(name, params = {}) {

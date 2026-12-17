@@ -11,7 +11,7 @@ const MODE_CHIP = { learn: ['new', 'new'], review: ['review', 'review'] };
 // params: { items, kind: 'hoy'|'bonus'|'mezcla'|'drill'|'hard', back?: tab to return to }
 export function sessionScreen(app, { items, kind, back = 'hoy' }) {
   const { data, state } = app;
-  const session = createSession(items, kind);
+  const session = createSession(items, kind, dayNumber());
   const root = h('div', {});
 
   function flagVerb(verb, button) {
