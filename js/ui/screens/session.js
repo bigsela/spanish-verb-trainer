@@ -8,6 +8,14 @@ import { personLabel } from '../format.js';
 
 const MODE_CHIP = { learn: ['new', 'new'], review: ['review', 'review'] };
 
+// Phones: when the keyboard opens, the browser scrolls the answer box to the middle of the screen
+// and the question goes off the top. While typing, keep the page at the top instead:
+// the question and the answer box fit above the keyboard (Enter checks the answer).
+function keepQuestionInView() {
+  if (document.activeElement?.matches('.answer')) window.scrollTo(0, 0);
+}
+window.visualViewport?.addEventListener('resize', keepQuestionInView);
+
 // params: { items, kind: 'hoy'|'bonus'|'mezcla'|'drill'|'hard', back?: tab to return to }
 export function sessionScreen(app, { items, kind, back = 'hoy' }) {
   const { data, state } = app;
@@ -40,6 +48,8 @@ export function sessionScreen(app, { items, kind, back = 'hoy' }) {
     const input = h('input', {
       class: 'answer', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false',
       enterkeyhint: 'done', 'aria-label': `${inf}, ${personLabel(data, tense, i)}, ${meta.name}`, autofocus: true,
+      // iOS scrolls after focus, once the keyboard is up: undo it then too.
+      onfocus: () => { keepQuestionInView(); setTimeout(keepQuestionInView, 300); },
     });
     const action = h('button', { class: 'btn', type: 'submit' }, 'Comprobar');
     const result = h('div', {});
@@ -89,7 +99,7 @@ export function sessionScreen(app, { items, kind, back = 'hoy' }) {
         h('span', { class: 'pill' }, `🔥 ${session.streak}`)),
       form,
       h('p', { class: 'small center', style: 'margin-top:12px' }, 'Enter to check · accents optional'));
-    input.focus();
+    input.focus({ preventScroll: true });
   }
 
   // Leaving early keeps the points earned so far (answers are already saved).
