@@ -3,7 +3,7 @@ import { DAY_MS } from './days.js';
 // Leitner boxes: days until the next review, by box.
 export const INTERVALS = [0, 1, 3, 7, 14, 30, 60];
 const MAX_BOX = INTERVALS.length - 1;
-const KNOWN_BOX = 3;
+export const KNOWN_BOX = 3;
 const HISTORY_DAYS = 30;
 
 export const cardId = (verb, tense, i) => `${verb}|${tense}|${i}`;
