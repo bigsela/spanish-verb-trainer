@@ -224,6 +224,69 @@
      "sean"
     ]
    },
+   "meanings": {
+    "presente": [
+     "I am",
+     "you are",
+     "he/she is",
+     "we are",
+     "they are"
+    ],
+    "preterito": [
+     "I was",
+     "you were",
+     "he/she was",
+     "we were",
+     "they were"
+    ],
+    "imperfecto": [
+     "I was",
+     "you were",
+     "he/she was",
+     "we were",
+     "they were"
+    ],
+    "progresivo": [
+     "I am being",
+     "you are being",
+     "he/she is being",
+     "we are being",
+     "they are being"
+    ],
+    "futuro": [
+     "I will be",
+     "you will be",
+     "he/she will be",
+     "we will be",
+     "they will be"
+    ],
+    "condicional": [
+     "I would be",
+     "you would be",
+     "he/she would be",
+     "we would be",
+     "they would be"
+    ],
+    "perfecto": [
+     "I have been",
+     "you have been",
+     "he/she has been",
+     "we have been",
+     "they have been"
+    ],
+    "imperativo": [
+     "be!",
+     "be!",
+     "be!"
+    ],
+    "subjuntivo": [
+     "(that) I am",
+     "(that) you are",
+     "(that) he/she is",
+     "(that) we are",
+     "(that) they are"
+    ]
+   },
    "notes": {
     "preterito": "ser and ir share the same pretérito: fui, fuiste, fue…",
     "imperfecto": "Only 3 verbs are irregular in the imperfecto: ir (iba), ser (era), ver (veía)."
@@ -288,6 +351,62 @@
      "esté",
      "estemos",
      "estén"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I am",
+     "you are",
+     "he/she is",
+     "we are",
+     "they are"
+    ],
+    "preterito": [
+     "I was",
+     "you were",
+     "he/she was",
+     "we were",
+     "they were"
+    ],
+    "imperfecto": [
+     "I was",
+     "you were",
+     "he/she was",
+     "we were",
+     "they were"
+    ],
+    "futuro": [
+     "I will be",
+     "you will be",
+     "he/she will be",
+     "we will be",
+     "they will be"
+    ],
+    "condicional": [
+     "I would be",
+     "you would be",
+     "he/she would be",
+     "we would be",
+     "they would be"
+    ],
+    "perfecto": [
+     "I have been",
+     "you have been",
+     "he/she has been",
+     "we have been",
+     "they have been"
+    ],
+    "imperativo": [
+     "be!",
+     "be!",
+     "be!"
+    ],
+    "subjuntivo": [
+     "(that) I am",
+     "(that) you are",
+     "(that) he/she is",
+     "(that) we are",
+     "(that) they are"
     ]
    }
   },
@@ -358,6 +477,69 @@
      "tengamos",
      "tengan"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I have",
+     "you have",
+     "he/she has",
+     "we have",
+     "they have"
+    ],
+    "preterito": [
+     "I had",
+     "you had",
+     "he/she had",
+     "we had",
+     "they had"
+    ],
+    "imperfecto": [
+     "I used to have",
+     "you used to have",
+     "he/she used to have",
+     "we used to have",
+     "they used to have"
+    ],
+    "progresivo": [
+     "I am having",
+     "you are having",
+     "he/she is having",
+     "we are having",
+     "they are having"
+    ],
+    "futuro": [
+     "I will have",
+     "you will have",
+     "he/she will have",
+     "we will have",
+     "they will have"
+    ],
+    "condicional": [
+     "I would have",
+     "you would have",
+     "he/she would have",
+     "we would have",
+     "they would have"
+    ],
+    "perfecto": [
+     "I have had",
+     "you have had",
+     "he/she has had",
+     "we have had",
+     "they have had"
+    ],
+    "imperativo": [
+     "have!",
+     "have!",
+     "have!"
+    ],
+    "subjuntivo": [
+     "(that) I have",
+     "(that) you have",
+     "(that) he/she has",
+     "(that) we have",
+     "(that) they have"
+    ]
    }
   },
   {
@@ -427,6 +609,69 @@
      "hagamos",
      "hagan"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I do",
+     "you do",
+     "he/she does",
+     "we do",
+     "they do"
+    ],
+    "preterito": [
+     "I did",
+     "you did",
+     "he/she did",
+     "we did",
+     "they did"
+    ],
+    "imperfecto": [
+     "I used to do",
+     "you used to do",
+     "he/she used to do",
+     "we used to do",
+     "they used to do"
+    ],
+    "progresivo": [
+     "I am doing",
+     "you are doing",
+     "he/she is doing",
+     "we are doing",
+     "they are doing"
+    ],
+    "futuro": [
+     "I will do",
+     "you will do",
+     "he/she will do",
+     "we will do",
+     "they will do"
+    ],
+    "condicional": [
+     "I would do",
+     "you would do",
+     "he/she would do",
+     "we would do",
+     "they would do"
+    ],
+    "perfecto": [
+     "I have done",
+     "you have done",
+     "he/she has done",
+     "we have done",
+     "they have done"
+    ],
+    "imperativo": [
+     "do!",
+     "do!",
+     "do!"
+    ],
+    "subjuntivo": [
+     "(that) I do",
+     "(that) you do",
+     "(that) he/she does",
+     "(that) we do",
+     "(that) they do"
+    ]
    }
   },
   {
@@ -488,6 +733,62 @@
      "pueda",
      "podamos",
      "puedan"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I am able to",
+     "you are able to",
+     "he/she is able to",
+     "we are able to",
+     "they are able to"
+    ],
+    "preterito": [
+     "I was able to",
+     "you were able to",
+     "he/she was able to",
+     "we were able to",
+     "they were able to"
+    ],
+    "imperfecto": [
+     "I was able to",
+     "you were able to",
+     "he/she was able to",
+     "we were able to",
+     "they were able to"
+    ],
+    "futuro": [
+     "I will be able to",
+     "you will be able to",
+     "he/she will be able to",
+     "we will be able to",
+     "they will be able to"
+    ],
+    "condicional": [
+     "I would be able to",
+     "you would be able to",
+     "he/she would be able to",
+     "we would be able to",
+     "they would be able to"
+    ],
+    "perfecto": [
+     "I have been able to",
+     "you have been able to",
+     "he/she has been able to",
+     "we have been able to",
+     "they have been able to"
+    ],
+    "imperativo": [
+     "be able to!",
+     "be able to!",
+     "be able to!"
+    ],
+    "subjuntivo": [
+     "(that) I am able to",
+     "(that) you are able to",
+     "(that) he/she is able to",
+     "(that) we are able to",
+     "(that) they are able to"
     ]
    }
   },
@@ -558,6 +859,69 @@
      "digamos",
      "digan"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I say",
+     "you say",
+     "he/she says",
+     "we say",
+     "they say"
+    ],
+    "preterito": [
+     "I said",
+     "you said",
+     "he/she said",
+     "we said",
+     "they said"
+    ],
+    "imperfecto": [
+     "I used to say",
+     "you used to say",
+     "he/she used to say",
+     "we used to say",
+     "they used to say"
+    ],
+    "progresivo": [
+     "I am saying",
+     "you are saying",
+     "he/she is saying",
+     "we are saying",
+     "they are saying"
+    ],
+    "futuro": [
+     "I will say",
+     "you will say",
+     "he/she will say",
+     "we will say",
+     "they will say"
+    ],
+    "condicional": [
+     "I would say",
+     "you would say",
+     "he/she would say",
+     "we would say",
+     "they would say"
+    ],
+    "perfecto": [
+     "I have said",
+     "you have said",
+     "he/she has said",
+     "we have said",
+     "they have said"
+    ],
+    "imperativo": [
+     "say!",
+     "say!",
+     "say!"
+    ],
+    "subjuntivo": [
+     "(that) I say",
+     "(that) you say",
+     "(that) he/she says",
+     "(that) we say",
+     "(that) they say"
+    ]
    }
   },
   {
@@ -626,6 +990,69 @@
      "vaya",
      "vayamos",
      "vayan"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I go",
+     "you go",
+     "he/she goes",
+     "we go",
+     "they go"
+    ],
+    "preterito": [
+     "I went",
+     "you went",
+     "he/she went",
+     "we went",
+     "they went"
+    ],
+    "imperfecto": [
+     "I used to go",
+     "you used to go",
+     "he/she used to go",
+     "we used to go",
+     "they used to go"
+    ],
+    "progresivo": [
+     "I am going",
+     "you are going",
+     "he/she is going",
+     "we are going",
+     "they are going"
+    ],
+    "futuro": [
+     "I will go",
+     "you will go",
+     "he/she will go",
+     "we will go",
+     "they will go"
+    ],
+    "condicional": [
+     "I would go",
+     "you would go",
+     "he/she would go",
+     "we would go",
+     "they would go"
+    ],
+    "perfecto": [
+     "I have gone",
+     "you have gone",
+     "he/she has gone",
+     "we have gone",
+     "they have gone"
+    ],
+    "imperativo": [
+     "go!",
+     "go!",
+     "go!"
+    ],
+    "subjuntivo": [
+     "(that) I go",
+     "(that) you go",
+     "(that) he/she goes",
+     "(that) we go",
+     "(that) they go"
     ]
    },
    "notes": {
@@ -701,6 +1128,69 @@
      "vean"
     ]
    },
+   "meanings": {
+    "presente": [
+     "I see",
+     "you see",
+     "he/she sees",
+     "we see",
+     "they see"
+    ],
+    "preterito": [
+     "I saw",
+     "you saw",
+     "he/she saw",
+     "we saw",
+     "they saw"
+    ],
+    "imperfecto": [
+     "I used to see",
+     "you used to see",
+     "he/she used to see",
+     "we used to see",
+     "they used to see"
+    ],
+    "progresivo": [
+     "I am seeing",
+     "you are seeing",
+     "he/she is seeing",
+     "we are seeing",
+     "they are seeing"
+    ],
+    "futuro": [
+     "I will see",
+     "you will see",
+     "he/she will see",
+     "we will see",
+     "they will see"
+    ],
+    "condicional": [
+     "I would see",
+     "you would see",
+     "he/she would see",
+     "we would see",
+     "they would see"
+    ],
+    "perfecto": [
+     "I have seen",
+     "you have seen",
+     "he/she has seen",
+     "we have seen",
+     "they have seen"
+    ],
+    "imperativo": [
+     "see!",
+     "see!",
+     "see!"
+    ],
+    "subjuntivo": [
+     "(that) I see",
+     "(that) you see",
+     "(that) he/she sees",
+     "(that) we see",
+     "(that) they see"
+    ]
+   },
    "notes": {
     "imperfecto": "Only 3 verbs are irregular in the imperfecto: ir (iba), ser (era), ver (veía)."
    }
@@ -773,6 +1263,69 @@
      "den"
     ]
    },
+   "meanings": {
+    "presente": [
+     "I give",
+     "you give",
+     "he/she gives",
+     "we give",
+     "they give"
+    ],
+    "preterito": [
+     "I gave",
+     "you gave",
+     "he/she gave",
+     "we gave",
+     "they gave"
+    ],
+    "imperfecto": [
+     "I used to give",
+     "you used to give",
+     "he/she used to give",
+     "we used to give",
+     "they used to give"
+    ],
+    "progresivo": [
+     "I am giving",
+     "you are giving",
+     "he/she is giving",
+     "we are giving",
+     "they are giving"
+    ],
+    "futuro": [
+     "I will give",
+     "you will give",
+     "he/she will give",
+     "we will give",
+     "they will give"
+    ],
+    "condicional": [
+     "I would give",
+     "you would give",
+     "he/she would give",
+     "we would give",
+     "they would give"
+    ],
+    "perfecto": [
+     "I have given",
+     "you have given",
+     "he/she has given",
+     "we have given",
+     "they have given"
+    ],
+    "imperativo": [
+     "give!",
+     "give!",
+     "give!"
+    ],
+    "subjuntivo": [
+     "(that) I give",
+     "(that) you give",
+     "(that) he/she gives",
+     "(that) we give",
+     "(that) they give"
+    ]
+   },
    "notes": {
     "preterito": "dar uses -er/-ir endings in the pretérito: di, diste, dio."
    }
@@ -837,6 +1390,62 @@
      "sepamos",
      "sepan"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I know",
+     "you know",
+     "he/she knows",
+     "we know",
+     "they know"
+    ],
+    "preterito": [
+     "I knew",
+     "you knew",
+     "he/she knew",
+     "we knew",
+     "they knew"
+    ],
+    "imperfecto": [
+     "I used to know",
+     "you used to know",
+     "he/she used to know",
+     "we used to know",
+     "they used to know"
+    ],
+    "futuro": [
+     "I will know",
+     "you will know",
+     "he/she will know",
+     "we will know",
+     "they will know"
+    ],
+    "condicional": [
+     "I would know",
+     "you would know",
+     "he/she would know",
+     "we would know",
+     "they would know"
+    ],
+    "perfecto": [
+     "I have known",
+     "you have known",
+     "he/she has known",
+     "we have known",
+     "they have known"
+    ],
+    "imperativo": [
+     "know!",
+     "know!",
+     "know!"
+    ],
+    "subjuntivo": [
+     "(that) I know",
+     "(that) you know",
+     "(that) he/she knows",
+     "(that) we know",
+     "(that) they know"
+    ]
    }
   },
   {
@@ -898,6 +1507,62 @@
      "quiera",
      "queramos",
      "quieran"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I want",
+     "you want",
+     "he/she wants",
+     "we want",
+     "they want"
+    ],
+    "preterito": [
+     "I wanted",
+     "you wanted",
+     "he/she wanted",
+     "we wanted",
+     "they wanted"
+    ],
+    "imperfecto": [
+     "I used to want",
+     "you used to want",
+     "he/she used to want",
+     "we used to want",
+     "they used to want"
+    ],
+    "futuro": [
+     "I will want",
+     "you will want",
+     "he/she will want",
+     "we will want",
+     "they will want"
+    ],
+    "condicional": [
+     "I would want",
+     "you would want",
+     "he/she would want",
+     "we would want",
+     "they would want"
+    ],
+    "perfecto": [
+     "I have wanted",
+     "you have wanted",
+     "he/she has wanted",
+     "we have wanted",
+     "they have wanted"
+    ],
+    "imperativo": [
+     "want!",
+     "want!",
+     "want!"
+    ],
+    "subjuntivo": [
+     "(that) I want",
+     "(that) you want",
+     "(that) he/she wants",
+     "(that) we want",
+     "(that) they want"
     ]
    }
   },
@@ -968,6 +1633,69 @@
      "lleguemos",
      "lleguen"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I arrive",
+     "you arrive",
+     "he/she arrives",
+     "we arrive",
+     "they arrive"
+    ],
+    "preterito": [
+     "I arrived",
+     "you arrived",
+     "he/she arrived",
+     "we arrived",
+     "they arrived"
+    ],
+    "imperfecto": [
+     "I used to arrive",
+     "you used to arrive",
+     "he/she used to arrive",
+     "we used to arrive",
+     "they used to arrive"
+    ],
+    "progresivo": [
+     "I am arriving",
+     "you are arriving",
+     "he/she is arriving",
+     "we are arriving",
+     "they are arriving"
+    ],
+    "futuro": [
+     "I will arrive",
+     "you will arrive",
+     "he/she will arrive",
+     "we will arrive",
+     "they will arrive"
+    ],
+    "condicional": [
+     "I would arrive",
+     "you would arrive",
+     "he/she would arrive",
+     "we would arrive",
+     "they would arrive"
+    ],
+    "perfecto": [
+     "I have arrived",
+     "you have arrived",
+     "he/she has arrived",
+     "we have arrived",
+     "they have arrived"
+    ],
+    "imperativo": [
+     "arrive!",
+     "arrive!",
+     "arrive!"
+    ],
+    "subjuntivo": [
+     "(that) I arrive",
+     "(that) you arrive",
+     "(that) he/she arrives",
+     "(that) we arrive",
+     "(that) they arrive"
+    ]
    }
   },
   {
@@ -1037,6 +1765,69 @@
      "pasemos",
      "pasen"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I pass",
+     "you pass",
+     "he/she passes",
+     "we pass",
+     "they pass"
+    ],
+    "preterito": [
+     "I passed",
+     "you passed",
+     "he/she passed",
+     "we passed",
+     "they passed"
+    ],
+    "imperfecto": [
+     "I used to pass",
+     "you used to pass",
+     "he/she used to pass",
+     "we used to pass",
+     "they used to pass"
+    ],
+    "progresivo": [
+     "I am passing",
+     "you are passing",
+     "he/she is passing",
+     "we are passing",
+     "they are passing"
+    ],
+    "futuro": [
+     "I will pass",
+     "you will pass",
+     "he/she will pass",
+     "we will pass",
+     "they will pass"
+    ],
+    "condicional": [
+     "I would pass",
+     "you would pass",
+     "he/she would pass",
+     "we would pass",
+     "they would pass"
+    ],
+    "perfecto": [
+     "I have passed",
+     "you have passed",
+     "he/she has passed",
+     "we have passed",
+     "they have passed"
+    ],
+    "imperativo": [
+     "pass!",
+     "pass!",
+     "pass!"
+    ],
+    "subjuntivo": [
+     "(that) I pass",
+     "(that) you pass",
+     "(that) he/she passes",
+     "(that) we pass",
+     "(that) they pass"
+    ]
    }
   },
   {
@@ -1098,6 +1889,62 @@
      "deba",
      "debamos",
      "deban"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I have to",
+     "you have to",
+     "he/she has to",
+     "we have to",
+     "they have to"
+    ],
+    "preterito": [
+     "I had to",
+     "you had to",
+     "he/she had to",
+     "we had to",
+     "they had to"
+    ],
+    "imperfecto": [
+     "I used to have to",
+     "you used to have to",
+     "he/she used to have to",
+     "we used to have to",
+     "they used to have to"
+    ],
+    "futuro": [
+     "I will have to",
+     "you will have to",
+     "he/she will have to",
+     "we will have to",
+     "they will have to"
+    ],
+    "condicional": [
+     "I would have to",
+     "you would have to",
+     "he/she would have to",
+     "we would have to",
+     "they would have to"
+    ],
+    "perfecto": [
+     "I have had to",
+     "you have had to",
+     "he/she has had to",
+     "we have had to",
+     "they have had to"
+    ],
+    "imperativo": [
+     "have to!",
+     "have to!",
+     "have to!"
+    ],
+    "subjuntivo": [
+     "(that) I have to",
+     "(that) you have to",
+     "(that) he/she has to",
+     "(that) we have to",
+     "(that) they have to"
     ]
    }
   },
@@ -1168,6 +2015,69 @@
      "pongamos",
      "pongan"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I put",
+     "you put",
+     "he/she puts",
+     "we put",
+     "they put"
+    ],
+    "preterito": [
+     "I put",
+     "you put",
+     "he/she put",
+     "we put",
+     "they put"
+    ],
+    "imperfecto": [
+     "I used to put",
+     "you used to put",
+     "he/she used to put",
+     "we used to put",
+     "they used to put"
+    ],
+    "progresivo": [
+     "I am putting",
+     "you are putting",
+     "he/she is putting",
+     "we are putting",
+     "they are putting"
+    ],
+    "futuro": [
+     "I will put",
+     "you will put",
+     "he/she will put",
+     "we will put",
+     "they will put"
+    ],
+    "condicional": [
+     "I would put",
+     "you would put",
+     "he/she would put",
+     "we would put",
+     "they would put"
+    ],
+    "perfecto": [
+     "I have put",
+     "you have put",
+     "he/she has put",
+     "we have put",
+     "they have put"
+    ],
+    "imperativo": [
+     "put!",
+     "put!",
+     "put!"
+    ],
+    "subjuntivo": [
+     "(that) I put",
+     "(that) you put",
+     "(that) he/she puts",
+     "(that) we put",
+     "(that) they put"
+    ]
    }
   },
   {
@@ -1229,6 +2139,62 @@
      "parezca",
      "parezcamos",
      "parezcan"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I seem",
+     "you seem",
+     "he/she seems",
+     "we seem",
+     "they seem"
+    ],
+    "preterito": [
+     "I seemed",
+     "you seemed",
+     "he/she seemed",
+     "we seemed",
+     "they seemed"
+    ],
+    "imperfecto": [
+     "I used to seem",
+     "you used to seem",
+     "he/she used to seem",
+     "we used to seem",
+     "they used to seem"
+    ],
+    "futuro": [
+     "I will seem",
+     "you will seem",
+     "he/she will seem",
+     "we will seem",
+     "they will seem"
+    ],
+    "condicional": [
+     "I would seem",
+     "you would seem",
+     "he/she would seem",
+     "we would seem",
+     "they would seem"
+    ],
+    "perfecto": [
+     "I have seemed",
+     "you have seemed",
+     "he/she has seemed",
+     "we have seemed",
+     "they have seemed"
+    ],
+    "imperativo": [
+     "seem!",
+     "seem!",
+     "seem!"
+    ],
+    "subjuntivo": [
+     "(that) I seem",
+     "(that) you seem",
+     "(that) he/she seems",
+     "(that) we seem",
+     "(that) they seem"
     ]
    }
   },
@@ -1299,6 +2265,69 @@
      "quedemos",
      "queden"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I stay",
+     "you stay",
+     "he/she stays",
+     "we stay",
+     "they stay"
+    ],
+    "preterito": [
+     "I stayed",
+     "you stayed",
+     "he/she stayed",
+     "we stayed",
+     "they stayed"
+    ],
+    "imperfecto": [
+     "I used to stay",
+     "you used to stay",
+     "he/she used to stay",
+     "we used to stay",
+     "they used to stay"
+    ],
+    "progresivo": [
+     "I am staying",
+     "you are staying",
+     "he/she is staying",
+     "we are staying",
+     "they are staying"
+    ],
+    "futuro": [
+     "I will stay",
+     "you will stay",
+     "he/she will stay",
+     "we will stay",
+     "they will stay"
+    ],
+    "condicional": [
+     "I would stay",
+     "you would stay",
+     "he/she would stay",
+     "we would stay",
+     "they would stay"
+    ],
+    "perfecto": [
+     "I have stayed",
+     "you have stayed",
+     "he/she has stayed",
+     "we have stayed",
+     "they have stayed"
+    ],
+    "imperativo": [
+     "stay!",
+     "stay!",
+     "stay!"
+    ],
+    "subjuntivo": [
+     "(that) I stay",
+     "(that) you stay",
+     "(that) he/she stays",
+     "(that) we stay",
+     "(that) they stay"
+    ]
    }
   },
   {
@@ -1367,6 +2396,69 @@
      "crea",
      "creamos",
      "crean"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I believe",
+     "you believe",
+     "he/she believes",
+     "we believe",
+     "they believe"
+    ],
+    "preterito": [
+     "I believed",
+     "you believed",
+     "he/she believed",
+     "we believed",
+     "they believed"
+    ],
+    "imperfecto": [
+     "I used to believe",
+     "you used to believe",
+     "he/she used to believe",
+     "we used to believe",
+     "they used to believe"
+    ],
+    "progresivo": [
+     "I am believing",
+     "you are believing",
+     "he/she is believing",
+     "we are believing",
+     "they are believing"
+    ],
+    "futuro": [
+     "I will believe",
+     "you will believe",
+     "he/she will believe",
+     "we will believe",
+     "they will believe"
+    ],
+    "condicional": [
+     "I would believe",
+     "you would believe",
+     "he/she would believe",
+     "we would believe",
+     "they would believe"
+    ],
+    "perfecto": [
+     "I have believed",
+     "you have believed",
+     "he/she has believed",
+     "we have believed",
+     "they have believed"
+    ],
+    "imperativo": [
+     "believe!",
+     "believe!",
+     "believe!"
+    ],
+    "subjuntivo": [
+     "(that) I believe",
+     "(that) you believe",
+     "(that) he/she believes",
+     "(that) we believe",
+     "(that) they believe"
     ]
    }
   },
@@ -1437,6 +2529,69 @@
      "hablemos",
      "hablen"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I speak",
+     "you speak",
+     "he/she speaks",
+     "we speak",
+     "they speak"
+    ],
+    "preterito": [
+     "I spoke",
+     "you spoke",
+     "he/she spoke",
+     "we spoke",
+     "they spoke"
+    ],
+    "imperfecto": [
+     "I used to speak",
+     "you used to speak",
+     "he/she used to speak",
+     "we used to speak",
+     "they used to speak"
+    ],
+    "progresivo": [
+     "I am speaking",
+     "you are speaking",
+     "he/she is speaking",
+     "we are speaking",
+     "they are speaking"
+    ],
+    "futuro": [
+     "I will speak",
+     "you will speak",
+     "he/she will speak",
+     "we will speak",
+     "they will speak"
+    ],
+    "condicional": [
+     "I would speak",
+     "you would speak",
+     "he/she would speak",
+     "we would speak",
+     "they would speak"
+    ],
+    "perfecto": [
+     "I have spoken",
+     "you have spoken",
+     "he/she has spoken",
+     "we have spoken",
+     "they have spoken"
+    ],
+    "imperativo": [
+     "speak!",
+     "speak!",
+     "speak!"
+    ],
+    "subjuntivo": [
+     "(that) I speak",
+     "(that) you speak",
+     "(that) he/she speaks",
+     "(that) we speak",
+     "(that) they speak"
+    ]
    }
   },
   {
@@ -1505,6 +2660,69 @@
      "lleve",
      "llevemos",
      "lleven"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I carry",
+     "you carry",
+     "he/she carries",
+     "we carry",
+     "they carry"
+    ],
+    "preterito": [
+     "I carried",
+     "you carried",
+     "he/she carried",
+     "we carried",
+     "they carried"
+    ],
+    "imperfecto": [
+     "I used to carry",
+     "you used to carry",
+     "he/she used to carry",
+     "we used to carry",
+     "they used to carry"
+    ],
+    "progresivo": [
+     "I am carrying",
+     "you are carrying",
+     "he/she is carrying",
+     "we are carrying",
+     "they are carrying"
+    ],
+    "futuro": [
+     "I will carry",
+     "you will carry",
+     "he/she will carry",
+     "we will carry",
+     "they will carry"
+    ],
+    "condicional": [
+     "I would carry",
+     "you would carry",
+     "he/she would carry",
+     "we would carry",
+     "they would carry"
+    ],
+    "perfecto": [
+     "I have carried",
+     "you have carried",
+     "he/she has carried",
+     "we have carried",
+     "they have carried"
+    ],
+    "imperativo": [
+     "carry!",
+     "carry!",
+     "carry!"
+    ],
+    "subjuntivo": [
+     "(that) I carry",
+     "(that) you carry",
+     "(that) he/she carries",
+     "(that) we carry",
+     "(that) they carry"
     ]
    }
   },
@@ -1575,6 +2793,69 @@
      "dejemos",
      "dejen"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I leave",
+     "you leave",
+     "he/she leaves",
+     "we leave",
+     "they leave"
+    ],
+    "preterito": [
+     "I left",
+     "you left",
+     "he/she left",
+     "we left",
+     "they left"
+    ],
+    "imperfecto": [
+     "I used to leave",
+     "you used to leave",
+     "he/she used to leave",
+     "we used to leave",
+     "they used to leave"
+    ],
+    "progresivo": [
+     "I am leaving",
+     "you are leaving",
+     "he/she is leaving",
+     "we are leaving",
+     "they are leaving"
+    ],
+    "futuro": [
+     "I will leave",
+     "you will leave",
+     "he/she will leave",
+     "we will leave",
+     "they will leave"
+    ],
+    "condicional": [
+     "I would leave",
+     "you would leave",
+     "he/she would leave",
+     "we would leave",
+     "they would leave"
+    ],
+    "perfecto": [
+     "I have left",
+     "you have left",
+     "he/she has left",
+     "we have left",
+     "they have left"
+    ],
+    "imperativo": [
+     "leave!",
+     "leave!",
+     "leave!"
+    ],
+    "subjuntivo": [
+     "(that) I leave",
+     "(that) you leave",
+     "(that) he/she leaves",
+     "(that) we leave",
+     "(that) they leave"
+    ]
    }
   },
   {
@@ -1643,6 +2924,69 @@
      "siga",
      "sigamos",
      "sigan"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I follow",
+     "you follow",
+     "he/she follows",
+     "we follow",
+     "they follow"
+    ],
+    "preterito": [
+     "I followed",
+     "you followed",
+     "he/she followed",
+     "we followed",
+     "they followed"
+    ],
+    "imperfecto": [
+     "I used to follow",
+     "you used to follow",
+     "he/she used to follow",
+     "we used to follow",
+     "they used to follow"
+    ],
+    "progresivo": [
+     "I am following",
+     "you are following",
+     "he/she is following",
+     "we are following",
+     "they are following"
+    ],
+    "futuro": [
+     "I will follow",
+     "you will follow",
+     "he/she will follow",
+     "we will follow",
+     "they will follow"
+    ],
+    "condicional": [
+     "I would follow",
+     "you would follow",
+     "he/she would follow",
+     "we would follow",
+     "they would follow"
+    ],
+    "perfecto": [
+     "I have followed",
+     "you have followed",
+     "he/she has followed",
+     "we have followed",
+     "they have followed"
+    ],
+    "imperativo": [
+     "follow!",
+     "follow!",
+     "follow!"
+    ],
+    "subjuntivo": [
+     "(that) I follow",
+     "(that) you follow",
+     "(that) he/she follows",
+     "(that) we follow",
+     "(that) they follow"
     ]
    }
   },
@@ -1713,6 +3057,69 @@
      "encontremos",
      "encuentren"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I find",
+     "you find",
+     "he/she finds",
+     "we find",
+     "they find"
+    ],
+    "preterito": [
+     "I found",
+     "you found",
+     "he/she found",
+     "we found",
+     "they found"
+    ],
+    "imperfecto": [
+     "I used to find",
+     "you used to find",
+     "he/she used to find",
+     "we used to find",
+     "they used to find"
+    ],
+    "progresivo": [
+     "I am finding",
+     "you are finding",
+     "he/she is finding",
+     "we are finding",
+     "they are finding"
+    ],
+    "futuro": [
+     "I will find",
+     "you will find",
+     "he/she will find",
+     "we will find",
+     "they will find"
+    ],
+    "condicional": [
+     "I would find",
+     "you would find",
+     "he/she would find",
+     "we would find",
+     "they would find"
+    ],
+    "perfecto": [
+     "I have found",
+     "you have found",
+     "he/she has found",
+     "we have found",
+     "they have found"
+    ],
+    "imperativo": [
+     "find!",
+     "find!",
+     "find!"
+    ],
+    "subjuntivo": [
+     "(that) I find",
+     "(that) you find",
+     "(that) he/she finds",
+     "(that) we find",
+     "(that) they find"
+    ]
    }
   },
   {
@@ -1781,6 +3188,69 @@
      "llame",
      "llamemos",
      "llamen"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I call",
+     "you call",
+     "he/she calls",
+     "we call",
+     "they call"
+    ],
+    "preterito": [
+     "I called",
+     "you called",
+     "he/she called",
+     "we called",
+     "they called"
+    ],
+    "imperfecto": [
+     "I used to call",
+     "you used to call",
+     "he/she used to call",
+     "we used to call",
+     "they used to call"
+    ],
+    "progresivo": [
+     "I am calling",
+     "you are calling",
+     "he/she is calling",
+     "we are calling",
+     "they are calling"
+    ],
+    "futuro": [
+     "I will call",
+     "you will call",
+     "he/she will call",
+     "we will call",
+     "they will call"
+    ],
+    "condicional": [
+     "I would call",
+     "you would call",
+     "he/she would call",
+     "we would call",
+     "they would call"
+    ],
+    "perfecto": [
+     "I have called",
+     "you have called",
+     "he/she has called",
+     "we have called",
+     "they have called"
+    ],
+    "imperativo": [
+     "call!",
+     "call!",
+     "call!"
+    ],
+    "subjuntivo": [
+     "(that) I call",
+     "(that) you call",
+     "(that) he/she calls",
+     "(that) we call",
+     "(that) they call"
     ]
    }
   },
@@ -1851,6 +3321,69 @@
      "vengamos",
      "vengan"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I come",
+     "you come",
+     "he/she comes",
+     "we come",
+     "they come"
+    ],
+    "preterito": [
+     "I came",
+     "you came",
+     "he/she came",
+     "we came",
+     "they came"
+    ],
+    "imperfecto": [
+     "I used to come",
+     "you used to come",
+     "he/she used to come",
+     "we used to come",
+     "they used to come"
+    ],
+    "progresivo": [
+     "I am coming",
+     "you are coming",
+     "he/she is coming",
+     "we are coming",
+     "they are coming"
+    ],
+    "futuro": [
+     "I will come",
+     "you will come",
+     "he/she will come",
+     "we will come",
+     "they will come"
+    ],
+    "condicional": [
+     "I would come",
+     "you would come",
+     "he/she would come",
+     "we would come",
+     "they would come"
+    ],
+    "perfecto": [
+     "I have come",
+     "you have come",
+     "he/she has come",
+     "we have come",
+     "they have come"
+    ],
+    "imperativo": [
+     "come!",
+     "come!",
+     "come!"
+    ],
+    "subjuntivo": [
+     "(that) I come",
+     "(that) you come",
+     "(that) he/she comes",
+     "(that) we come",
+     "(that) they come"
+    ]
    }
   },
   {
@@ -1919,6 +3452,69 @@
      "piense",
      "pensemos",
      "piensen"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I think",
+     "you think",
+     "he/she thinks",
+     "we think",
+     "they think"
+    ],
+    "preterito": [
+     "I thought",
+     "you thought",
+     "he/she thought",
+     "we thought",
+     "they thought"
+    ],
+    "imperfecto": [
+     "I used to think",
+     "you used to think",
+     "he/she used to think",
+     "we used to think",
+     "they used to think"
+    ],
+    "progresivo": [
+     "I am thinking",
+     "you are thinking",
+     "he/she is thinking",
+     "we are thinking",
+     "they are thinking"
+    ],
+    "futuro": [
+     "I will think",
+     "you will think",
+     "he/she will think",
+     "we will think",
+     "they will think"
+    ],
+    "condicional": [
+     "I would think",
+     "you would think",
+     "he/she would think",
+     "we would think",
+     "they would think"
+    ],
+    "perfecto": [
+     "I have thought",
+     "you have thought",
+     "he/she has thought",
+     "we have thought",
+     "they have thought"
+    ],
+    "imperativo": [
+     "think!",
+     "think!",
+     "think!"
+    ],
+    "subjuntivo": [
+     "(that) I think",
+     "(that) you think",
+     "(that) he/she thinks",
+     "(that) we think",
+     "(that) they think"
     ]
    }
   },
@@ -1989,6 +3585,69 @@
      "salgamos",
      "salgan"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I go out",
+     "you go out",
+     "he/she goes out",
+     "we go out",
+     "they go out"
+    ],
+    "preterito": [
+     "I went out",
+     "you went out",
+     "he/she went out",
+     "we went out",
+     "they went out"
+    ],
+    "imperfecto": [
+     "I used to go out",
+     "you used to go out",
+     "he/she used to go out",
+     "we used to go out",
+     "they used to go out"
+    ],
+    "progresivo": [
+     "I am going out",
+     "you are going out",
+     "he/she is going out",
+     "we are going out",
+     "they are going out"
+    ],
+    "futuro": [
+     "I will go out",
+     "you will go out",
+     "he/she will go out",
+     "we will go out",
+     "they will go out"
+    ],
+    "condicional": [
+     "I would go out",
+     "you would go out",
+     "he/she would go out",
+     "we would go out",
+     "they would go out"
+    ],
+    "perfecto": [
+     "I have gone out",
+     "you have gone out",
+     "he/she has gone out",
+     "we have gone out",
+     "they have gone out"
+    ],
+    "imperativo": [
+     "go out!",
+     "go out!",
+     "go out!"
+    ],
+    "subjuntivo": [
+     "(that) I go out",
+     "(that) you go out",
+     "(that) he/she goes out",
+     "(that) we go out",
+     "(that) they go out"
+    ]
    }
   },
   {
@@ -2057,6 +3716,69 @@
      "vuelva",
      "volvamos",
      "vuelvan"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I come back",
+     "you come back",
+     "he/she comes back",
+     "we come back",
+     "they come back"
+    ],
+    "preterito": [
+     "I came back",
+     "you came back",
+     "he/she came back",
+     "we came back",
+     "they came back"
+    ],
+    "imperfecto": [
+     "I used to come back",
+     "you used to come back",
+     "he/she used to come back",
+     "we used to come back",
+     "they used to come back"
+    ],
+    "progresivo": [
+     "I am coming back",
+     "you are coming back",
+     "he/she is coming back",
+     "we are coming back",
+     "they are coming back"
+    ],
+    "futuro": [
+     "I will come back",
+     "you will come back",
+     "he/she will come back",
+     "we will come back",
+     "they will come back"
+    ],
+    "condicional": [
+     "I would come back",
+     "you would come back",
+     "he/she would come back",
+     "we would come back",
+     "they would come back"
+    ],
+    "perfecto": [
+     "I have come back",
+     "you have come back",
+     "he/she has come back",
+     "we have come back",
+     "they have come back"
+    ],
+    "imperativo": [
+     "come back!",
+     "come back!",
+     "come back!"
+    ],
+    "subjuntivo": [
+     "(that) I come back",
+     "(that) you come back",
+     "(that) he/she comes back",
+     "(that) we come back",
+     "(that) they come back"
     ]
    }
   },
@@ -2127,6 +3849,69 @@
      "tomemos",
      "tomen"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I take",
+     "you take",
+     "he/she takes",
+     "we take",
+     "they take"
+    ],
+    "preterito": [
+     "I took",
+     "you took",
+     "he/she took",
+     "we took",
+     "they took"
+    ],
+    "imperfecto": [
+     "I used to take",
+     "you used to take",
+     "he/she used to take",
+     "we used to take",
+     "they used to take"
+    ],
+    "progresivo": [
+     "I am taking",
+     "you are taking",
+     "he/she is taking",
+     "we are taking",
+     "they are taking"
+    ],
+    "futuro": [
+     "I will take",
+     "you will take",
+     "he/she will take",
+     "we will take",
+     "they will take"
+    ],
+    "condicional": [
+     "I would take",
+     "you would take",
+     "he/she would take",
+     "we would take",
+     "they would take"
+    ],
+    "perfecto": [
+     "I have taken",
+     "you have taken",
+     "he/she has taken",
+     "we have taken",
+     "they have taken"
+    ],
+    "imperativo": [
+     "take!",
+     "take!",
+     "take!"
+    ],
+    "subjuntivo": [
+     "(that) I take",
+     "(that) you take",
+     "(that) he/she takes",
+     "(that) we take",
+     "(that) they take"
+    ]
    }
   },
   {
@@ -2195,6 +3980,69 @@
      "conozca",
      "conozcamos",
      "conozcan"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I know",
+     "you know",
+     "he/she knows",
+     "we know",
+     "they know"
+    ],
+    "preterito": [
+     "I knew",
+     "you knew",
+     "he/she knew",
+     "we knew",
+     "they knew"
+    ],
+    "imperfecto": [
+     "I used to know",
+     "you used to know",
+     "he/she used to know",
+     "we used to know",
+     "they used to know"
+    ],
+    "progresivo": [
+     "I am getting to know",
+     "you are getting to know",
+     "he/she is getting to know",
+     "we are getting to know",
+     "they are getting to know"
+    ],
+    "futuro": [
+     "I will know",
+     "you will know",
+     "he/she will know",
+     "we will know",
+     "they will know"
+    ],
+    "condicional": [
+     "I would know",
+     "you would know",
+     "he/she would know",
+     "we would know",
+     "they would know"
+    ],
+    "perfecto": [
+     "I have known",
+     "you have known",
+     "he/she has known",
+     "we have known",
+     "they have known"
+    ],
+    "imperativo": [
+     "know!",
+     "know!",
+     "know!"
+    ],
+    "subjuntivo": [
+     "(that) I know",
+     "(that) you know",
+     "(that) he/she knows",
+     "(that) we know",
+     "(that) they know"
     ]
    }
   },
@@ -2265,6 +4113,69 @@
      "vivamos",
      "vivan"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I live",
+     "you live",
+     "he/she lives",
+     "we live",
+     "they live"
+    ],
+    "preterito": [
+     "I lived",
+     "you lived",
+     "he/she lived",
+     "we lived",
+     "they lived"
+    ],
+    "imperfecto": [
+     "I used to live",
+     "you used to live",
+     "he/she used to live",
+     "we used to live",
+     "they used to live"
+    ],
+    "progresivo": [
+     "I am living",
+     "you are living",
+     "he/she is living",
+     "we are living",
+     "they are living"
+    ],
+    "futuro": [
+     "I will live",
+     "you will live",
+     "he/she will live",
+     "we will live",
+     "they will live"
+    ],
+    "condicional": [
+     "I would live",
+     "you would live",
+     "he/she would live",
+     "we would live",
+     "they would live"
+    ],
+    "perfecto": [
+     "I have lived",
+     "you have lived",
+     "he/she has lived",
+     "we have lived",
+     "they have lived"
+    ],
+    "imperativo": [
+     "live!",
+     "live!",
+     "live!"
+    ],
+    "subjuntivo": [
+     "(that) I live",
+     "(that) you live",
+     "(that) he/she lives",
+     "(that) we live",
+     "(that) they live"
+    ]
    }
   },
   {
@@ -2333,6 +4244,69 @@
      "sienta",
      "sintamos",
      "sientan"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I feel",
+     "you feel",
+     "he/she feels",
+     "we feel",
+     "they feel"
+    ],
+    "preterito": [
+     "I felt",
+     "you felt",
+     "he/she felt",
+     "we felt",
+     "they felt"
+    ],
+    "imperfecto": [
+     "I used to feel",
+     "you used to feel",
+     "he/she used to feel",
+     "we used to feel",
+     "they used to feel"
+    ],
+    "progresivo": [
+     "I am feeling",
+     "you are feeling",
+     "he/she is feeling",
+     "we are feeling",
+     "they are feeling"
+    ],
+    "futuro": [
+     "I will feel",
+     "you will feel",
+     "he/she will feel",
+     "we will feel",
+     "they will feel"
+    ],
+    "condicional": [
+     "I would feel",
+     "you would feel",
+     "he/she would feel",
+     "we would feel",
+     "they would feel"
+    ],
+    "perfecto": [
+     "I have felt",
+     "you have felt",
+     "he/she has felt",
+     "we have felt",
+     "they have felt"
+    ],
+    "imperativo": [
+     "feel!",
+     "feel!",
+     "feel!"
+    ],
+    "subjuntivo": [
+     "(that) I feel",
+     "(that) you feel",
+     "(that) he/she feels",
+     "(that) we feel",
+     "(that) they feel"
     ]
    }
   },
@@ -2403,6 +4377,69 @@
      "tratemos",
      "traten"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I try",
+     "you try",
+     "he/she tries",
+     "we try",
+     "they try"
+    ],
+    "preterito": [
+     "I tried",
+     "you tried",
+     "he/she tried",
+     "we tried",
+     "they tried"
+    ],
+    "imperfecto": [
+     "I used to try",
+     "you used to try",
+     "he/she used to try",
+     "we used to try",
+     "they used to try"
+    ],
+    "progresivo": [
+     "I am trying",
+     "you are trying",
+     "he/she is trying",
+     "we are trying",
+     "they are trying"
+    ],
+    "futuro": [
+     "I will try",
+     "you will try",
+     "he/she will try",
+     "we will try",
+     "they will try"
+    ],
+    "condicional": [
+     "I would try",
+     "you would try",
+     "he/she would try",
+     "we would try",
+     "they would try"
+    ],
+    "perfecto": [
+     "I have tried",
+     "you have tried",
+     "he/she has tried",
+     "we have tried",
+     "they have tried"
+    ],
+    "imperativo": [
+     "try!",
+     "try!",
+     "try!"
+    ],
+    "subjuntivo": [
+     "(that) I try",
+     "(that) you try",
+     "(that) he/she tries",
+     "(that) we try",
+     "(that) they try"
+    ]
    }
   },
   {
@@ -2471,6 +4508,69 @@
      "mire",
      "miremos",
      "miren"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I watch",
+     "you watch",
+     "he/she watches",
+     "we watch",
+     "they watch"
+    ],
+    "preterito": [
+     "I watched",
+     "you watched",
+     "he/she watched",
+     "we watched",
+     "they watched"
+    ],
+    "imperfecto": [
+     "I used to watch",
+     "you used to watch",
+     "he/she used to watch",
+     "we used to watch",
+     "they used to watch"
+    ],
+    "progresivo": [
+     "I am watching",
+     "you are watching",
+     "he/she is watching",
+     "we are watching",
+     "they are watching"
+    ],
+    "futuro": [
+     "I will watch",
+     "you will watch",
+     "he/she will watch",
+     "we will watch",
+     "they will watch"
+    ],
+    "condicional": [
+     "I would watch",
+     "you would watch",
+     "he/she would watch",
+     "we would watch",
+     "they would watch"
+    ],
+    "perfecto": [
+     "I have watched",
+     "you have watched",
+     "he/she has watched",
+     "we have watched",
+     "they have watched"
+    ],
+    "imperativo": [
+     "watch!",
+     "watch!",
+     "watch!"
+    ],
+    "subjuntivo": [
+     "(that) I watch",
+     "(that) you watch",
+     "(that) he/she watches",
+     "(that) we watch",
+     "(that) they watch"
     ]
    }
   },
@@ -2541,6 +4641,69 @@
      "contemos",
      "cuenten"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I tell",
+     "you tell",
+     "he/she tells",
+     "we tell",
+     "they tell"
+    ],
+    "preterito": [
+     "I told",
+     "you told",
+     "he/she told",
+     "we told",
+     "they told"
+    ],
+    "imperfecto": [
+     "I used to tell",
+     "you used to tell",
+     "he/she used to tell",
+     "we used to tell",
+     "they used to tell"
+    ],
+    "progresivo": [
+     "I am telling",
+     "you are telling",
+     "he/she is telling",
+     "we are telling",
+     "they are telling"
+    ],
+    "futuro": [
+     "I will tell",
+     "you will tell",
+     "he/she will tell",
+     "we will tell",
+     "they will tell"
+    ],
+    "condicional": [
+     "I would tell",
+     "you would tell",
+     "he/she would tell",
+     "we would tell",
+     "they would tell"
+    ],
+    "perfecto": [
+     "I have told",
+     "you have told",
+     "he/she has told",
+     "we have told",
+     "they have told"
+    ],
+    "imperativo": [
+     "tell!",
+     "tell!",
+     "tell!"
+    ],
+    "subjuntivo": [
+     "(that) I tell",
+     "(that) you tell",
+     "(that) he/she tells",
+     "(that) we tell",
+     "(that) they tell"
+    ]
    }
   },
   {
@@ -2609,6 +4772,69 @@
      "empiece",
      "empecemos",
      "empiecen"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I begin",
+     "you begin",
+     "he/she begins",
+     "we begin",
+     "they begin"
+    ],
+    "preterito": [
+     "I began",
+     "you began",
+     "he/she began",
+     "we began",
+     "they began"
+    ],
+    "imperfecto": [
+     "I used to begin",
+     "you used to begin",
+     "he/she used to begin",
+     "we used to begin",
+     "they used to begin"
+    ],
+    "progresivo": [
+     "I am beginning",
+     "you are beginning",
+     "he/she is beginning",
+     "we are beginning",
+     "they are beginning"
+    ],
+    "futuro": [
+     "I will begin",
+     "you will begin",
+     "he/she will begin",
+     "we will begin",
+     "they will begin"
+    ],
+    "condicional": [
+     "I would begin",
+     "you would begin",
+     "he/she would begin",
+     "we would begin",
+     "they would begin"
+    ],
+    "perfecto": [
+     "I have begun",
+     "you have begun",
+     "he/she has begun",
+     "we have begun",
+     "they have begun"
+    ],
+    "imperativo": [
+     "begin!",
+     "begin!",
+     "begin!"
+    ],
+    "subjuntivo": [
+     "(that) I begin",
+     "(that) you begin",
+     "(that) he/she begins",
+     "(that) we begin",
+     "(that) they begin"
     ]
    }
   },
@@ -2679,6 +4905,69 @@
      "esperemos",
      "esperen"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I wait",
+     "you wait",
+     "he/she waits",
+     "we wait",
+     "they wait"
+    ],
+    "preterito": [
+     "I waited",
+     "you waited",
+     "he/she waited",
+     "we waited",
+     "they waited"
+    ],
+    "imperfecto": [
+     "I used to wait",
+     "you used to wait",
+     "he/she used to wait",
+     "we used to wait",
+     "they used to wait"
+    ],
+    "progresivo": [
+     "I am waiting",
+     "you are waiting",
+     "he/she is waiting",
+     "we are waiting",
+     "they are waiting"
+    ],
+    "futuro": [
+     "I will wait",
+     "you will wait",
+     "he/she will wait",
+     "we will wait",
+     "they will wait"
+    ],
+    "condicional": [
+     "I would wait",
+     "you would wait",
+     "he/she would wait",
+     "we would wait",
+     "they would wait"
+    ],
+    "perfecto": [
+     "I have waited",
+     "you have waited",
+     "he/she has waited",
+     "we have waited",
+     "they have waited"
+    ],
+    "imperativo": [
+     "wait!",
+     "wait!",
+     "wait!"
+    ],
+    "subjuntivo": [
+     "(that) I wait",
+     "(that) you wait",
+     "(that) he/she waits",
+     "(that) we wait",
+     "(that) they wait"
+    ]
    }
   },
   {
@@ -2747,6 +5036,69 @@
      "busque",
      "busquemos",
      "busquen"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I look for",
+     "you look for",
+     "he/she looks for",
+     "we look for",
+     "they look for"
+    ],
+    "preterito": [
+     "I looked for",
+     "you looked for",
+     "he/she looked for",
+     "we looked for",
+     "they looked for"
+    ],
+    "imperfecto": [
+     "I used to look for",
+     "you used to look for",
+     "he/she used to look for",
+     "we used to look for",
+     "they used to look for"
+    ],
+    "progresivo": [
+     "I am looking for",
+     "you are looking for",
+     "he/she is looking for",
+     "we are looking for",
+     "they are looking for"
+    ],
+    "futuro": [
+     "I will look for",
+     "you will look for",
+     "he/she will look for",
+     "we will look for",
+     "they will look for"
+    ],
+    "condicional": [
+     "I would look for",
+     "you would look for",
+     "he/she would look for",
+     "we would look for",
+     "they would look for"
+    ],
+    "perfecto": [
+     "I have looked for",
+     "you have looked for",
+     "he/she has looked for",
+     "we have looked for",
+     "they have looked for"
+    ],
+    "imperativo": [
+     "look for!",
+     "look for!",
+     "look for!"
+    ],
+    "subjuntivo": [
+     "(that) I look for",
+     "(that) you look for",
+     "(that) he/she looks for",
+     "(that) we look for",
+     "(that) they look for"
     ]
    }
   },
@@ -2817,6 +5169,69 @@
      "entremos",
      "entren"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I come in",
+     "you come in",
+     "he/she comes in",
+     "we come in",
+     "they come in"
+    ],
+    "preterito": [
+     "I came in",
+     "you came in",
+     "he/she came in",
+     "we came in",
+     "they came in"
+    ],
+    "imperfecto": [
+     "I used to come in",
+     "you used to come in",
+     "he/she used to come in",
+     "we used to come in",
+     "they used to come in"
+    ],
+    "progresivo": [
+     "I am coming in",
+     "you are coming in",
+     "he/she is coming in",
+     "we are coming in",
+     "they are coming in"
+    ],
+    "futuro": [
+     "I will come in",
+     "you will come in",
+     "he/she will come in",
+     "we will come in",
+     "they will come in"
+    ],
+    "condicional": [
+     "I would come in",
+     "you would come in",
+     "he/she would come in",
+     "we would come in",
+     "they would come in"
+    ],
+    "perfecto": [
+     "I have come in",
+     "you have come in",
+     "he/she has come in",
+     "we have come in",
+     "they have come in"
+    ],
+    "imperativo": [
+     "come in!",
+     "come in!",
+     "come in!"
+    ],
+    "subjuntivo": [
+     "(that) I come in",
+     "(that) you come in",
+     "(that) he/she comes in",
+     "(that) we come in",
+     "(that) they come in"
+    ]
    }
   },
   {
@@ -2885,6 +5300,69 @@
      "trabaje",
      "trabajemos",
      "trabajen"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I work",
+     "you work",
+     "he/she works",
+     "we work",
+     "they work"
+    ],
+    "preterito": [
+     "I worked",
+     "you worked",
+     "he/she worked",
+     "we worked",
+     "they worked"
+    ],
+    "imperfecto": [
+     "I used to work",
+     "you used to work",
+     "he/she used to work",
+     "we used to work",
+     "they used to work"
+    ],
+    "progresivo": [
+     "I am working",
+     "you are working",
+     "he/she is working",
+     "we are working",
+     "they are working"
+    ],
+    "futuro": [
+     "I will work",
+     "you will work",
+     "he/she will work",
+     "we will work",
+     "they will work"
+    ],
+    "condicional": [
+     "I would work",
+     "you would work",
+     "he/she would work",
+     "we would work",
+     "they would work"
+    ],
+    "perfecto": [
+     "I have worked",
+     "you have worked",
+     "he/she has worked",
+     "we have worked",
+     "they have worked"
+    ],
+    "imperativo": [
+     "work!",
+     "work!",
+     "work!"
+    ],
+    "subjuntivo": [
+     "(that) I work",
+     "(that) you work",
+     "(that) he/she works",
+     "(that) we work",
+     "(that) they work"
     ]
    }
   },
@@ -2955,6 +5433,69 @@
      "escribamos",
      "escriban"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I write",
+     "you write",
+     "he/she writes",
+     "we write",
+     "they write"
+    ],
+    "preterito": [
+     "I wrote",
+     "you wrote",
+     "he/she wrote",
+     "we wrote",
+     "they wrote"
+    ],
+    "imperfecto": [
+     "I used to write",
+     "you used to write",
+     "he/she used to write",
+     "we used to write",
+     "they used to write"
+    ],
+    "progresivo": [
+     "I am writing",
+     "you are writing",
+     "he/she is writing",
+     "we are writing",
+     "they are writing"
+    ],
+    "futuro": [
+     "I will write",
+     "you will write",
+     "he/she will write",
+     "we will write",
+     "they will write"
+    ],
+    "condicional": [
+     "I would write",
+     "you would write",
+     "he/she would write",
+     "we would write",
+     "they would write"
+    ],
+    "perfecto": [
+     "I have written",
+     "you have written",
+     "he/she has written",
+     "we have written",
+     "they have written"
+    ],
+    "imperativo": [
+     "write!",
+     "write!",
+     "write!"
+    ],
+    "subjuntivo": [
+     "(that) I write",
+     "(that) you write",
+     "(that) he/she writes",
+     "(that) we write",
+     "(that) they write"
+    ]
    }
   },
   {
@@ -3023,6 +5564,69 @@
      "pierda",
      "perdamos",
      "pierdan"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I lose",
+     "you lose",
+     "he/she loses",
+     "we lose",
+     "they lose"
+    ],
+    "preterito": [
+     "I lost",
+     "you lost",
+     "he/she lost",
+     "we lost",
+     "they lost"
+    ],
+    "imperfecto": [
+     "I used to lose",
+     "you used to lose",
+     "he/she used to lose",
+     "we used to lose",
+     "they used to lose"
+    ],
+    "progresivo": [
+     "I am losing",
+     "you are losing",
+     "he/she is losing",
+     "we are losing",
+     "they are losing"
+    ],
+    "futuro": [
+     "I will lose",
+     "you will lose",
+     "he/she will lose",
+     "we will lose",
+     "they will lose"
+    ],
+    "condicional": [
+     "I would lose",
+     "you would lose",
+     "he/she would lose",
+     "we would lose",
+     "they would lose"
+    ],
+    "perfecto": [
+     "I have lost",
+     "you have lost",
+     "he/she has lost",
+     "we have lost",
+     "they have lost"
+    ],
+    "imperativo": [
+     "lose!",
+     "lose!",
+     "lose!"
+    ],
+    "subjuntivo": [
+     "(that) I lose",
+     "(that) you lose",
+     "(that) he/she loses",
+     "(that) we lose",
+     "(that) they lose"
     ]
    }
   },
@@ -3093,6 +5697,69 @@
      "entendamos",
      "entiendan"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I understand",
+     "you understand",
+     "he/she understands",
+     "we understand",
+     "they understand"
+    ],
+    "preterito": [
+     "I understood",
+     "you understood",
+     "he/she understood",
+     "we understood",
+     "they understood"
+    ],
+    "imperfecto": [
+     "I used to understand",
+     "you used to understand",
+     "he/she used to understand",
+     "we used to understand",
+     "they used to understand"
+    ],
+    "progresivo": [
+     "I am understanding",
+     "you are understanding",
+     "he/she is understanding",
+     "we are understanding",
+     "they are understanding"
+    ],
+    "futuro": [
+     "I will understand",
+     "you will understand",
+     "he/she will understand",
+     "we will understand",
+     "they will understand"
+    ],
+    "condicional": [
+     "I would understand",
+     "you would understand",
+     "he/she would understand",
+     "we would understand",
+     "they would understand"
+    ],
+    "perfecto": [
+     "I have understood",
+     "you have understood",
+     "he/she has understood",
+     "we have understood",
+     "they have understood"
+    ],
+    "imperativo": [
+     "understand!",
+     "understand!",
+     "understand!"
+    ],
+    "subjuntivo": [
+     "(that) I understand",
+     "(that) you understand",
+     "(that) he/she understands",
+     "(that) we understand",
+     "(that) they understand"
+    ]
    }
   },
   {
@@ -3161,6 +5828,69 @@
      "pida",
      "pidamos",
      "pidan"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I ask for",
+     "you ask for",
+     "he/she asks for",
+     "we ask for",
+     "they ask for"
+    ],
+    "preterito": [
+     "I asked for",
+     "you asked for",
+     "he/she asked for",
+     "we asked for",
+     "they asked for"
+    ],
+    "imperfecto": [
+     "I used to ask for",
+     "you used to ask for",
+     "he/she used to ask for",
+     "we used to ask for",
+     "they used to ask for"
+    ],
+    "progresivo": [
+     "I am asking for",
+     "you are asking for",
+     "he/she is asking for",
+     "we are asking for",
+     "they are asking for"
+    ],
+    "futuro": [
+     "I will ask for",
+     "you will ask for",
+     "he/she will ask for",
+     "we will ask for",
+     "they will ask for"
+    ],
+    "condicional": [
+     "I would ask for",
+     "you would ask for",
+     "he/she would ask for",
+     "we would ask for",
+     "they would ask for"
+    ],
+    "perfecto": [
+     "I have asked for",
+     "you have asked for",
+     "he/she has asked for",
+     "we have asked for",
+     "they have asked for"
+    ],
+    "imperativo": [
+     "ask for!",
+     "ask for!",
+     "ask for!"
+    ],
+    "subjuntivo": [
+     "(that) I ask for",
+     "(that) you ask for",
+     "(that) he/she asks for",
+     "(that) we ask for",
+     "(that) they ask for"
     ]
    },
    "notes": {
@@ -3234,6 +5964,69 @@
      "recibamos",
      "reciban"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I receive",
+     "you receive",
+     "he/she receives",
+     "we receive",
+     "they receive"
+    ],
+    "preterito": [
+     "I received",
+     "you received",
+     "he/she received",
+     "we received",
+     "they received"
+    ],
+    "imperfecto": [
+     "I used to receive",
+     "you used to receive",
+     "he/she used to receive",
+     "we used to receive",
+     "they used to receive"
+    ],
+    "progresivo": [
+     "I am receiving",
+     "you are receiving",
+     "he/she is receiving",
+     "we are receiving",
+     "they are receiving"
+    ],
+    "futuro": [
+     "I will receive",
+     "you will receive",
+     "he/she will receive",
+     "we will receive",
+     "they will receive"
+    ],
+    "condicional": [
+     "I would receive",
+     "you would receive",
+     "he/she would receive",
+     "we would receive",
+     "they would receive"
+    ],
+    "perfecto": [
+     "I have received",
+     "you have received",
+     "he/she has received",
+     "we have received",
+     "they have received"
+    ],
+    "imperativo": [
+     "receive!",
+     "receive!",
+     "receive!"
+    ],
+    "subjuntivo": [
+     "(that) I receive",
+     "(that) you receive",
+     "(that) he/she receives",
+     "(that) we receive",
+     "(that) they receive"
+    ]
    }
   },
   {
@@ -3302,6 +6095,69 @@
      "recuerde",
      "recordemos",
      "recuerden"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I remember",
+     "you remember",
+     "he/she remembers",
+     "we remember",
+     "they remember"
+    ],
+    "preterito": [
+     "I remembered",
+     "you remembered",
+     "he/she remembered",
+     "we remembered",
+     "they remembered"
+    ],
+    "imperfecto": [
+     "I used to remember",
+     "you used to remember",
+     "he/she used to remember",
+     "we used to remember",
+     "they used to remember"
+    ],
+    "progresivo": [
+     "I am remembering",
+     "you are remembering",
+     "he/she is remembering",
+     "we are remembering",
+     "they are remembering"
+    ],
+    "futuro": [
+     "I will remember",
+     "you will remember",
+     "he/she will remember",
+     "we will remember",
+     "they will remember"
+    ],
+    "condicional": [
+     "I would remember",
+     "you would remember",
+     "he/she would remember",
+     "we would remember",
+     "they would remember"
+    ],
+    "perfecto": [
+     "I have remembered",
+     "you have remembered",
+     "he/she has remembered",
+     "we have remembered",
+     "they have remembered"
+    ],
+    "imperativo": [
+     "remember!",
+     "remember!",
+     "remember!"
+    ],
+    "subjuntivo": [
+     "(that) I remember",
+     "(that) you remember",
+     "(that) he/she remembers",
+     "(that) we remember",
+     "(that) they remember"
     ]
    }
   },
@@ -3372,6 +6228,69 @@
      "terminemos",
      "terminen"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I finish",
+     "you finish",
+     "he/she finishes",
+     "we finish",
+     "they finish"
+    ],
+    "preterito": [
+     "I finished",
+     "you finished",
+     "he/she finished",
+     "we finished",
+     "they finished"
+    ],
+    "imperfecto": [
+     "I used to finish",
+     "you used to finish",
+     "he/she used to finish",
+     "we used to finish",
+     "they used to finish"
+    ],
+    "progresivo": [
+     "I am finishing",
+     "you are finishing",
+     "he/she is finishing",
+     "we are finishing",
+     "they are finishing"
+    ],
+    "futuro": [
+     "I will finish",
+     "you will finish",
+     "he/she will finish",
+     "we will finish",
+     "they will finish"
+    ],
+    "condicional": [
+     "I would finish",
+     "you would finish",
+     "he/she would finish",
+     "we would finish",
+     "they would finish"
+    ],
+    "perfecto": [
+     "I have finished",
+     "you have finished",
+     "he/she has finished",
+     "we have finished",
+     "they have finished"
+    ],
+    "imperativo": [
+     "finish!",
+     "finish!",
+     "finish!"
+    ],
+    "subjuntivo": [
+     "(that) I finish",
+     "(that) you finish",
+     "(that) he/she finishes",
+     "(that) we finish",
+     "(that) they finish"
+    ]
    }
   },
   {
@@ -3440,6 +6359,69 @@
      "necesite",
      "necesitemos",
      "necesiten"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I need",
+     "you need",
+     "he/she needs",
+     "we need",
+     "they need"
+    ],
+    "preterito": [
+     "I needed",
+     "you needed",
+     "he/she needed",
+     "we needed",
+     "they needed"
+    ],
+    "imperfecto": [
+     "I used to need",
+     "you used to need",
+     "he/she used to need",
+     "we used to need",
+     "they used to need"
+    ],
+    "progresivo": [
+     "I am needing",
+     "you are needing",
+     "he/she is needing",
+     "we are needing",
+     "they are needing"
+    ],
+    "futuro": [
+     "I will need",
+     "you will need",
+     "he/she will need",
+     "we will need",
+     "they will need"
+    ],
+    "condicional": [
+     "I would need",
+     "you would need",
+     "he/she would need",
+     "we would need",
+     "they would need"
+    ],
+    "perfecto": [
+     "I have needed",
+     "you have needed",
+     "he/she has needed",
+     "we have needed",
+     "they have needed"
+    ],
+    "imperativo": [
+     "need!",
+     "need!",
+     "need!"
+    ],
+    "subjuntivo": [
+     "(that) I need",
+     "(that) you need",
+     "(that) he/she needs",
+     "(that) we need",
+     "(that) they need"
     ]
    }
   },
@@ -3510,6 +6492,69 @@
      "consigamos",
      "consigan"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I get",
+     "you get",
+     "he/she gets",
+     "we get",
+     "they get"
+    ],
+    "preterito": [
+     "I got",
+     "you got",
+     "he/she got",
+     "we got",
+     "they got"
+    ],
+    "imperfecto": [
+     "I used to get",
+     "you used to get",
+     "he/she used to get",
+     "we used to get",
+     "they used to get"
+    ],
+    "progresivo": [
+     "I am getting",
+     "you are getting",
+     "he/she is getting",
+     "we are getting",
+     "they are getting"
+    ],
+    "futuro": [
+     "I will get",
+     "you will get",
+     "he/she will get",
+     "we will get",
+     "they will get"
+    ],
+    "condicional": [
+     "I would get",
+     "you would get",
+     "he/she would get",
+     "we would get",
+     "they would get"
+    ],
+    "perfecto": [
+     "I have gotten",
+     "you have gotten",
+     "he/she has gotten",
+     "we have gotten",
+     "they have gotten"
+    ],
+    "imperativo": [
+     "get!",
+     "get!",
+     "get!"
+    ],
+    "subjuntivo": [
+     "(that) I get",
+     "(that) you get",
+     "(that) he/she gets",
+     "(that) we get",
+     "(that) they get"
+    ]
    }
   },
   {
@@ -3578,6 +6623,69 @@
      "sirva",
      "sirvamos",
      "sirvan"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I serve",
+     "you serve",
+     "he/she serves",
+     "we serve",
+     "they serve"
+    ],
+    "preterito": [
+     "I served",
+     "you served",
+     "he/she served",
+     "we served",
+     "they served"
+    ],
+    "imperfecto": [
+     "I used to serve",
+     "you used to serve",
+     "he/she used to serve",
+     "we used to serve",
+     "they used to serve"
+    ],
+    "progresivo": [
+     "I am serving",
+     "you are serving",
+     "he/she is serving",
+     "we are serving",
+     "they are serving"
+    ],
+    "futuro": [
+     "I will serve",
+     "you will serve",
+     "he/she will serve",
+     "we will serve",
+     "they will serve"
+    ],
+    "condicional": [
+     "I would serve",
+     "you would serve",
+     "he/she would serve",
+     "we would serve",
+     "they would serve"
+    ],
+    "perfecto": [
+     "I have served",
+     "you have served",
+     "he/she has served",
+     "we have served",
+     "they have served"
+    ],
+    "imperativo": [
+     "serve!",
+     "serve!",
+     "serve!"
+    ],
+    "subjuntivo": [
+     "(that) I serve",
+     "(that) you serve",
+     "(that) he/she serves",
+     "(that) we serve",
+     "(that) they serve"
     ]
    }
   },
@@ -3648,6 +6756,69 @@
      "saquemos",
      "saquen"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I take out",
+     "you take out",
+     "he/she takes out",
+     "we take out",
+     "they take out"
+    ],
+    "preterito": [
+     "I took out",
+     "you took out",
+     "he/she took out",
+     "we took out",
+     "they took out"
+    ],
+    "imperfecto": [
+     "I used to take out",
+     "you used to take out",
+     "he/she used to take out",
+     "we used to take out",
+     "they used to take out"
+    ],
+    "progresivo": [
+     "I am taking out",
+     "you are taking out",
+     "he/she is taking out",
+     "we are taking out",
+     "they are taking out"
+    ],
+    "futuro": [
+     "I will take out",
+     "you will take out",
+     "he/she will take out",
+     "we will take out",
+     "they will take out"
+    ],
+    "condicional": [
+     "I would take out",
+     "you would take out",
+     "he/she would take out",
+     "we would take out",
+     "they would take out"
+    ],
+    "perfecto": [
+     "I have taken out",
+     "you have taken out",
+     "he/she has taken out",
+     "we have taken out",
+     "they have taken out"
+    ],
+    "imperativo": [
+     "take out!",
+     "take out!",
+     "take out!"
+    ],
+    "subjuntivo": [
+     "(that) I take out",
+     "(that) you take out",
+     "(that) he/she takes out",
+     "(that) we take out",
+     "(that) they take out"
+    ]
    }
   },
   {
@@ -3716,6 +6887,69 @@
      "mantenga",
      "mantengamos",
      "mantengan"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I keep",
+     "you keep",
+     "he/she keeps",
+     "we keep",
+     "they keep"
+    ],
+    "preterito": [
+     "I kept",
+     "you kept",
+     "he/she kept",
+     "we kept",
+     "they kept"
+    ],
+    "imperfecto": [
+     "I used to keep",
+     "you used to keep",
+     "he/she used to keep",
+     "we used to keep",
+     "they used to keep"
+    ],
+    "progresivo": [
+     "I am keeping",
+     "you are keeping",
+     "he/she is keeping",
+     "we are keeping",
+     "they are keeping"
+    ],
+    "futuro": [
+     "I will keep",
+     "you will keep",
+     "he/she will keep",
+     "we will keep",
+     "they will keep"
+    ],
+    "condicional": [
+     "I would keep",
+     "you would keep",
+     "he/she would keep",
+     "we would keep",
+     "they would keep"
+    ],
+    "perfecto": [
+     "I have kept",
+     "you have kept",
+     "he/she has kept",
+     "we have kept",
+     "they have kept"
+    ],
+    "imperativo": [
+     "keep!",
+     "keep!",
+     "keep!"
+    ],
+    "subjuntivo": [
+     "(that) I keep",
+     "(that) you keep",
+     "(that) he/she keeps",
+     "(that) we keep",
+     "(that) they keep"
     ]
    }
   },
@@ -3786,6 +7020,69 @@
      "leamos",
      "lean"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I read",
+     "you read",
+     "he/she reads",
+     "we read",
+     "they read"
+    ],
+    "preterito": [
+     "I read",
+     "you read",
+     "he/she read",
+     "we read",
+     "they read"
+    ],
+    "imperfecto": [
+     "I used to read",
+     "you used to read",
+     "he/she used to read",
+     "we used to read",
+     "they used to read"
+    ],
+    "progresivo": [
+     "I am reading",
+     "you are reading",
+     "he/she is reading",
+     "we are reading",
+     "they are reading"
+    ],
+    "futuro": [
+     "I will read",
+     "you will read",
+     "he/she will read",
+     "we will read",
+     "they will read"
+    ],
+    "condicional": [
+     "I would read",
+     "you would read",
+     "he/she would read",
+     "we would read",
+     "they would read"
+    ],
+    "perfecto": [
+     "I have read",
+     "you have read",
+     "he/she has read",
+     "we have read",
+     "they have read"
+    ],
+    "imperativo": [
+     "read!",
+     "read!",
+     "read!"
+    ],
+    "subjuntivo": [
+     "(that) I read",
+     "(that) you read",
+     "(that) he/she reads",
+     "(that) we read",
+     "(that) they read"
+    ]
    }
   },
   {
@@ -3854,6 +7151,69 @@
      "caiga",
      "caigamos",
      "caigan"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I fall",
+     "you fall",
+     "he/she falls",
+     "we fall",
+     "they fall"
+    ],
+    "preterito": [
+     "I fell",
+     "you fell",
+     "he/she fell",
+     "we fell",
+     "they fell"
+    ],
+    "imperfecto": [
+     "I used to fall",
+     "you used to fall",
+     "he/she used to fall",
+     "we used to fall",
+     "they used to fall"
+    ],
+    "progresivo": [
+     "I am falling",
+     "you are falling",
+     "he/she is falling",
+     "we are falling",
+     "they are falling"
+    ],
+    "futuro": [
+     "I will fall",
+     "you will fall",
+     "he/she will fall",
+     "we will fall",
+     "they will fall"
+    ],
+    "condicional": [
+     "I would fall",
+     "you would fall",
+     "he/she would fall",
+     "we would fall",
+     "they would fall"
+    ],
+    "perfecto": [
+     "I have fallen",
+     "you have fallen",
+     "he/she has fallen",
+     "we have fallen",
+     "they have fallen"
+    ],
+    "imperativo": [
+     "fall!",
+     "fall!",
+     "fall!"
+    ],
+    "subjuntivo": [
+     "(that) I fall",
+     "(that) you fall",
+     "(that) he/she falls",
+     "(that) we fall",
+     "(that) they fall"
     ]
    }
   },
@@ -3924,6 +7284,69 @@
      "cambiemos",
      "cambien"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I change",
+     "you change",
+     "he/she changes",
+     "we change",
+     "they change"
+    ],
+    "preterito": [
+     "I changed",
+     "you changed",
+     "he/she changed",
+     "we changed",
+     "they changed"
+    ],
+    "imperfecto": [
+     "I used to change",
+     "you used to change",
+     "he/she used to change",
+     "we used to change",
+     "they used to change"
+    ],
+    "progresivo": [
+     "I am changing",
+     "you are changing",
+     "he/she is changing",
+     "we are changing",
+     "they are changing"
+    ],
+    "futuro": [
+     "I will change",
+     "you will change",
+     "he/she will change",
+     "we will change",
+     "they will change"
+    ],
+    "condicional": [
+     "I would change",
+     "you would change",
+     "he/she would change",
+     "we would change",
+     "they would change"
+    ],
+    "perfecto": [
+     "I have changed",
+     "you have changed",
+     "he/she has changed",
+     "we have changed",
+     "they have changed"
+    ],
+    "imperativo": [
+     "change!",
+     "change!",
+     "change!"
+    ],
+    "subjuntivo": [
+     "(that) I change",
+     "(that) you change",
+     "(that) he/she changes",
+     "(that) we change",
+     "(that) they change"
+    ]
    }
   },
   {
@@ -3992,6 +7415,69 @@
      "abra",
      "abramos",
      "abran"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I open",
+     "you open",
+     "he/she opens",
+     "we open",
+     "they open"
+    ],
+    "preterito": [
+     "I opened",
+     "you opened",
+     "he/she opened",
+     "we opened",
+     "they opened"
+    ],
+    "imperfecto": [
+     "I used to open",
+     "you used to open",
+     "he/she used to open",
+     "we used to open",
+     "they used to open"
+    ],
+    "progresivo": [
+     "I am opening",
+     "you are opening",
+     "he/she is opening",
+     "we are opening",
+     "they are opening"
+    ],
+    "futuro": [
+     "I will open",
+     "you will open",
+     "he/she will open",
+     "we will open",
+     "they will open"
+    ],
+    "condicional": [
+     "I would open",
+     "you would open",
+     "he/she would open",
+     "we would open",
+     "they would open"
+    ],
+    "perfecto": [
+     "I have opened",
+     "you have opened",
+     "he/she has opened",
+     "we have opened",
+     "they have opened"
+    ],
+    "imperativo": [
+     "open!",
+     "open!",
+     "open!"
+    ],
+    "subjuntivo": [
+     "(that) I open",
+     "(that) you open",
+     "(that) he/she opens",
+     "(that) we open",
+     "(that) they open"
     ]
    }
   },
@@ -4062,6 +7548,69 @@
      "oigamos",
      "oigan"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I hear",
+     "you hear",
+     "he/she hears",
+     "we hear",
+     "they hear"
+    ],
+    "preterito": [
+     "I heard",
+     "you heard",
+     "he/she heard",
+     "we heard",
+     "they heard"
+    ],
+    "imperfecto": [
+     "I used to hear",
+     "you used to hear",
+     "he/she used to hear",
+     "we used to hear",
+     "they used to hear"
+    ],
+    "progresivo": [
+     "I am hearing",
+     "you are hearing",
+     "he/she is hearing",
+     "we are hearing",
+     "they are hearing"
+    ],
+    "futuro": [
+     "I will hear",
+     "you will hear",
+     "he/she will hear",
+     "we will hear",
+     "they will hear"
+    ],
+    "condicional": [
+     "I would hear",
+     "you would hear",
+     "he/she would hear",
+     "we would hear",
+     "they would hear"
+    ],
+    "perfecto": [
+     "I have heard",
+     "you have heard",
+     "he/she has heard",
+     "we have heard",
+     "they have heard"
+    ],
+    "imperativo": [
+     "hear!",
+     "hear!",
+     "hear!"
+    ],
+    "subjuntivo": [
+     "(that) I hear",
+     "(that) you hear",
+     "(that) he/she hears",
+     "(that) we hear",
+     "(that) they hear"
+    ]
    }
   },
   {
@@ -4131,6 +7680,69 @@
      "comamos",
      "coman"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I eat",
+     "you eat",
+     "he/she eats",
+     "we eat",
+     "they eat"
+    ],
+    "preterito": [
+     "I ate",
+     "you ate",
+     "he/she ate",
+     "we ate",
+     "they ate"
+    ],
+    "imperfecto": [
+     "I used to eat",
+     "you used to eat",
+     "he/she used to eat",
+     "we used to eat",
+     "they used to eat"
+    ],
+    "progresivo": [
+     "I am eating",
+     "you are eating",
+     "he/she is eating",
+     "we are eating",
+     "they are eating"
+    ],
+    "futuro": [
+     "I will eat",
+     "you will eat",
+     "he/she will eat",
+     "we will eat",
+     "they will eat"
+    ],
+    "condicional": [
+     "I would eat",
+     "you would eat",
+     "he/she would eat",
+     "we would eat",
+     "they would eat"
+    ],
+    "perfecto": [
+     "I have eaten",
+     "you have eaten",
+     "he/she has eaten",
+     "we have eaten",
+     "they have eaten"
+    ],
+    "imperativo": [
+     "eat!",
+     "eat!",
+     "eat!"
+    ],
+    "subjuntivo": [
+     "(that) I eat",
+     "(that) you eat",
+     "(that) he/she eats",
+     "(that) we eat",
+     "(that) they eat"
+    ]
    }
   },
   {
@@ -4199,6 +7811,69 @@
      "duerma",
      "durmamos",
      "duerman"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I sleep",
+     "you sleep",
+     "he/she sleeps",
+     "we sleep",
+     "they sleep"
+    ],
+    "preterito": [
+     "I slept",
+     "you slept",
+     "he/she slept",
+     "we slept",
+     "they slept"
+    ],
+    "imperfecto": [
+     "I used to sleep",
+     "you used to sleep",
+     "he/she used to sleep",
+     "we used to sleep",
+     "they used to sleep"
+    ],
+    "progresivo": [
+     "I am sleeping",
+     "you are sleeping",
+     "he/she is sleeping",
+     "we are sleeping",
+     "they are sleeping"
+    ],
+    "futuro": [
+     "I will sleep",
+     "you will sleep",
+     "he/she will sleep",
+     "we will sleep",
+     "they will sleep"
+    ],
+    "condicional": [
+     "I would sleep",
+     "you would sleep",
+     "he/she would sleep",
+     "we would sleep",
+     "they would sleep"
+    ],
+    "perfecto": [
+     "I have slept",
+     "you have slept",
+     "he/she has slept",
+     "we have slept",
+     "they have slept"
+    ],
+    "imperativo": [
+     "sleep!",
+     "sleep!",
+     "sleep!"
+    ],
+    "subjuntivo": [
+     "(that) I sleep",
+     "(that) you sleep",
+     "(that) he/she sleeps",
+     "(that) we sleep",
+     "(that) they sleep"
     ]
    },
    "notes": {
@@ -4272,6 +7947,69 @@
      "juguemos",
      "jueguen"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I play",
+     "you play",
+     "he/she plays",
+     "we play",
+     "they play"
+    ],
+    "preterito": [
+     "I played",
+     "you played",
+     "he/she played",
+     "we played",
+     "they played"
+    ],
+    "imperfecto": [
+     "I used to play",
+     "you used to play",
+     "he/she used to play",
+     "we used to play",
+     "they used to play"
+    ],
+    "progresivo": [
+     "I am playing",
+     "you are playing",
+     "he/she is playing",
+     "we are playing",
+     "they are playing"
+    ],
+    "futuro": [
+     "I will play",
+     "you will play",
+     "he/she will play",
+     "we will play",
+     "they will play"
+    ],
+    "condicional": [
+     "I would play",
+     "you would play",
+     "he/she would play",
+     "we would play",
+     "they would play"
+    ],
+    "perfecto": [
+     "I have played",
+     "you have played",
+     "he/she has played",
+     "we have played",
+     "they have played"
+    ],
+    "imperativo": [
+     "play!",
+     "play!",
+     "play!"
+    ],
+    "subjuntivo": [
+     "(that) I play",
+     "(that) you play",
+     "(that) he/she plays",
+     "(that) we play",
+     "(that) they play"
+    ]
    }
   },
   {
@@ -4340,6 +8078,69 @@
      "pague",
      "paguemos",
      "paguen"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I pay",
+     "you pay",
+     "he/she pays",
+     "we pay",
+     "they pay"
+    ],
+    "preterito": [
+     "I paid",
+     "you paid",
+     "he/she paid",
+     "we paid",
+     "they paid"
+    ],
+    "imperfecto": [
+     "I used to pay",
+     "you used to pay",
+     "he/she used to pay",
+     "we used to pay",
+     "they used to pay"
+    ],
+    "progresivo": [
+     "I am paying",
+     "you are paying",
+     "he/she is paying",
+     "we are paying",
+     "they are paying"
+    ],
+    "futuro": [
+     "I will pay",
+     "you will pay",
+     "he/she will pay",
+     "we will pay",
+     "they will pay"
+    ],
+    "condicional": [
+     "I would pay",
+     "you would pay",
+     "he/she would pay",
+     "we would pay",
+     "they would pay"
+    ],
+    "perfecto": [
+     "I have paid",
+     "you have paid",
+     "he/she has paid",
+     "we have paid",
+     "they have paid"
+    ],
+    "imperativo": [
+     "pay!",
+     "pay!",
+     "pay!"
+    ],
+    "subjuntivo": [
+     "(that) I pay",
+     "(that) you pay",
+     "(that) he/she pays",
+     "(that) we pay",
+     "(that) they pay"
     ]
    }
   },
@@ -4410,6 +8211,69 @@
      "ayudemos",
      "ayuden"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I help",
+     "you help",
+     "he/she helps",
+     "we help",
+     "they help"
+    ],
+    "preterito": [
+     "I helped",
+     "you helped",
+     "he/she helped",
+     "we helped",
+     "they helped"
+    ],
+    "imperfecto": [
+     "I used to help",
+     "you used to help",
+     "he/she used to help",
+     "we used to help",
+     "they used to help"
+    ],
+    "progresivo": [
+     "I am helping",
+     "you are helping",
+     "he/she is helping",
+     "we are helping",
+     "they are helping"
+    ],
+    "futuro": [
+     "I will help",
+     "you will help",
+     "he/she will help",
+     "we will help",
+     "they will help"
+    ],
+    "condicional": [
+     "I would help",
+     "you would help",
+     "he/she would help",
+     "we would help",
+     "they would help"
+    ],
+    "perfecto": [
+     "I have helped",
+     "you have helped",
+     "he/she has helped",
+     "we have helped",
+     "they have helped"
+    ],
+    "imperativo": [
+     "help!",
+     "help!",
+     "help!"
+    ],
+    "subjuntivo": [
+     "(that) I help",
+     "(that) you help",
+     "(that) he/she helps",
+     "(that) we help",
+     "(that) they help"
+    ]
    }
   },
   {
@@ -4478,6 +8342,69 @@
      "aprenda",
      "aprendamos",
      "aprendan"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I learn",
+     "you learn",
+     "he/she learns",
+     "we learn",
+     "they learn"
+    ],
+    "preterito": [
+     "I learned",
+     "you learned",
+     "he/she learned",
+     "we learned",
+     "they learned"
+    ],
+    "imperfecto": [
+     "I used to learn",
+     "you used to learn",
+     "he/she used to learn",
+     "we used to learn",
+     "they used to learn"
+    ],
+    "progresivo": [
+     "I am learning",
+     "you are learning",
+     "he/she is learning",
+     "we are learning",
+     "they are learning"
+    ],
+    "futuro": [
+     "I will learn",
+     "you will learn",
+     "he/she will learn",
+     "we will learn",
+     "they will learn"
+    ],
+    "condicional": [
+     "I would learn",
+     "you would learn",
+     "he/she would learn",
+     "we would learn",
+     "they would learn"
+    ],
+    "perfecto": [
+     "I have learned",
+     "you have learned",
+     "he/she has learned",
+     "we have learned",
+     "they have learned"
+    ],
+    "imperativo": [
+     "learn!",
+     "learn!",
+     "learn!"
+    ],
+    "subjuntivo": [
+     "(that) I learn",
+     "(that) you learn",
+     "(that) he/she learns",
+     "(that) we learn",
+     "(that) they learn"
     ]
    }
   },
@@ -4548,6 +8475,69 @@
      "traigamos",
      "traigan"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I bring",
+     "you bring",
+     "he/she brings",
+     "we bring",
+     "they bring"
+    ],
+    "preterito": [
+     "I brought",
+     "you brought",
+     "he/she brought",
+     "we brought",
+     "they brought"
+    ],
+    "imperfecto": [
+     "I used to bring",
+     "you used to bring",
+     "he/she used to bring",
+     "we used to bring",
+     "they used to bring"
+    ],
+    "progresivo": [
+     "I am bringing",
+     "you are bringing",
+     "he/she is bringing",
+     "we are bringing",
+     "they are bringing"
+    ],
+    "futuro": [
+     "I will bring",
+     "you will bring",
+     "he/she will bring",
+     "we will bring",
+     "they will bring"
+    ],
+    "condicional": [
+     "I would bring",
+     "you would bring",
+     "he/she would bring",
+     "we would bring",
+     "they would bring"
+    ],
+    "perfecto": [
+     "I have brought",
+     "you have brought",
+     "he/she has brought",
+     "we have brought",
+     "they have brought"
+    ],
+    "imperativo": [
+     "bring!",
+     "bring!",
+     "bring!"
+    ],
+    "subjuntivo": [
+     "(that) I bring",
+     "(that) you bring",
+     "(that) he/she brings",
+     "(that) we bring",
+     "(that) they bring"
+    ]
    }
   },
   {
@@ -4616,6 +8606,69 @@
      "compre",
      "compremos",
      "compren"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I buy",
+     "you buy",
+     "he/she buys",
+     "we buy",
+     "they buy"
+    ],
+    "preterito": [
+     "I bought",
+     "you bought",
+     "he/she bought",
+     "we bought",
+     "they bought"
+    ],
+    "imperfecto": [
+     "I used to buy",
+     "you used to buy",
+     "he/she used to buy",
+     "we used to buy",
+     "they used to buy"
+    ],
+    "progresivo": [
+     "I am buying",
+     "you are buying",
+     "he/she is buying",
+     "we are buying",
+     "they are buying"
+    ],
+    "futuro": [
+     "I will buy",
+     "you will buy",
+     "he/she will buy",
+     "we will buy",
+     "they will buy"
+    ],
+    "condicional": [
+     "I would buy",
+     "you would buy",
+     "he/she would buy",
+     "we would buy",
+     "they would buy"
+    ],
+    "perfecto": [
+     "I have bought",
+     "you have bought",
+     "he/she has bought",
+     "we have bought",
+     "they have bought"
+    ],
+    "imperativo": [
+     "buy!",
+     "buy!",
+     "buy!"
+    ],
+    "subjuntivo": [
+     "(that) I buy",
+     "(that) you buy",
+     "(that) he/she buys",
+     "(that) we buy",
+     "(that) they buy"
     ]
    }
   },
@@ -4686,6 +8739,69 @@
      "preguntemos",
      "pregunten"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I ask",
+     "you ask",
+     "he/she asks",
+     "we ask",
+     "they ask"
+    ],
+    "preterito": [
+     "I asked",
+     "you asked",
+     "he/she asked",
+     "we asked",
+     "they asked"
+    ],
+    "imperfecto": [
+     "I used to ask",
+     "you used to ask",
+     "he/she used to ask",
+     "we used to ask",
+     "they used to ask"
+    ],
+    "progresivo": [
+     "I am asking",
+     "you are asking",
+     "he/she is asking",
+     "we are asking",
+     "they are asking"
+    ],
+    "futuro": [
+     "I will ask",
+     "you will ask",
+     "he/she will ask",
+     "we will ask",
+     "they will ask"
+    ],
+    "condicional": [
+     "I would ask",
+     "you would ask",
+     "he/she would ask",
+     "we would ask",
+     "they would ask"
+    ],
+    "perfecto": [
+     "I have asked",
+     "you have asked",
+     "he/she has asked",
+     "we have asked",
+     "they have asked"
+    ],
+    "imperativo": [
+     "ask!",
+     "ask!",
+     "ask!"
+    ],
+    "subjuntivo": [
+     "(that) I ask",
+     "(that) you ask",
+     "(that) he/she asks",
+     "(that) we ask",
+     "(that) they ask"
+    ]
    }
   },
   {
@@ -4754,6 +8870,69 @@
      "escuche",
      "escuchemos",
      "escuchen"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I listen",
+     "you listen",
+     "he/she listens",
+     "we listen",
+     "they listen"
+    ],
+    "preterito": [
+     "I listened",
+     "you listened",
+     "he/she listened",
+     "we listened",
+     "they listened"
+    ],
+    "imperfecto": [
+     "I used to listen",
+     "you used to listen",
+     "he/she used to listen",
+     "we used to listen",
+     "they used to listen"
+    ],
+    "progresivo": [
+     "I am listening",
+     "you are listening",
+     "he/she is listening",
+     "we are listening",
+     "they are listening"
+    ],
+    "futuro": [
+     "I will listen",
+     "you will listen",
+     "he/she will listen",
+     "we will listen",
+     "they will listen"
+    ],
+    "condicional": [
+     "I would listen",
+     "you would listen",
+     "he/she would listen",
+     "we would listen",
+     "they would listen"
+    ],
+    "perfecto": [
+     "I have listened",
+     "you have listened",
+     "he/she has listened",
+     "we have listened",
+     "they have listened"
+    ],
+    "imperativo": [
+     "listen!",
+     "listen!",
+     "listen!"
+    ],
+    "subjuntivo": [
+     "(that) I listen",
+     "(that) you listen",
+     "(that) he/she listens",
+     "(that) we listen",
+     "(that) they listen"
     ]
    }
   },
@@ -4824,6 +9003,69 @@
      "usemos",
      "usen"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I use",
+     "you use",
+     "he/she uses",
+     "we use",
+     "they use"
+    ],
+    "preterito": [
+     "I used",
+     "you used",
+     "he/she used",
+     "we used",
+     "they used"
+    ],
+    "imperfecto": [
+     "I used to use",
+     "you used to use",
+     "he/she used to use",
+     "we used to use",
+     "they used to use"
+    ],
+    "progresivo": [
+     "I am using",
+     "you are using",
+     "he/she is using",
+     "we are using",
+     "they are using"
+    ],
+    "futuro": [
+     "I will use",
+     "you will use",
+     "he/she will use",
+     "we will use",
+     "they will use"
+    ],
+    "condicional": [
+     "I would use",
+     "you would use",
+     "he/she would use",
+     "we would use",
+     "they would use"
+    ],
+    "perfecto": [
+     "I have used",
+     "you have used",
+     "he/she has used",
+     "we have used",
+     "they have used"
+    ],
+    "imperativo": [
+     "use!",
+     "use!",
+     "use!"
+    ],
+    "subjuntivo": [
+     "(that) I use",
+     "(that) you use",
+     "(that) he/she uses",
+     "(that) we use",
+     "(that) they use"
+    ]
    }
   },
   {
@@ -4892,6 +9134,69 @@
      "estudie",
      "estudiemos",
      "estudien"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I study",
+     "you study",
+     "he/she studies",
+     "we study",
+     "they study"
+    ],
+    "preterito": [
+     "I studied",
+     "you studied",
+     "he/she studied",
+     "we studied",
+     "they studied"
+    ],
+    "imperfecto": [
+     "I used to study",
+     "you used to study",
+     "he/she used to study",
+     "we used to study",
+     "they used to study"
+    ],
+    "progresivo": [
+     "I am studying",
+     "you are studying",
+     "he/she is studying",
+     "we are studying",
+     "they are studying"
+    ],
+    "futuro": [
+     "I will study",
+     "you will study",
+     "he/she will study",
+     "we will study",
+     "they will study"
+    ],
+    "condicional": [
+     "I would study",
+     "you would study",
+     "he/she would study",
+     "we would study",
+     "they would study"
+    ],
+    "perfecto": [
+     "I have studied",
+     "you have studied",
+     "he/she has studied",
+     "we have studied",
+     "they have studied"
+    ],
+    "imperativo": [
+     "study!",
+     "study!",
+     "study!"
+    ],
+    "subjuntivo": [
+     "(that) I study",
+     "(that) you study",
+     "(that) he/she studies",
+     "(that) we study",
+     "(that) they study"
     ]
    }
   },
@@ -4962,6 +9267,69 @@
      "viajemos",
      "viajen"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I travel",
+     "you travel",
+     "he/she travels",
+     "we travel",
+     "they travel"
+    ],
+    "preterito": [
+     "I traveled",
+     "you traveled",
+     "he/she traveled",
+     "we traveled",
+     "they traveled"
+    ],
+    "imperfecto": [
+     "I used to travel",
+     "you used to travel",
+     "he/she used to travel",
+     "we used to travel",
+     "they used to travel"
+    ],
+    "progresivo": [
+     "I am traveling",
+     "you are traveling",
+     "he/she is traveling",
+     "we are traveling",
+     "they are traveling"
+    ],
+    "futuro": [
+     "I will travel",
+     "you will travel",
+     "he/she will travel",
+     "we will travel",
+     "they will travel"
+    ],
+    "condicional": [
+     "I would travel",
+     "you would travel",
+     "he/she would travel",
+     "we would travel",
+     "they would travel"
+    ],
+    "perfecto": [
+     "I have traveled",
+     "you have traveled",
+     "he/she has traveled",
+     "we have traveled",
+     "they have traveled"
+    ],
+    "imperativo": [
+     "travel!",
+     "travel!",
+     "travel!"
+    ],
+    "subjuntivo": [
+     "(that) I travel",
+     "(that) you travel",
+     "(that) he/she travels",
+     "(that) we travel",
+     "(that) they travel"
+    ]
    }
   },
   {
@@ -5030,6 +9398,69 @@
      "muera",
      "muramos",
      "mueran"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I die",
+     "you die",
+     "he/she dies",
+     "we die",
+     "they die"
+    ],
+    "preterito": [
+     "I died",
+     "you died",
+     "he/she died",
+     "we died",
+     "they died"
+    ],
+    "imperfecto": [
+     "I used to die",
+     "you used to die",
+     "he/she used to die",
+     "we used to die",
+     "they used to die"
+    ],
+    "progresivo": [
+     "I am dying",
+     "you are dying",
+     "he/she is dying",
+     "we are dying",
+     "they are dying"
+    ],
+    "futuro": [
+     "I will die",
+     "you will die",
+     "he/she will die",
+     "we will die",
+     "they will die"
+    ],
+    "condicional": [
+     "I would die",
+     "you would die",
+     "he/she would die",
+     "we would die",
+     "they would die"
+    ],
+    "perfecto": [
+     "I have died",
+     "you have died",
+     "he/she has died",
+     "we have died",
+     "they have died"
+    ],
+    "imperativo": [
+     "die!",
+     "die!",
+     "die!"
+    ],
+    "subjuntivo": [
+     "(that) I die",
+     "(that) you die",
+     "(that) he/she dies",
+     "(that) we die",
+     "(that) they die"
     ]
    },
    "notes": {
@@ -5103,6 +9534,69 @@
      "bebamos",
      "beban"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I drink",
+     "you drink",
+     "he/she drinks",
+     "we drink",
+     "they drink"
+    ],
+    "preterito": [
+     "I drank",
+     "you drank",
+     "he/she drank",
+     "we drank",
+     "they drank"
+    ],
+    "imperfecto": [
+     "I used to drink",
+     "you used to drink",
+     "he/she used to drink",
+     "we used to drink",
+     "they used to drink"
+    ],
+    "progresivo": [
+     "I am drinking",
+     "you are drinking",
+     "he/she is drinking",
+     "we are drinking",
+     "they are drinking"
+    ],
+    "futuro": [
+     "I will drink",
+     "you will drink",
+     "he/she will drink",
+     "we will drink",
+     "they will drink"
+    ],
+    "condicional": [
+     "I would drink",
+     "you would drink",
+     "he/she would drink",
+     "we would drink",
+     "they would drink"
+    ],
+    "perfecto": [
+     "I have drunk",
+     "you have drunk",
+     "he/she has drunk",
+     "we have drunk",
+     "they have drunk"
+    ],
+    "imperativo": [
+     "drink!",
+     "drink!",
+     "drink!"
+    ],
+    "subjuntivo": [
+     "(that) I drink",
+     "(that) you drink",
+     "(that) he/she drinks",
+     "(that) we drink",
+     "(that) they drink"
+    ]
    }
   },
   {
@@ -5172,6 +9666,69 @@
      "manejemos",
      "manejen"
     ]
+   },
+   "meanings": {
+    "presente": [
+     "I drive",
+     "you drive",
+     "he/she drives",
+     "we drive",
+     "they drive"
+    ],
+    "preterito": [
+     "I drove",
+     "you drove",
+     "he/she drove",
+     "we drove",
+     "they drove"
+    ],
+    "imperfecto": [
+     "I used to drive",
+     "you used to drive",
+     "he/she used to drive",
+     "we used to drive",
+     "they used to drive"
+    ],
+    "progresivo": [
+     "I am driving",
+     "you are driving",
+     "he/she is driving",
+     "we are driving",
+     "they are driving"
+    ],
+    "futuro": [
+     "I will drive",
+     "you will drive",
+     "he/she will drive",
+     "we will drive",
+     "they will drive"
+    ],
+    "condicional": [
+     "I would drive",
+     "you would drive",
+     "he/she would drive",
+     "we would drive",
+     "they would drive"
+    ],
+    "perfecto": [
+     "I have driven",
+     "you have driven",
+     "he/she has driven",
+     "we have driven",
+     "they have driven"
+    ],
+    "imperativo": [
+     "drive!",
+     "drive!",
+     "drive!"
+    ],
+    "subjuntivo": [
+     "(that) I drive",
+     "(that) you drive",
+     "(that) he/she drives",
+     "(that) we drive",
+     "(that) they drive"
+    ]
    }
   },
   {
@@ -5240,6 +9797,69 @@
      "cocine",
      "cocinemos",
      "cocinen"
+    ]
+   },
+   "meanings": {
+    "presente": [
+     "I cook",
+     "you cook",
+     "he/she cooks",
+     "we cook",
+     "they cook"
+    ],
+    "preterito": [
+     "I cooked",
+     "you cooked",
+     "he/she cooked",
+     "we cooked",
+     "they cooked"
+    ],
+    "imperfecto": [
+     "I used to cook",
+     "you used to cook",
+     "he/she used to cook",
+     "we used to cook",
+     "they used to cook"
+    ],
+    "progresivo": [
+     "I am cooking",
+     "you are cooking",
+     "he/she is cooking",
+     "we are cooking",
+     "they are cooking"
+    ],
+    "futuro": [
+     "I will cook",
+     "you will cook",
+     "he/she will cook",
+     "we will cook",
+     "they will cook"
+    ],
+    "condicional": [
+     "I would cook",
+     "you would cook",
+     "he/she would cook",
+     "we would cook",
+     "they would cook"
+    ],
+    "perfecto": [
+     "I have cooked",
+     "you have cooked",
+     "he/she has cooked",
+     "we have cooked",
+     "they have cooked"
+    ],
+    "imperativo": [
+     "cook!",
+     "cook!",
+     "cook!"
+    ],
+    "subjuntivo": [
+     "(that) I cook",
+     "(that) you cook",
+     "(that) he/she cooks",
+     "(that) we cook",
+     "(that) they cook"
     ]
    }
   }

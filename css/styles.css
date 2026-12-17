@@ -109,6 +109,7 @@ p { margin: 0; }
 .session-top .bar { flex: 1; }
 .verb { font-size: 38px; font-weight: 900; margin: 12px 0 0; letter-spacing: -.5px; }
 .gloss { color: var(--muted); font-size: 14px; margin-bottom: 10px; }
+.meaning { display: inline-block; margin-bottom: 8px; padding: 4px 10px; border-radius: 10px; background: var(--green-soft); color: #1F5E48; font-weight: 800; font-size: 15px; }
 .prompt { font-size: 22px; font-weight: 800; }
 .prompt .blank { color: #D9C3AB; }
 .when { margin-top: 8px; font-size: 13px; color: var(--muted); }

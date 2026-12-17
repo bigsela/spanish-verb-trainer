@@ -53,3 +53,28 @@ test('irregular spot checks', () => {
 test('fix: the progressive hint says to answer with estar', () => {
   assert.match(data.tenses.progresivo.when, /estar/);
 });
+
+test('every form has an English meaning', () => {
+  for (const v of data.verbs) {
+    for (const [t, forms] of Object.entries(v.forms)) {
+      assert.equal(v.meanings?.[t]?.length, forms.length, `${v.infinitive}.${t}`);
+      for (const m of v.meanings[t]) assert.ok(typeof m === 'string' && m.trim(), `${v.infinitive}.${t}`);
+    }
+  }
+});
+
+test('English meaning spot checks', () => {
+  const checks = [
+    ['llegar', 'presente', 3, 'we arrive'], ['llegar', 'progresivo', 3, 'we are arriving'],
+    ['ser', 'preterito', 0, 'I was'], ['estar', 'presente', 4, 'they are'], ['ser', 'imperfecto', 3, 'we were'],
+    ['ir', 'progresivo', 3, 'we are going'], ['poder', 'futuro', 0, 'I will be able to'],
+    ['tener', 'perfecto', 2, 'he/she has had'], ['venir', 'imperativo', 0, 'come!'],
+    ['hablar', 'subjuntivo', 1, '(that) you speak'], ['comer', 'imperfecto', 0, 'I used to eat'],
+    ['buscar', 'presente', 2, 'he/she looks for'], ['hablar', 'preterito', 0, 'I spoke'], ['hablar', 'perfecto', 3, 'we have spoken'], ['conocer', 'progresivo', 3, 'we are getting to know'], ['salir', 'preterito', 4, 'they went out'],
+    ['estudiar', 'presente', 2, 'he/she studies'], ['ir', 'presente', 2, 'he/she goes'],
+    ['hacer', 'condicional', 1, 'you would do'], ['deber', 'presente', 0, 'I have to'],
+    ['poner', 'progresivo', 1, 'you are putting'], ['escribir', 'perfecto', 0, 'I have written'],
+    ['tener', 'presente', 2, 'he/she has'], ['dormir', 'preterito', 2, 'he/she slept'],
+  ];
+  for (const [inf, t, i, want] of checks) assert.equal(verb(inf).meanings[t][i], want, `${inf}.${t}[${i}]`);
+});

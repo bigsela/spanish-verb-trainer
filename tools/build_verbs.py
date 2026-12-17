@@ -149,6 +149,117 @@ OVERRIDES = {("mantener", "imperativo"): ["mantén", "mantenga", "mantengan"]}
 NO_PROGRESSIVE = {"estar", "poder", "saber", "querer", "parecer", "deber"}
 
 
+# ---- English meanings ("we arrive", "I was", "they went out") ----
+
+# The English verb each question translates to. The first word is conjugated; the rest is kept ("look for").
+EN = {
+    "ser": "be", "estar": "be", "tener": "have", "hacer": "do", "poder": "be able to", "decir": "say",
+    "ir": "go", "ver": "see", "dar": "give", "saber": "know", "querer": "want", "llegar": "arrive",
+    "pasar": "pass", "deber": "have to", "poner": "put", "parecer": "seem", "quedar": "stay",
+    "creer": "believe", "hablar": "speak", "llevar": "carry", "dejar": "leave", "seguir": "follow",
+    "encontrar": "find", "llamar": "call", "venir": "come", "pensar": "think", "salir": "go out",
+    "volver": "come back", "tomar": "take", "conocer": "know", "vivir": "live", "sentir": "feel",
+    "tratar": "try", "mirar": "watch", "contar": "tell", "empezar": "begin", "esperar": "wait",
+    "buscar": "look for", "entrar": "come in", "trabajar": "work", "escribir": "write", "perder": "lose",
+    "entender": "understand", "pedir": "ask for", "recibir": "receive", "recordar": "remember",
+    "terminar": "finish", "necesitar": "need", "conseguir": "get", "servir": "serve", "sacar": "take out",
+    "mantener": "keep", "leer": "read", "caer": "fall", "cambiar": "change", "abrir": "open", "oír": "hear",
+    "comer": "eat", "dormir": "sleep", "jugar": "play", "pagar": "pay", "ayudar": "help", "aprender": "learn",
+    "traer": "bring", "comprar": "buy", "preguntar": "ask", "escuchar": "listen", "usar": "use",
+    "estudiar": "study", "viajar": "travel", "morir": "die", "beber": "drink", "manejar": "drive",
+    "cocinar": "cook",
+}
+
+# base: (past, past participle)
+EN_IRREGULAR = {
+    "have": ("had", "had"), "do": ("did", "done"), "say": ("said", "said"), "go": ("went", "gone"),
+    "see": ("saw", "seen"), "give": ("gave", "given"), "know": ("knew", "known"), "put": ("put", "put"),
+    "leave": ("left", "left"), "find": ("found", "found"), "come": ("came", "come"),
+    "think": ("thought", "thought"), "take": ("took", "taken"), "feel": ("felt", "felt"),
+    "tell": ("told", "told"), "begin": ("began", "begun"), "write": ("wrote", "written"),
+    "lose": ("lost", "lost"), "understand": ("understood", "understood"), "get": ("got", "gotten"),
+    "keep": ("kept", "kept"), "read": ("read", "read"), "fall": ("fell", "fallen"), "hear": ("heard", "heard"),
+    "eat": ("ate", "eaten"), "sleep": ("slept", "slept"), "pay": ("paid", "paid"),
+    "bring": ("brought", "brought"), "buy": ("bought", "bought"), "drink": ("drank", "drunk"),
+    "drive": ("drove", "driven"), "speak": ("spoke", "spoken"),
+}
+# A better English verb for one tense: "estamos conociendo" = "we are getting to know".
+EN_TENSE = {("conocer", "progresivo"): "get to know"}
+EN_DOUBLE = {"put", "get", "begin"}  # putting, getting, beginning
+EN_SUBJECTS = ["I", "you", "he/she", "we", "they"]
+
+
+def en_third(v: str) -> str:
+    if v == "have":
+        return "has"
+    if v.endswith(("s", "sh", "ch", "x", "o")):
+        return v + "es"
+    if v.endswith("y") and v[-2] not in "aeiou":
+        return v[:-1] + "ies"
+    return v + "s"
+
+
+def en_past(v: str) -> str:
+    if v in EN_IRREGULAR:
+        return EN_IRREGULAR[v][0]
+    if v.endswith("e"):
+        return v + "d"
+    if v.endswith("y") and v[-2] not in "aeiou":
+        return v[:-1] + "ied"
+    return v + "ed"
+
+
+def en_participle(v: str) -> str:
+    return EN_IRREGULAR[v][1] if v in EN_IRREGULAR else en_past(v)
+
+
+def en_ing(v: str) -> str:
+    if v == "die":
+        return "dying"
+    if v in EN_DOUBLE:
+        return v + v[-1] + "ing"
+    if v.endswith("e") and not v.endswith(("ee", "ye")) and v != "be":
+        return v[:-1] + "ing"
+    return v + "ing"
+
+
+def en_be(person: int, past: bool) -> str:
+    if past:
+        return ["was", "were", "was", "were", "were"][person]
+    return ["am", "are", "is", "are", "are"][person]
+
+
+def english(inf: str, tense: str, person: int) -> str:
+    verb, _, rest = EN_TENSE.get((inf, tense), EN[inf]).partition(" ")
+    tail = f" {rest}" if rest else ""
+    subject = EN_SUBJECTS[person]
+    be = verb == "be"
+    present = en_be(person, False) if be else (en_third(verb) if person == 2 else verb)
+    if tense == "presente":
+        phrase = present
+    elif tense == "preterito":
+        phrase = en_be(person, True) if be else en_past(verb)
+    elif tense == "imperfecto":
+        phrase = en_be(person, True) if be else f"used to {verb}"
+    elif tense == "progresivo":
+        phrase = f"{en_be(person, False)} {en_ing(verb)}"
+    elif tense == "futuro":
+        phrase = f"will {verb}"
+    elif tense == "condicional":
+        phrase = f"would {verb}"
+    elif tense == "perfecto":
+        phrase = f"{'has' if person == 2 else 'have'} {'been' if be else en_participle(verb)}"
+    elif tense == "imperativo":
+        return f"{verb}{tail}!"
+    elif tense == "subjuntivo":
+        return f"(that) {subject} {present}{tail}"
+    return f"{subject} {phrase}{tail}"
+
+
+def meanings(inf: str, forms: dict) -> dict:
+    return {t: [english(inf, t, TENSES[t]["persons"][i]) for i in range(len(fs))] for t, fs in forms.items()}
+
+
 def strip(form: str) -> str:
     words = form.split()
     while words and words[0] in {"que", "yo", "tú", "él", "ella", "usted", "nosotros", "ellos", "ellas", "ustedes"}:
@@ -192,10 +303,11 @@ def main() -> None:
     estar = json.loads(str(conj.conjugate("estar")._moods_conjugation))
     estar_presente = pick(estar["indicativo"]["presente"], PICK)
     verbs = []
-    for rank, (inf, english, group) in enumerate(VERBS, start=1):
+    for rank, (inf, gloss, group) in enumerate(VERBS, start=1):
         notes = {t: n for (v, t), n in NOTES.items() if v == inf}
-        entry = dict(infinitive=inf, english=english, rank=rank, group=group,
-                     forms=conjugate(conj, inf, estar_presente))
+        forms = conjugate(conj, inf, estar_presente)
+        entry = dict(infinitive=inf, english=gloss, rank=rank, group=group, forms=forms,
+                     meanings=meanings(inf, forms))
         if notes:
             entry["notes"] = notes
         verbs.append(entry)
