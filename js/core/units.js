@@ -1,4 +1,5 @@
-import { cardId, KNOWN_BOX } from './srs.js';
+import { KNOWN_BOX } from './srs.js';
+import { formIds } from './data.js';
 
 export const UNITS = [
   { id: 'u1', title: 'Presente', subtitle: 'Regular verbs', tenses: ['presente'], group: 'regular' },
@@ -26,8 +27,7 @@ export function unitVerbs(data, unit, round) {
 
 // Introduction order: verb by verb, then tense, then person.
 export function unitCards(data, unit, round) {
-  return unitVerbs(data, unit, round).flatMap((v) =>
-    unit.tenses.flatMap((t) => v.forms[t].map((_, i) => cardId(v.infinitive, t, i))));
+  return unitVerbs(data, unit, round).flatMap((v) => unit.tenses.flatMap((t) => formIds(v, t)));
 }
 
 export function unitProgress(data, state, unit, round) {

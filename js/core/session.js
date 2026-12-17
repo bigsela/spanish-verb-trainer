@@ -1,0 +1,137 @@
+import { applyAnswer, isDue, parseCardId } from './srs.js';
+import { isCorrect } from './answer.js';
+import { UNITS, unitCards, recommendedUnit } from './units.js';
+import { formIds, shuffle, verbOf } from './data.js';
+
+const MAX_REVIEWS = 18;
+const HOY_SIZE = 25;
+const DRILL_SIZE = 20;
+const REQUEUE_GAP = 5;
+const MAX_REQUEUES = 2;
+
+// New cards shrink as reviews pile up, so a session stays ~10 minutes.
+const newAllowance = (dueCount) => (dueCount <= 15 ? 8 : dueCount <= 30 ? 3 : 0);
+const lastSeen = (card) => card.history.at(-1)?.[0] ?? 0;
+
+export function buildHoy(data, state, today) {
+  const due = Object.entries(state.cards)
+    .filter(([, c]) => isDue(c, today))
+    .sort(([, a], [, b]) => a.due - b.due)
+    .map(([id]) => id);
+
+  // New cards: the recommended unit first, then the units after it.
+  const { unit, round } = recommendedUnit(data, state);
+  const newIds = [];
+  const allowance = newAllowance(due.length);
+  for (const u of UNITS.slice(UNITS.indexOf(unit))) {
+    if (newIds.length >= allowance) break;
+    for (const id of unitCards(data, u, round)) {
+      if (newIds.length >= allowance) break;
+      if (!state.cards[id] && !newIds.includes(id)) newIds.push(id);
+    }
+  }
+
+  let cards = [
+    ...due.slice(0, MAX_REVIEWS).map((id) => ({ id, mode: 'review' })),
+    ...newIds.map((id) => ({ id, mode: 'learn' })),
+  ];
+  if (!cards.length) {
+    cards = Object.entries(state.cards)
+      .sort(([, a], [, b]) => lastSeen(a) - lastSeen(b))
+      .slice(0, HOY_SIZE)
+      .map(([id]) => ({ id, mode: 'review' }));
+  }
+  return { cards, dueCount: due.length, newCount: newIds.length };
+}
+
+// Seen cards weakest first (lowest box, then earliest due), then unseen in order.
+function weakestFirst(state, ids) {
+  const seen = ids.filter((id) => state.cards[id])
+    .sort((a, b) => state.cards[a].box - state.cards[b].box || state.cards[a].due - state.cards[b].due);
+  return [...seen, ...ids.filter((id) => !state.cards[id])];
+}
+
+const practice = (ids, size = DRILL_SIZE) => ids.slice(0, size).map((id) => ({ id, mode: 'practice' }));
+
+export const buildUnitDrill = (data, state, unit, round) => practice(weakestFirst(state, unitCards(data, unit, round)));
+
+export function buildMezcla(data, { tenses, pool, length }, rng = Math.random) {
+  const ids = data.verbs
+    .filter((v) => v.rank <= pool)
+    .flatMap((v) => tenses.flatMap((t) => formIds(v, t)));
+  return practice(shuffle(ids, rng), length);
+}
+
+export function buildTenseDrill(data, state, tense, priorityVerbs) {
+  const ids = (verbs) => verbs.flatMap((v) => formIds(v, tense));
+  const first = ids(priorityVerbs.map((inf) => verbOf(data, inf)));
+  const rest = weakestFirst(state, ids(data.verbs.filter((v) => !priorityVerbs.includes(v.infinitive))));
+  return practice([...first, ...rest]);
+}
+
+// ---- running a session ----
+
+export const createSession = (items, kind) => ({ items: [...items], pos: 0, results: [], streak: 0, points: 0, kind, requeues: {} });
+
+export const current = (session) => session.items[session.pos] ?? null;
+
+export const expectedForm = (data, id) => {
+  const { verb, tense, i } = parseCardId(id);
+  return verbOf(data, verb).forms[tense][i];
+};
+
+export function submit(session, data, state, input, today, now) {
+  const item = current(session);
+  const expected = expectedForm(data, item.id);
+  const correct = isCorrect(input, expected);
+  state.cards[item.id] = applyAnswer(state.cards[item.id], correct, today, now, item.mode);
+
+  let points = 0;
+  if (correct) {
+    points = 10 + 5 * Math.min(session.streak, 5);
+    session.streak += 1;
+    session.points += points;
+  } else {
+    session.streak = 0;
+    const n = session.requeues[item.id] ?? 0;
+    if (n < MAX_REQUEUES) {
+      session.requeues[item.id] = n + 1;
+      session.items.splice(session.pos + 1 + REQUEUE_GAP, 0, item);
+    }
+  }
+  session.results.push({ item, correct, input, expected });
+  return { correct, expected, item, points };
+}
+
+export function advance(session) {
+  session.pos += 1;
+}
+
+export function summarize(session, data) {
+  const { results } = session;
+  const correct = results.filter((r) => r.correct).length;
+  const byTense = {};
+  const pairs = new Map(); // "verb|tense" -> { label, allOk, reviewed }
+  for (const { item, correct: ok } of results) {
+    const { verb, tense } = parseCardId(item.id);
+    const t = (byTense[tense] ??= { correct: 0, total: 0, missedVerbs: [] });
+    t.total += 1;
+    if (ok) t.correct += 1;
+    else if (!t.missedVerbs.includes(verb)) t.missedVerbs.push(verb);
+    const p = pairs.get(`${verb}|${tense}`) ?? { label: `${verb} · ${data.tenses[tense].name}`, allOk: true, reviewed: false };
+    p.allOk &&= ok;
+    p.reviewed ||= item.mode === 'review';
+    pairs.set(`${verb}|${tense}`, p);
+  }
+  const labels = (keep) => [...pairs.values()].filter(keep).slice(0, 3).map((p) => p.label);
+  return {
+    total: results.length,
+    correct,
+    accuracy: results.length ? correct / results.length : 0,
+    points: session.points,
+    newLearned: new Set(results.filter((r) => r.item.mode === 'learn').map((r) => r.item.id)).size,
+    byTense,
+    stronger: labels((p) => p.allOk && p.reviewed),
+    needsWork: labels((p) => !p.allOk),
+  };
+}
