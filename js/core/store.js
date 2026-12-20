@@ -11,6 +11,7 @@ export function defaultState() {
     totals: { points: 0 },
     records: { longestStreak: 0, bestAccuracy: 0 },
     mezcla: { tenses: ['presente'], pool: 25, length: 20 },
+    settings: { sound: true },
   };
 }
 

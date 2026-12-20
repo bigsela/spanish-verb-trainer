@@ -39,6 +39,7 @@ js/core/              pure logic, unit-tested
   store.js            state shape, load/save, export/import
   data.js             verbOf, formIds, shuffle
 js/ui/dom.js          h() DOM builder (text only, never innerHTML)
+js/ui/fx.js           confetti, cheers, synthesized sounds (state.settings.sound)
 js/ui/screens/        welcome, hoy, session, summary, camino, mezcla, dificiles, settings
 tests/                node --test suites for js/core and the data
 docs/superpowers/     design spec and implementation plan

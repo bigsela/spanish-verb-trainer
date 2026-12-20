@@ -2,6 +2,7 @@ import { h, bar, pct } from '../dom.js';
 import { dayNumber } from '../../core/days.js';
 import { buildBonus, buildTenseDrill } from '../../core/session.js';
 import { tenseName, plural } from '../format.js';
+import { confetti, play } from '../fx.js';
 
 const list = (title, items) => (items.length
   ? h('div', {}, h('h3', {}, title), h('p', { class: 'small' }, items.join(', ')))
@@ -30,6 +31,8 @@ export function summaryScreen(app, { session, sum, back = 'hoy' }) {
   const isHoy = session.kind === 'hoy';
   const great = sum.accuracy >= 0.8;
   const bonus = () => app.startSession(buildBonus(app.data, app.state, dayNumber()), 'bonus', 'hoy');
+  // Party once the screen is on: confetti rain and a little tune.
+  setTimeout(() => { confetti(null, great ? 40 : 18); play(app.state, 'finish'); }, 150);
 
   return h('div', { class: 'stack' },
     h('div', { class: 'hero' },

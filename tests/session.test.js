@@ -4,7 +4,7 @@ import { data } from './helpers.js';
 import { DAY_MS } from '../js/core/days.js';
 import { defaultState } from '../js/core/store.js';
 import { parseCardId } from '../js/core/srs.js';
-import { UNITS } from '../js/core/units.js';
+import { UNITS, unitCards } from '../js/core/units.js';
 import {
   buildHoy, buildUnitDrill, buildMezcla, buildTenseDrill,
   createSession, current, submit, advance, summarize,
@@ -21,7 +21,8 @@ test('hoy: new user gets new cards from u1 only', () => {
   assert.equal(dueCount, 0);
   assert.equal(cards.length, newCount);
   assert.ok(cards.every((c) => c.mode === 'learn'));
-  assert.equal(cards[0].id, 'llegar|presente|0');
+  const u1 = new Set(unitCards(data, UNITS[0], 1));
+  assert.ok(cards.every((c) => u1.has(c.id)));
 });
 
 test('hoy with 20 due → 18 reviews + 3 new, most overdue first', () => {
@@ -207,4 +208,20 @@ test('buildBonus prefers cards already seen (due, then weakest) and gives exactl
   assert.deepEqual(items.slice(0, 3).map((i) => i.mode), ['review', 'review', 'review']);
   assert.deepEqual(items.slice(3, 5).map((i) => [i.id, i.mode]), [['hacer|futuro|0', 'practice'], ['tener|futuro|0', 'practice']]);
   assert.ok(items.slice(5).every((i) => i.mode === 'learn'));
+});
+
+test('a missed card is not put back right next to the same verb', () => {
+  // ser, then 4 others, then another ser form exactly where the requeue would land (and its neighbour)
+  const ids = ['ser|presente|0', 'ir|presente|0', 'dar|presente|0', 'ver|presente|0', 'tener|presente|0', 'ser|presente|1', 'hacer|presente|0', 'poder|presente|0'];
+  const s = createSession(ids.map((id) => ({ id, mode: 'learn' })), 'hoy', today);
+  submit(s, data, defaultState(), 'zzz', today, now);
+  const verbs = s.items.map((i) => parseCardId(i.id).verb);
+  for (let k = 1; k < verbs.length; k++) assert.notEqual(verbs[k], verbs[k - 1], verbs.join(' '));
+});
+
+test('Hoy new cards come from many verbs of the unit, not 5 forms of 3 verbs', () => {
+  const { cards } = buildHoy(data, defaultState(), today);
+  const verbs = new Set(cards.map((c) => parseCardId(c.id).verb));
+  assert.equal(cards.length, 15);
+  assert.ok(verbs.size >= 7, `only ${verbs.size} verbs`);
 });

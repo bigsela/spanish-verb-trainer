@@ -93,3 +93,11 @@ test('fix: a saved streak survives reload (null defaults accept real values)', (
   assert.deepEqual(loadState(storage).streak, { count: 4, lastDay: 20804, freezes: 1 });
   assert.equal(loadState(storage).mezcla.pool, null);
 });
+
+test('sound is on by default and an old save without settings gets it', () => {
+  assert.deepEqual(defaultState().settings, { sound: true });
+  const storage = fakeStorage();
+  const old = defaultState(); delete old.settings;
+  storage.setItem(STORAGE_KEY, JSON.stringify(old));
+  assert.equal(loadState(storage).settings.sound, true);
+});

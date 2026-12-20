@@ -15,19 +15,20 @@ const MAX_NEW = 15;
 const newAllowance = (dueCount) => (dueCount <= 15 ? Math.min(MAX_NEW, HOY_SIZE - dueCount) : dueCount <= 30 ? 3 : 0);
 const lastSeen = (card) => card.history.at(-1)?.[0] ?? 0;
 
-export function buildHoy(data, state, today) {
+export function buildHoy(data, state, today, rng = Math.random) {
   const due = Object.entries(state.cards)
     .filter(([, c]) => isDue(c, today))
     .sort(([, a], [, b]) => a.due - b.due)
     .map(([id]) => id);
 
-  // New cards: the recommended unit first, then the units after it.
+  // New cards: the recommended unit first, then the units after it. Picked at random within a unit,
+  // so a day brings forms of many verbs instead of every form of 3 verbs.
   const { unit, round } = recommendedUnit(data, state);
   const newIds = [];
   const allowance = newAllowance(due.length);
   for (const u of UNITS.slice(UNITS.indexOf(unit))) {
     if (newIds.length >= allowance) break;
-    for (const id of unitCards(data, u, round)) {
+    for (const id of shuffle(unitCards(data, u, round), rng)) {
       if (newIds.length >= allowance) break;
       if (!state.cards[id] && !newIds.includes(id)) newIds.push(id);
     }
@@ -114,12 +115,21 @@ export function submit(session, data, state, input, today, now) {
     const n = session.requeues[item.id] ?? 0;
     if (n < MAX_REQUEUES) {
       session.requeues[item.id] = n + 1;
-      session.items.splice(session.pos + 1 + REQUEUE_GAP, 0, item);
+      session.items.splice(requeueSpot(session, item), 0, item);
       requeued = true;
     }
   }
   session.results.push({ item, correct, input, expected });
   return { correct, expected, item, points, requeued };
+}
+
+// REQUEUE_GAP cards later, moved on a little if that would put it next to the same verb.
+function requeueSpot(session, item) {
+  const verb = parseCardId(item.id).verb;
+  const verbAt = (k) => (session.items[k] ? parseCardId(session.items[k].id).verb : null);
+  let at = session.pos + 1 + REQUEUE_GAP;
+  while (at < session.items.length && (verbAt(at - 1) === verb || verbAt(at) === verb)) at += 1;
+  return at;
 }
 
 export function advance(session) {
