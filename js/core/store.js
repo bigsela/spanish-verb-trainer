@@ -12,6 +12,7 @@ export function defaultState() {
     records: { longestStreak: 0, bestAccuracy: 0 },
     mezcla: { tenses: ['presente'], pool: 25, length: 20 },
     settings: { sound: true },
+    torneo: { wins: 0, losses: 0, bestCombo: 0 },
   };
 }
 
