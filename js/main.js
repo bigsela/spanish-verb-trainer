@@ -13,7 +13,7 @@ const SCREENS = {
   welcome: welcomeScreen, hoy: hoyScreen, session: sessionScreen, summary: summaryScreen,
   camino: caminoScreen, mezcla: mezclaScreen, dificiles: dificilesScreen, settings: settingsScreen,
 };
-const TABS = [['hoy', '🏠', 'Hoy'], ['camino', '🧭', 'Camino'], ['mezcla', '🔀', 'Mezcla'], ['dificiles', '🎯', 'Difíciles']];
+const TABS = [['hoy', '🏠', 'Hoy'], ['camino', '🥊', 'Torneo'], ['mezcla', '🔀', 'Mezcla'], ['dificiles', '🎯', 'Difíciles']];
 
 const root = document.getElementById('app');
 const tabbar = document.getElementById('tabbar');
@@ -51,9 +51,9 @@ async function start() {
       window.scrollTo(0, 0);
       root.querySelector('[autofocus]')?.focus();
     },
-    // kind: 'hoy'|'bonus'|'mezcla'|'drill'|'hard'; back: the tab to return to.
-    startSession(items, kind, back = app.tab) {
-      if (items.length) app.go('session', { items, kind, back });
+    // kind: 'hoy'|'bonus'|'mezcla'|'drill'|'hard'; back: the tab to return to; extra: more session params ({ unit }).
+    startSession(items, kind, back = app.tab, extra = {}) {
+      if (items.length) app.go('session', { items, kind, back, ...extra });
     },
   };
   app.go(app.state.profile.welcomed ? 'hoy' : 'welcome');

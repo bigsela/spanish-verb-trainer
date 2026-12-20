@@ -9,11 +9,9 @@ const CHEERS = ['¡Olé!', '¡Eso es!', '¡Genial!', '¡Perfecto!', '¡Muy bien!
 const OOPS = ['¡Ay, caramba! 😬', '¡Uy! 🙈', 'Casi… 🤏', '¡Ups! 🫣', '¡Ay, no! 😵', '¡Qué lástima! 🥲', '¡Madre mía! 🤦'];
 const FLOPS = ['🥴', '🙃', '💥', '🫠', '😵‍💫', '🌵'];
 const PARTY = ['🎉', '⭐', '🌮', '🌶️', '✨', '💃', '🥑', '🪅'];
-const COMBOS = { 3: '¡Tres seguidas! ✨', 5: '¡En fuego! 🔥', 10: '¡Imparable! 🚀', 15: '¡Leyenda! 👑' };
 
 export const cheer = () => pickOne(CHEERS);
 export const oops = () => pickOne(OOPS);
-export const comboText = (n) => COMBOS[n] ?? (n > 15 && n % 5 === 0 ? `¡${n} seguidas! 👑` : null);
 
 // One short-lived effect element at a screen point, removed when its animation ends.
 function spawn(x, y, text, cls, vars = {}) {
@@ -57,11 +55,6 @@ export function flop(from) {
   if (calm()) return;
   const [x, y] = centerOf(from);
   spawn(x, y, pickOne(FLOPS), 'fx-flop');
-}
-
-// Big centered text for streaks.
-export function banner(text) {
-  spawn(innerWidth / 2, innerHeight * 0.35, text, 'fx-banner');
 }
 
 // ---- sound ----

@@ -2,6 +2,8 @@ import { h, bar, pct } from '../dom.js';
 import { dayNumber } from '../../core/days.js';
 import { buildHoy } from '../../core/session.js';
 import { unitProgress, UNITS } from '../../core/units.js';
+import { RIVALS } from '../../core/torneo.js';
+import { face } from '../arena.js';
 import { displayStreak } from '../../core/streak.js';
 import { plural } from '../format.js';
 
@@ -16,6 +18,7 @@ export function hoyScreen(app) {
   const doneToday = state.streak.lastDay === today;
   const { cards, reviewCount, newCount, unit, round } = buildHoy(data, state, today);
   const progress = unitProgress(data, state, unit, round);
+  const rival = RIVALS[UNITS.indexOf(unit)];
   const monday = today - weekdayIndex(today);
 
   const start = () => app.startSession(cards, doneToday ? 'bonus' : 'hoy');
@@ -37,11 +40,13 @@ export function hoyScreen(app) {
       h('button', { class: doneToday ? 'btn gold' : 'btn', onclick: start, disabled: !cards.length, autofocus: true },
         doneToday ? 'Practice more' : 'Empezar ▸')),
 
-    h('button', { class: 'card card-link', onclick: () => app.go('camino'), 'aria-label': 'Open Camino' },
+    h('button', { class: 'card card-link', onclick: () => app.go('camino'), 'aria-label': 'Open the tournament' },
       h('div', { class: 'row' },
-        h('h3', {}, `Unit ${UNITS.indexOf(unit) + 1} · ${unit.title}`),
+        h('span', { class: 'rival-face' }, face(rival.look, 40)),
+        h('div', { class: 'grow' },
+          h('h3', {}, `🥊 Next rival: ${rival.name}`),
+          h('p', { class: 'small' }, `Pelea ${UNITS.indexOf(unit) + 1} · ${unit.title} · ${unit.subtitle}${round > 1 ? ` · Torneo ${round}` : ''}`)),
         h('span', { class: 'small' }, pct(progress))),
-      h('p', { class: 'small' }, `${unit.subtitle}${round > 1 ? ` · Round ${round}` : ''}`),
       h('div', { class: 'spacer' }),
       bar(progress)),
 

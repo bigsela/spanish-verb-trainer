@@ -1,31 +1,41 @@
-import { h, bar, pct } from '../dom.js';
-import { UNITS, unitProgress, recommendedUnit, TIERS, COMPLETE_AT } from '../../core/units.js';
+import { h, bar } from '../dom.js';
+import { TIERS } from '../../core/units.js';
 import { buildUnitDrill } from '../../core/session.js';
+import { RIVALS, torneoStatus } from '../../core/torneo.js';
+import { face, ME_LOOK } from '../arena.js';
+import { plural } from '../format.js';
 
-const ROUND_LABEL = ['Top 15 verbs', 'Verbs 16–40', 'All verbs'];
+const TORNEO_LABEL = ['Top 15 verbs', 'Verbs 16–40', 'Torneo de Campeones · all verbs'];
 
+// The Camino as a tournament ladder: one rival per unit, the champion on top.
 export function caminoScreen(app) {
   const { data, state } = app;
-  const { unit: next, round } = recommendedUnit(data, state);
-  const verbCount = data.verbs.length;
+  const { round, rungs, beaten, belt } = torneoStatus(data, state);
+  const { wins, bestCombo } = state.torneo;
+
+  const rung = ({ unit, rival, health, status }, k) => h('button', {
+    class: `rung ${status}`,
+    onclick: () => app.startSession(buildUnitDrill(data, state, unit, round), 'drill', 'camino', { unit: k }),
+    'aria-label': `${rival.name}: ${unit.title}, ${status === 'ko' ? 'beaten' : `${Math.round(health * 100)}% health left`}`,
+  },
+  h('span', { class: 'face' }, face(rival.look, 42)),
+  h('span', { class: 'grow' },
+    h('div', { class: 'nm' }, `${k === RIVALS.length - 1 ? '🏆 ' : ''}${rival.name}`),
+    h('div', { class: 'info' }, `Pelea ${k + 1} · ${unit.title} · ${unit.subtitle}`),
+    status === 'ko' ? null : bar(health)),
+  status === 'ko' ? h('span', { class: 'ko' }, 'K.O.') : status === 'now' ? h('span', { class: 'fight' }, 'Pelear ▸') : null);
 
   return h('div', {},
-    h('h1', { style: 'margin-bottom:2px' }, 'Camino'),
-    h('p', { class: 'small' }, `Round ${round} of ${TIERS.length} · ${ROUND_LABEL[round - 1]} · ${verbCount} verbs in total`),
-    UNITS.map((unit, k) => {
-      const progress = unitProgress(data, state, unit, round);
-      const status = progress >= COMPLETE_AT ? 'done' : unit === next ? 'next' : progress > 0 ? 'started' : 'new';
-      const badge = { done: '✓ done', next: 'next up', started: pct(progress), new: 'new' }[status];
-      return h('button', {
-        class: `unit ${status}`,
-        onclick: () => app.startSession(buildUnitDrill(data, state, unit, round), 'drill'),
-      },
-      h('span', { class: 'num' }, status === 'done' ? '✓' : k + 1),
-      h('span', { class: 'grow' },
-        h('div', { style: 'font-weight:800' }, unit.title),
-        h('div', { class: 'small' }, unit.subtitle),
-        status === 'started' || status === 'next' ? bar(progress) : null),
-      h('span', { class: `badge ${status === 'done' ? 'done' : status === 'next' ? 'next' : ''}` }, badge));
-    }),
-    h('p', { class: 'small center', style: 'margin-top:14px' }, 'Tap any unit to practice it. A unit is done when 80% of its forms are solid.'));
+    h('div', { class: 'torneo' },
+      h('h1', {}, 'EL GRAN TORNEO'),
+      h('div', { class: 'sub' }, `Torneo ${round} of ${TIERS.length} · ${TORNEO_LABEL[round - 1]}`),
+      rungs.map(rung).reverse(),
+      h('div', { class: 'me-card' },
+        h('span', { class: 'face' }, face({ ...ME_LOOK, belt: belt.color }, 34)),
+        h('div', {},
+          h('b', {}, `Tú · cinturón ${belt.name}`),
+          h('div', {}, `${plural(beaten, 'rival', 'rivals')} beaten · ${plural(wins, 'round', 'rounds')} won · best combo ${bestCombo}`)),
+        h('span', { class: 'belt', style: `background:${belt.color}` }))),
+    h('p', { class: 'small center', style: 'margin-top:14px' },
+      'Each rival is a unit. Their health is what you still have to learn: they fall when 80% of the unit is solid. Tap any rival to train.'));
 }

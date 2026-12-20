@@ -36,10 +36,12 @@ js/core/              pure logic, unit-tested
   session.js          builders for Hoy / drills / Mezcla + session runner + summary
   hard.js             "hard" detection (30 days, <70%, not 3-right-in-a-row) + practice
   streak.js           daily streak with freezes (1 per 7 days, max 2)
+  torneo.js           El Torneo: 10 rivals (1 per unit), round rules (hit/miss), belts, map status
   store.js            state shape, load/save, export/import
   data.js             verbOf, formIds, shuffle
 js/ui/dom.js          h() DOM builder (text only, never innerHTML)
 js/ui/fx.js           confetti, cheers, synthesized sounds (state.settings.sound)
+js/ui/arena.js        the fight above the question: SVG fighters, moves, queued animations
 js/ui/screens/        welcome, hoy, session, summary, camino, mezcla, dificiles, settings
 tests/                node --test suites for js/core and the data
 docs/superpowers/     design spec and implementation plan
@@ -49,7 +51,8 @@ docs/superpowers/     design spec and implementation plan
 
 - `main.js` loads the data and state, then `app.go(screen, params)` renders one screen into `#app`.
   Screens are functions `(app, params) => HTMLElement`; they mutate `app.state` and call `app.save()`.
-- Tabs: Hoy (daily), Camino (units), Mezcla (mixed quiz), Difíciles (hard items). Settings via ⚙️ on Hoy.
+- Tabs: Hoy (daily), Torneo (screen `camino`: units as a tournament ladder), Mezcla (mixed quiz), Difíciles (hard items).
+- Every session is a round against a rival (`createFight`); a rival is beaten for good when its unit is mastered. Settings via ⚙️ on Hoy.
 - A card is one verb × tense × form index. Every answer in any mode updates the card's box and 30-day history.
 - Never render user text with innerHTML; use `h()`.
 
