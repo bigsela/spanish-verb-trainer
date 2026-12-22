@@ -45,6 +45,7 @@ async function start() {
       if (showTabs) app.tab = name;
       tabbar.hidden = !showTabs;
       root.classList.toggle('no-tabs', !showTabs);
+      document.body.classList.toggle('in-session', name === 'session');
       tabbar.replaceChildren(...TABS.map(([id, icon, label]) =>
         h('button', { 'aria-current': id === name ? 'page' : null, onclick: () => app.go(id) }, h('span', {}, icon), label)));
       root.replaceChildren(SCREENS[name](app, params));

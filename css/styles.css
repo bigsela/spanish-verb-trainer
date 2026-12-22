@@ -105,13 +105,39 @@ p { margin: 0; }
 .week span.today { box-shadow: 0 0 0 2px var(--terra); }
 
 /* ---- session ---- */
-.session-top { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+body.in-session { overflow: hidden; }
+/* The session fills the visible window (above the phone keyboard): JS sets --vvh and top. */
+.session {
+  position: fixed; top: 0; left: 0; right: 0; height: var(--vvh, 100dvh); z-index: 5;
+  max-width: 480px; margin: 0 auto; padding: 12px 14px 10px; background: var(--bg);
+  display: flex; flex-direction: column; gap: 8px;
+}
+.session-top { display: flex; align-items: center; gap: 12px; flex: none; }
 .session-top .bar { flex: 1; }
+.session-main { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; border-radius: var(--radius); }
+.session-bottom { flex: none; display: flex; gap: 8px; }
+.session-bottom .answer { margin: 0; flex: 1; min-width: 0; }
+.session-bottom .btn { width: auto; flex: none; padding-left: 18px; padding-right: 18px; position: relative; overflow: hidden; }
+/* Auto-continue: the button drains like a fuse. */
+.btn.timer::after { content: ''; position: absolute; left: 0; bottom: 0; height: 5px; width: 100%; background: rgba(255, 255, 255, .75); transform-origin: left; animation: fuse var(--timer, 2.5s) linear forwards; }
+@keyframes fuse { to { transform: scaleX(0); } }
+/* Short window (keyboard open, small phone): tighter question, no hint line. */
+.session.tight { padding-top: 8px; gap: 6px; }
+.session.tight .card { padding: 10px 12px; }
+.session.tight .verb { font-size: 28px; margin-top: 4px; }
+.session.tight .gloss { margin-bottom: 4px; font-size: 13px; }
+.session.tight .meaning { margin-bottom: 4px; font-size: 14px; padding: 2px 8px; }
+.session.tight .prompt { font-size: 19px; }
+.session.tight .when { display: none; }
+.session.tight .answer { padding: 10px 12px; font-size: 18px; }
+.session.tight .feedback { margin-top: 8px; }
 .verb { font-size: 38px; font-weight: 900; margin: 12px 0 0; letter-spacing: -.5px; }
 .gloss { color: var(--muted); font-size: 14px; margin-bottom: 10px; }
 .meaning { display: inline-block; margin-bottom: 8px; padding: 4px 10px; border-radius: 10px; background: var(--green-soft); color: #1F5E48; font-weight: 800; font-size: 15px; }
 .prompt { font-size: 22px; font-weight: 800; }
 .prompt .blank { color: #D9C3AB; }
+.prompt .blank.ok { color: var(--green); }
+.prompt .blank.bad { color: var(--red); }
 .when { margin-top: 8px; font-size: 13px; color: var(--muted); }
 .answer {
   width: 100%; margin-top: 14px; border: 2px solid var(--line); border-radius: 16px;
@@ -149,8 +175,7 @@ p { margin: 0; }
 }
 
 /* ---- El Torneo: the arena (js/ui/arena.js) ---- */
-.arena { position: relative; height: 150px; margin-bottom: 12px; border-radius: 16px; overflow: hidden; background: linear-gradient(#3b2d6b, var(--terra) 62%, #8a4a1c 62%, #5b3a1f); transition: height .2s; }
-.kb .arena { height: 96px; }
+.arena { position: relative; flex: none; height: clamp(78px, calc(var(--vvh, 700px) * .26), 170px); border-radius: 16px; overflow: hidden; background: linear-gradient(#3b2d6b, var(--terra) 62%, #8a4a1c 62%, #5b3a1f); transition: height .2s; }
 .arena.shake { animation: ashake .35s; }
 @keyframes ashake { 20% { transform: translate(-6px, 3px); } 40% { transform: translate(5px, -3px); } 60% { transform: translate(-4px, 2px); } 80% { transform: translate(3px, 0); } }
 .arena .sun { position: absolute; left: 50%; top: 30%; width: 60px; height: 60px; margin-left: -30px; border-radius: 50%; background: var(--gold); opacity: .9; }
@@ -166,7 +191,7 @@ p { margin: 0; }
 .hpb.r i { background: var(--gold); }
 .arena .combo { position: absolute; top: 24px; left: 10px; font-weight: 900; color: #FFF1C9; font-size: 13px; text-shadow: 0 2px 0 #000; }
 .arena .trail { position: absolute; bottom: 4px; left: 0; right: 0; display: flex; justify-content: center; align-items: center; gap: 4px; font-size: 10px; font-weight: 900; color: #fff; text-shadow: 0 1px 0 #000; }
-.kb .arena .trail { display: none; }
+.session.tight .arena .trail { display: none; }
 .trail i { width: 8px; height: 8px; border-radius: 50%; background: rgba(255, 255, 255, .35); border: 1.5px solid #fff; }
 .trail i.done { background: var(--green); }
 .trail i.now { background: var(--gold); transform: scale(1.3); }
